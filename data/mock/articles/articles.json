@@ -1,9 +1,115 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261129T125142Z",
-  "generated_at": "2026-11-29T12:51:42.593872+00:00",
-  "record_count": 2502,
+  "build_id": "market-news-rss-20261129T145139Z",
+  "generated_at": "2026-11-29T14:51:39.647280+00:00",
+  "record_count": 2506,
   "data": [
+    {
+      "id": "article-market-rss-79fbbbce00d86f7020f0",
+      "title": "Tháo dỡ biển báo tốc độ bất hợp lý trên cao tốc Vân Phong - Nha Trang",
+      "url": "https://vnexpress.net/thao-do-bien-bao-toc-do-bat-hop-ly-tren-cao-toc-van-phong-nha-trang-5150267.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-29T13:14:18+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Biển hạn chế tốc độ 50 km/h đặt cách biển 70 km/h khoảng 10 m trên cao tốc Vân Phong - Nha Trang đã được tháo dỡ sau phản ánh của tài xế.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-4d232469e39ed92e358f",
+      "title": "Bất chấp mưa lớn, hơn 1.000 lượt tham quan căn hộ mẫu Happy One Elite",
+      "url": "https://thanhnien.vn/bat-chap-mua-lon-hon-1000-luot-tham-quan-can-ho-mau-happy-one-elite-185261129190602497.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-29T13:00:00+00:00",
+      "source_id": "thanhnien-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Tối 28.11, bất chấp thời tiết mưa lớn kéo dài, nhà điều hành trung tâm Happy One tại P.Bình Hòa, TP.HCM vẫn đón hơn 1.000 lượt tham quan căn hộ mẫu Happy One Elite. Sự quan tâm này phần nào cho thấy sức hút của dự án trong bối cảnh thị trường bất động sản khu Đông đang ghi nhận nhiều chuyển động.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-31ab74192640f0e5985c",
+      "title": "Lốc xoáy làm hư hỏng 6 căn nhà ở Đăk Lăk",
+      "url": "https://vnexpress.net/loc-xoay-lam-hu-hong-6-can-nha-o-dak-lak-5150270.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-29T12:51:02+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Lốc xoáy kéo dài 5-10 phút tại phường Xuân Đài khiến ba căn nhà sập chái, ba căn khác bị tốc mái, chiều 29/11.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-6be41116ae7f8cb3e948",
+      "title": "Gần 100 người đội mưa khắc phục sự cố đường sắt Bắc - Nam qua Gia Lai",
+      "url": "https://dantri.com.vn/thoi-su/gan-100-nguoi-doi-mua-khac-phuc-su-co-duong-sat-bac-nam-qua-gia-lai-20261129172347590.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-29T12:38:48+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Mưa lớn làm cuốn trôi gần 10m nền đường sắt Bắc - Nam qua Gia Lai. Ngành đường sắt huy động gần 100 cán bộ, công nhân đội mưa khắc phục điểm sạt lở.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-daa49871f10b298f7643",
       "title": "Đã xác định được trách nhiệm vụ 2 biển tốc độ đặt sát nhau trên cao tốc",
