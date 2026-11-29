@@ -1,31 +1,31 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-11-29T08:51:36.718298+00:00",
+  "checked_at": "2026-11-29T10:51:38.137384+00:00",
   "feeds_configured": 16,
   "feeds_fetched": 16,
-  "accepted_new": 3,
+  "accepted_new": 1,
   "production_written": true,
-  "article_total": 2498,
+  "article_total": 2499,
   "published_by_module": {
-    "market": 2,
+    "market": 1,
     "legal": 0,
-    "infrastructure": 2,
+    "infrastructure": 0,
     "macro": 0
   },
   "recent_by_module_7d": {
-    "market": 189,
-    "legal": 49,
-    "infrastructure": 102,
+    "market": 188,
+    "legal": 48,
+    "infrastructure": 101,
     "macro": 55
   },
   "recent_by_module_30d": {
-    "market": 806,
+    "market": 802,
     "legal": 168,
-    "infrastructure": 373,
+    "infrastructure": 369,
     "macro": 246
   },
   "latest_published_by_module": {
-    "market": "2026-11-29T08:19:08+00:00",
+    "market": "2026-11-29T09:29:29+00:00",
     "legal": "2026-11-29T05:31:03+00:00",
     "infrastructure": "2026-11-29T08:20:10+00:00",
     "macro": "2026-11-29T04:30:00+00:00"
@@ -53,9 +53,9 @@
       "source_id": "dantri-real-estate",
       "status": "parsed",
       "feed_items": 50,
-      "new": 0,
-      "skipped": 50,
-      "duplicates": 50,
+      "new": 1,
+      "skipped": 49,
+      "duplicates": 49,
       "filtered": 0
     },
     {
@@ -71,9 +71,9 @@
       "source_id": "vnexpress-current-affairs",
       "status": "parsed",
       "feed_items": 50,
-      "new": 1,
-      "skipped": 49,
-      "duplicates": 8,
+      "new": 0,
+      "skipped": 50,
+      "duplicates": 9,
       "filtered": 41
     },
     {
@@ -125,9 +125,9 @@
       "source_id": "dantri-current-affairs",
       "status": "parsed",
       "feed_items": 50,
-      "new": 1,
-      "skipped": 49,
-      "duplicates": 10,
+      "new": 0,
+      "skipped": 50,
+      "duplicates": 11,
       "filtered": 39
     },
     {
@@ -161,9 +161,9 @@
       "source_id": "thanhnien-policy",
       "status": "parsed",
       "feed_items": 50,
-      "new": 1,
-      "skipped": 49,
-      "duplicates": 11,
+      "new": 0,
+      "skipped": 50,
+      "duplicates": 12,
       "filtered": 38
     },
     {
