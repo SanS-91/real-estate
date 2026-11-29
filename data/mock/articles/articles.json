@@ -1,9 +1,197 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261129T045146Z",
-  "generated_at": "2026-11-29T04:51:46.388308+00:00",
-  "record_count": 2485,
+  "build_id": "market-news-rss-20261129T065142Z",
+  "generated_at": "2026-11-29T06:51:42.670721+00:00",
+  "record_count": 2492,
   "data": [
+    {
+      "id": "article-market-rss-466592550e23b6a1b75f",
+      "title": "'Phát triển TOD không có nghĩa giải tỏa trắng quanh nhà ga'",
+      "url": "https://vnexpress.net/phat-trien-tod-khong-co-nghia-giai-toa-trang-quanh-nha-ga-5150206.html",
+      "category": "market",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-29T06:40:40+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "TP HCM sẽ phân loại khu vực quanh nhà ga metro để bảo tồn, chỉnh trang hoặc phát triển mới, thay vì giải tỏa đồng loạt khi triển khai mô hình TOD.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-b27803c86fd12e8960c0",
+      "title": "'Đây là thời điểm tốt để mua nhà'",
+      "url": "https://thanhnien.vn/day-la-thoi-diem-tot-de-mua-nha-185261129121629172.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-29T06:02:00+00:00",
+      "source_id": "thanhnien-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "sales"
+      ],
+      "importance": 2,
+      "summary": "Đó là nhận định của người đứng đầu VARS. Báo cáo của VARS cho rằng, thanh khoản thị trường bất động sản đang trên đà cải thiện rõ rệt, tổng số lượng giao dịch toàn thị trường trong những tháng cuối năm có thể đạt khoảng 25.000 sản phẩm, cao gấp đôi so với quý 3/2026.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-1e460661588e8fc2b439",
+      "title": "Hoàn thành 723 căn nhà ở xã hội trong khu đô thị cao cấp ở Huế",
+      "url": "https://thanhnien.vn/hoan-thanh-723-can-nha-o-xa-hoi-trong-khu-do-thi-cao-cap-o-hue-185261129102100653.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-29T05:41:00+00:00",
+      "source_id": "thanhnien-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Chủ đầu tư khu nhà ở xã hội West Sky tại khu đô thị Ecogarden, thành phố Huế đã bàn giao 149 căn hộ cuối cùng của tòa W4, hoàn thiện 4 tòa nhà với tổng 723 căn hộ. Cư dân tại đây được hưởng tiện ích đô thị hiện đại với mức giá phù hợp người thu nhập thấp.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-0963c2cb25c68309e982",
+      "title": "Quy hoạch siêu đô thị TPHCM 100 năm: Khơi thông dòng vốn tỷ USD vào hạ tầng",
+      "url": "https://dantri.com.vn/kinh-doanh/quy-hoach-sieu-do-thi-tphcm-100-nam-khoi-thong-dong-von-ty-usd-vao-ha-tang-20261128112609775.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-29T05:31:03+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal",
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Quy hoạch tổng thể TPHCM tầm nhìn 100 năm mở ra không gian phát triển đa cực sau hợp nhất, đồng thời đặt trọng tâm thu hút dòng vốn quốc tế dài hạn qua Trung tâm Tài chính VIFC-HCMC.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-90e9552b7dec18685f47",
+      "title": "Gần 1.800 hành khách được trung chuyển sau sự cố đường sắt bị lũ xé toang",
+      "url": "https://dantri.com.vn/thoi-su/gan-1800-hanh-khach-duoc-trung-chuyen-sau-su-co-duong-sat-bi-lu-xe-toang-20261129120608054.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-29T05:25:19+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Mưa lũ cuốn trôi 10m nền đường sắt Bắc - Nam qua Gia Lai, khiến ngành đường sắt phải trung chuyển hành khách bằng ô tô. Dự kiến, sự cố được khắc phục, tàu chạy trở lại vào 18h ngày 29/11.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-f044df931a6790a8ffd6",
+      "title": "Nhà xã hội Thanh Hà của Mường Thanh dự kiến 25 triệu đồng mỗi m2",
+      "url": "https://vnexpress.net/nha-xa-hoi-thanh-ha-cua-muong-thanh-du-kien-25-trieu-dong-moi-m2-5150182.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-29T04:43:49+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Khu nhà xã hội Thanh Hà B có hơn 2.300 căn hộ, dự kiến nhận hồ sơ từ đầu năm sau với giá tạm tính 25 triệu đồng mỗi m2.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-7aca31ef07d7bb4acb6e",
+      "title": "Dự báo giá vàng sau tuần phục hồi mạnh",
+      "url": "https://dantri.com.vn/kinh-doanh/du-bao-gia-vang-sau-tuan-phuc-hoi-manh-20261129103450708.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-29T04:30:00+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Giá vàng thế giới phục hồi nhưng triển vọng tuần tới vẫn còn nhiều ý kiến trái chiều khi một số chuyên gia kỳ vọng đà tăng tiếp diễn, trong khi những người khác cảnh báo nguy cơ giảm sâu.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-d60dc23e345ed0fb0269",
       "title": "Tổng rà soát các tuyến sau vụ 2 biển báo tốc độ cách nhau 5m trên cao tốc",
