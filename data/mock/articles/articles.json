@@ -1,9 +1,113 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261129T005140Z",
-  "generated_at": "2026-11-29T00:51:40.286275+00:00",
-  "record_count": 2474,
+  "build_id": "market-news-rss-20261129T025138Z",
+  "generated_at": "2026-11-29T02:51:38.721356+00:00",
+  "record_count": 2481,
   "data": [
+    {
+      "id": "article-market-rss-a2595f330c6d1465a5cf",
+      "title": "Chính phủ ban hành kế hoạch thực hiện quy hoạch 4 vùng kinh tế trọng điểm",
+      "url": "https://dantri.com.vn/kinh-doanh/chinh-phu-ban-hanh-ke-hoach-thuc-hien-quy-hoach-4-vung-kinh-te-trong-diem-20261129083918181.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-29T02:03:17+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal",
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Phó Thủ tướng Thường trực Chính phủ Phạm Gia Túc vừa ký ban hành chương trình hành động cho 4 vùng kinh tế, đặt trọng tâm vào hạ tầng giao thông, cảng biển và công nghệ cao.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-dd38ac990887f484a8da",
+      "title": "8 sai lầm thiết kế phòng tắm khiến bạn tốn công cọ rửa",
+      "url": "https://dantri.com.vn/bat-dong-san/8-sai-lam-thiet-ke-phong-tam-khien-ban-ton-cong-co-rua-20261127091231102.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-29T01:03:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Nhiều chi tiết nội thất giúp phòng tắm mang vẻ sang trọng như khách sạn nhưng cũng có thể khiến việc vệ sinh trở nên khó khăn hơn.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-7649408edfcb0bdadabd",
+      "title": "KN Holdings khởi công dự án điện mặt trời nổi hơn 7.661 tỷ đồng",
+      "url": "https://vnexpress.net/kn-holdings-khoi-cong-du-an-dien-mat-troi-noi-hon-7-661-ty-dong-5150096.html",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-29T01:00:00+00:00",
+      "source_id": "vnexpress-economy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Nhà máy Điện mặt trời nổi KN Srêpốk 3 có công suất 304 MW, tổng vốn đầu tư hơn 7.661 tỷ đồng, dự kiến vận hành vào quý IV/2027.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/kinh-doanh.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-11e3387e47b2af1231fc",
+      "title": "Chuyên gia dự báo giá vàng tăng trở lại vào tuần tới",
+      "url": "https://vnexpress.net/chuyen-gia-du-bao-gia-vang-tang-tro-lai-vao-tuan-toi-5149847.html",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-29T01:00:00+00:00",
+      "source_id": "vnexpress-economy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Giá vàng thế giới lấy lại mốc 3.600 USD một ounce sau khi chạm đáy 15 tháng, nhiều nhà phân tích nghiêng về kịch bản giá sẽ tăng trở lại.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/kinh-doanh.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-9944699e9caaa45d00a0",
       "title": "Giá vàng hôm nay 29.11.2026: Tăng suốt tuần nhưng người mua vẫn lỗ 3,5 triệu",
@@ -30,6 +134,33 @@
       }
     },
     {
+      "id": "article-market-rss-77cd4bd6a5e01106946d",
+      "title": "Đà Nẵng tái khởi động tổ hợp đô thị, du lịch 39ha sau nhiều năm ách tắc",
+      "url": "https://dantri.com.vn/bat-dong-san/da-nang-tai-khoi-dong-to-hop-do-thi-du-lich-39ha-sau-nhieu-nam-ach-tac-20261128173143778.htm",
+      "category": "market",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-28T23:59:12+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Sau nhiều năm vướng mắc pháp lý, tổ hợp đô thị, du lịch quy mô hơn 39ha tại khu vực bãi biển Non Nước (Đà Nẵng) chính thức được tái khởi động, dự kiến khởi công vào ngày 30/4/2027.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
       "id": "article-market-rss-8046227d91237e5866a3",
       "title": "\"Bộ Công an làm rõ mức độ vi phạm tại từng gói thầu sân bay Long Thành\"",
       "url": "https://dantri.com.vn/thoi-su/bo-cong-an-lam-ro-muc-do-vi-pham-tai-tung-goi-thau-san-bay-long-thanh-20261128224706450.htm",
@@ -52,6 +183,34 @@
       "source_verification": {
         "method": "official-rss",
         "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-ecad7fbf8ca7ad1728ab",
+      "title": "Hà Nội sắp có thêm một khu đô thị đa mục tiêu 103.000 tỷ ven sông Hồng",
+      "url": "https://dantri.com.vn/bat-dong-san/ha-noi-sap-co-them-mot-khu-do-thi-da-muc-tieu-103000-ty-ven-song-hong-20261128211256191.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-28T23:57:18+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Khu đô thị đa mục tiêu tại Bồ Đề, Long Biên và Bát Tràng vừa được khởi công, có quy mô nghiên cứu gần 297ha, dự kiến cung cấp hơn 38.000 căn hộ, trong đó có 5.200 căn tái định cư tại chỗ.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
         "publisher_host": "dantri.com.vn",
         "publication_date_from_feed": true
       }
@@ -105,6 +264,31 @@
         "method": "official-rss",
         "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
         "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-542f27874ebcbce48e06",
+      "title": "Nhà nghỉ dưỡng lắp ghép bằng gỗ nằm giữa sông và biển",
+      "url": "https://vnexpress.net/nha-nghi-duong-lap-ghep-bang-go-nam-giua-song-va-bien-5149942.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-28T23:02:01+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Thiết kế công trình ưu tiên sử dụng vật liệu thân thiện với môi trường, kết hợp các giải pháp kiến trúc nhằm thích nghi với điều kiện khí hậu nhiệt đới.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
         "publication_date_from_feed": true
       }
     },
