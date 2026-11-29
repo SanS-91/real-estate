@@ -1,9 +1,122 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261129T025138Z",
-  "generated_at": "2026-11-29T02:51:38.721356+00:00",
-  "record_count": 2481,
+  "build_id": "market-news-rss-20261129T045146Z",
+  "generated_at": "2026-11-29T04:51:46.388308+00:00",
+  "record_count": 2485,
   "data": [
+    {
+      "id": "article-market-rss-d60dc23e345ed0fb0269",
+      "title": "Tổng rà soát các tuyến sau vụ 2 biển báo tốc độ cách nhau 5m trên cao tốc",
+      "url": "https://dantri.com.vn/thoi-su/tong-ra-soat-cac-tuyen-sau-vu-2-bien-bao-toc-do-cach-nhau-5m-tren-cao-toc-20261129102813133.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-29T03:40:25+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Đơn vị quản lý đường bộ khu vực tỉnh Khánh Hòa cho biết đang phối hợp với lực lượng Cảnh sát giao thông tổng rà soát hệ thống chỉ dẫn, biển báo trên các tuyến cao tốc và quốc lộ.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-67cf2197fd01d17ce2fa",
+      "title": "Đề xuất chi hơn 150.400 tỷ đồng mở rộng cao tốc Bắc - Nam lên 6 làn xe",
+      "url": "https://dantri.com.vn/thoi-su/de-xuat-chi-hon-150400-ty-dong-mo-rong-cao-toc-bac-nam-len-6-lan-xe-20261129102123207.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-29T03:36:42+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Ban Quản lý dự án 2 đề xuất đầu tư hơn 150.400 tỷ đồng mở rộng 15 đoạn cao tốc Bắc - Nam phía Đông lên 6 làn xe theo phương thức PPP, hợp đồng BOT, nhằm giảm áp lực ngân sách Nhà nước.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-eca4733e4e5a6fe4283c",
+      "title": "Lắp tường chống ồn đường trên cao quốc lộ 51",
+      "url": "https://vnexpress.net/lap-tuong-chong-on-duong-tren-cao-quoc-lo-51-5150172.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-29T03:25:46+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [
+        "dong-nai"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Tường cao khoảng 2,5 m sẽ được lắp dọc tuyến đường trên cao quốc lộ 51 dài 6,2 km ở Đồng Nai, nhằm hạn chế tiếng ồn và ánh sáng ảnh hưởng khu dân cư.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-76564751b9b6ae511c46",
+      "title": "Đoàn tàu 6 toa Metro Bình Dương - Suối Tiên sẽ chở tối đa 2.072 khách",
+      "url": "https://dantri.com.vn/thoi-su/doan-tau-6-toa-metro-binh-duong-suoi-tien-se-cho-toi-da-2072-khach-20261129100050178.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-29T03:19:04+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc",
+        "binh-duong"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - UBND TPHCM đề nghị Bộ Xây dựng sớm có ý kiến về danh mục quy chuẩn, tiêu chuẩn cho tuyến metro dài 30,7km nối Bình Dương với Suối Tiên để phấn đấu khởi công dự án trong năm nay.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-a2595f330c6d1465a5cf",
       "title": "Chính phủ ban hành kế hoạch thực hiện quy hoạch 4 vùng kinh tế trọng điểm",
