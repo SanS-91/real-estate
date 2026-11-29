@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T16:22:51.609263+00:00",
+  "generated_at": "2026-11-29T10:16:14.338112+00:00",
   "source_id": "muaban-vn",
   "targets_checked": 6,
-  "listing_urls_discovered": 23,
-  "details_checked": 23,
+  "listing_urls_discovered": 24,
+  "details_checked": 24,
   "valid_unexpired_project_ads": 8,
   "newly_published": 0,
   "published_current_individual_listings": 8,
@@ -70,10 +70,12 @@
       "project_id": "eaton-park",
       "source_url": "https://muaban.net/bat-dong-san/ban-can-ho-chung-cu-du-an-eaton-park-quan-2-ho-chi-minh",
       "access": "reachable",
-      "discovered": 0,
-      "checked": 0,
+      "discovered": 1,
+      "checked": 1,
       "qualified": 0,
-      "reasons": {}
+      "reasons": {
+        "multiple-sale-price-claims": 1
+      }
     }
   ],
   "publication_enabled": true,
