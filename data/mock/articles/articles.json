@@ -1,9 +1,91 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261129T074320Z",
-  "generated_at": "2026-11-29T07:43:20.124317+00:00",
-  "record_count": 2495,
+  "build_id": "market-news-rss-20261129T085136Z",
+  "generated_at": "2026-11-29T08:51:36.718298+00:00",
+  "record_count": 2498,
   "data": [
+    {
+      "id": "article-market-rss-e1293460c2acfb57d869",
+      "title": "Hàng nghìn khách phải trung chuyển ôtô hơn 100 km vì đường sắt sạt lở",
+      "url": "https://vnexpress.net/hang-nghin-khach-phai-trung-chuyen-oto-hon-100-km-vi-duong-sat-sat-lo-5150223.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-29T08:20:10+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Khoảng 2.000 hành khách phải đi ôtô từ ga Diêu Trì đi Tuy Hòa và ngược lại, sau khi tuyến đường sắt Bắc - Nam qua Gia Lai bị sạt lở.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-463f984b80c2f3c023e1",
+      "title": "Người dân TPHCM bất ngờ trước quy mô dự án ngăn triều 10.000 tỷ đồng",
+      "url": "https://dantri.com.vn/thoi-su/nguoi-dan-tphcm-bat-ngo-truoc-quy-mo-du-an-ngan-trieu-10000-ty-dong-20261129135446570.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-29T08:19:08+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Đông đảo người dân TPHCM đã đến tham quan dự án ngăn triều 10.000 tỷ đồng trong ngày mở cửa cuối cùng. Tận mắt xem công trình quy mô lớn, nhiều người vui mừng vì khu vực sinh sống hết ngập.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-4a102b4381fc4aeae78d",
+      "title": "Phó thủ tướng yêu cầu khẩn trương có báo cáo đề xuất điều chỉnh tiến độ dự án sân bay Long Thành",
+      "url": "https://thanhnien.vn/pho-thu-tuong-yeu-cau-khan-truong-co-bao-cao-de-xuat-dieu-chinh-tien-do-du-an-san-bay-long-thanh-185261129151146141.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-29T08:19:00+00:00",
+      "source_id": "thanhnien-policy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Văn phòng Chính phủ vừa có văn bản thông báo kết luận của Phó thủ tướng Thường trực Chính phủ Phạm Gia Túc tại cuộc họp kiểm điểm tiến độ triển khai Dự án đầu tư xây dựng Cảng hàng không quốc tế Long Thành giai đoạn 1.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/chinh-sach-phat-trien.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-9030cd675a2c90c2170f",
       "title": "Huế hoàn thành phân khu nhà ở xã hội 723 căn hộ",
