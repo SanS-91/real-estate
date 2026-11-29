@@ -1,9 +1,113 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261128T165925Z",
-  "generated_at": "2026-11-28T16:59:25.053209+00:00",
-  "record_count": 2470,
+  "build_id": "market-news-rss-20261129T005140Z",
+  "generated_at": "2026-11-29T00:51:40.286275+00:00",
+  "record_count": 2474,
   "data": [
+    {
+      "id": "article-market-rss-9944699e9caaa45d00a0",
+      "title": "Giá vàng hôm nay 29.11.2026: Tăng suốt tuần nhưng người mua vẫn lỗ 3,5 triệu",
+      "url": "https://thanhnien.vn/gia-vang-hom-nay-29112026-tang-suot-tuan-nhung-nguoi-mua-van-lo-35-trieu-185261128173253713.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-29T00:19:00+00:00",
+      "source_id": "thanhnien-banking",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Giá vàng ghi nhận một tuần tăng trở lại sau khi giảm sâu trước đó nhưng người mua vẫn bị lỗ.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-8046227d91237e5866a3",
+      "title": "\"Bộ Công an làm rõ mức độ vi phạm tại từng gói thầu sân bay Long Thành\"",
+      "url": "https://dantri.com.vn/thoi-su/bo-cong-an-lam-ro-muc-do-vi-pham-tai-tung-goi-thau-san-bay-long-thanh-20261128224706450.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-28T23:58:22+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Bộ Công an được giao đẩy nhanh tiến độ điều tra, xử lý các vi phạm, sai phạm trong quá trình triển khai dự án sân bay Long Thành, tập trung làm rõ mức độ vi phạm tại từng gói thầu, từng hạng mục...",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-54a62eb7ac77431665ae",
+      "title": "Vừa lấy lại mốc 3.600 USD, giá vàng tuần tới sẽ tăng tiếp hay quay đầu giảm?",
+      "url": "https://dantri.com.vn/kinh-doanh/vua-lay-lai-moc-3600-usd-gia-vang-tuan-toi-se-tang-tiep-hay-quay-dau-giam-20261129062152685.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-28T23:52:18+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Sau khi rơi xuống mức thấp nhất 15 tháng quanh 3.426 USD/ounce giữa tuần, giá vàng thế giới đã hồi phục mạnh và đóng cửa tuần lễ Tạ ơn quanh 3.650 USD/ounce.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-8d787af214035ceac9ee",
+      "title": "Ba tuyến vành đai Hà Nội tăng tốc thi công trước thềm APEC 2027",
+      "url": "https://dantri.com.vn/thoi-su/ba-tuyen-vanh-dai-ha-noi-tang-toc-thi-cong-truoc-them-apec-2027-20261128113807138.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-28T23:25:00+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Bên cạnh các vành đai trung tâm đã cơ bản hình thành, Hà Nội đang đẩy nhanh tiến độ Vành đai 2,5, 3,5 và 4, tháo gỡ các điểm nghẽn để giảm áp lực giao thông nội đô và mở rộng không gian phát triển.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-6eef560134184c50a8d8",
       "title": "'Ông lớn' Agribank giảm mạnh lãi suất tiền gửi",
