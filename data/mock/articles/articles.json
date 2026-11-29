@@ -1,9 +1,59 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261129T065142Z",
-  "generated_at": "2026-11-29T06:51:42.670721+00:00",
-  "record_count": 2492,
+  "build_id": "market-news-rss-20261129T074320Z",
+  "generated_at": "2026-11-29T07:43:20.124317+00:00",
+  "record_count": 2495,
   "data": [
+    {
+      "id": "article-market-rss-9030cd675a2c90c2170f",
+      "title": "Huế hoàn thành phân khu nhà ở xã hội 723 căn hộ",
+      "url": "https://vnexpress.net/hue-hoan-thanh-phan-khu-nha-o-xa-hoi-723-can-ho-5150214.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-29T07:24:34+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Khu nhà ở xã hội West Sky tại khu đô thị Ecogarden, phường Vỹ Dạ, được khánh thành ngày 29/11, với 723 căn hộ được hoàn thiện.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-cc522f4bce6a1fc6d3bc",
+      "title": "Dư nợ cho vay bất động sản ở 5 ngân hàng tư nhân đạt gần một triệu tỷ đồng",
+      "url": "https://dantri.com.vn/kinh-doanh/du-no-cho-vay-bat-dong-san-o-5-ngan-hang-tu-nhan-dat-gan-mot-trieu-ty-dong-20261129130349071.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-29T07:00:41+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Tính đến cuối tháng 9, 5 ngân hàng tư nhân dẫn đầu nắm giữ gần 1 triệu tỷ đồng dư nợ kinh doanh địa ốc. Tốc độ tăng trưởng ở nhiều nhà băng gấp 3-5 lần mức tăng vốn chủ sở hữu.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-466592550e23b6a1b75f",
       "title": "'Phát triển TOD không có nghĩa giải tỏa trắng quanh nhà ga'",
@@ -30,6 +80,31 @@
         "method": "official-rss",
         "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
         "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-69a354aff8c0b003d64a",
+      "title": "Đắk Lắk \"tuýt còi\" Tập đoàn Sơn Hải do chậm tiến độ dự án trọng điểm",
+      "url": "https://dantri.com.vn/thoi-su/dak-lak-tuyt-coi-tap-doan-son-hai-do-cham-tien-do-du-an-trong-diem-20261129123654436.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-29T06:40:26+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Trước việc dự án đường bộ ven biển do Tập đoàn Sơn Hải thi công chậm, tỉnh Đắk Lắk đã yêu cầu đơn vị huy động tối đa máy móc, nhân lực đẩy nhanh tiến độ.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
         "publication_date_from_feed": true
       }
     },
