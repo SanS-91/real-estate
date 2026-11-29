@@ -2,15 +2,8 @@
   "schema_version": 1,
   "source_id": "cushman-wakefield-vietnam-market",
   "source_url": "https://www.cushmanwakefield.com/en/vietnam/insights/ho-chi-minh-city-marketbeat/residential-marketbeat",
-  "latest_status": "source-fetch-failed",
+  "latest_status": "missing-or-ambiguous-apartment",
   "checks": [
-    {
-      "run_id": "45000551204",
-      "checked_at": "2026-11-22T07:57:46.069806+00:00",
-      "status": "missing-or-ambiguous-apartment",
-      "period": null,
-      "signature": null
-    },
     {
       "run_id": "45037209887",
       "checked_at": "2026-11-22T15:14:46.805767+00:00",
@@ -101,8 +94,15 @@
       "status": "source-fetch-failed",
       "period": null,
       "signature": null
+    },
+    {
+      "run_id": "46243765625",
+      "checked_at": "2026-11-29T08:41:22.102730+00:00",
+      "status": "missing-or-ambiguous-apartment",
+      "period": null,
+      "signature": null
     }
   ],
   "note": "Only source-published reporting quarters; check time is not a price publication date.",
-  "access_status": "source-network-error"
+  "access_status": "reachable"
 }
