@@ -1,9 +1,88 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261130T025142Z",
-  "generated_at": "2026-11-30T02:51:42.944422+00:00",
-  "record_count": 2518,
+  "build_id": "market-news-rss-20261130T045145Z",
+  "generated_at": "2026-11-30T04:51:45.975822+00:00",
+  "record_count": 2521,
   "data": [
+    {
+      "id": "article-market-rss-13afbc1d17d8b484e3cf",
+      "title": "Trí Dương Group khai trương nhà mẫu The Sensia phong cách Tân Đông Dương",
+      "url": "https://dantri.com.vn/bat-dong-san/tri-duong-group-khai-truong-nha-mau-the-sensia-phong-cach-tan-dong-duong-20261130105302883.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-30T04:11:23+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Nhà mẫu The Sensia được thiết kế theo phong cách Tân Đông Dương, kết hợp mặt đứng cân đối, hệ cột và vòm cong của kiến trúc Pháp với mái ngói dốc và hiên rộng phù hợp khí hậu nhiệt đới.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-fcc6cc05c878b89ef4c3",
+      "title": "24 dự án thủy điện có thể tăng thêm 4.250MW công suất",
+      "url": "https://dantri.com.vn/kinh-doanh/24-du-an-thuy-dien-co-the-tang-them-4250mw-cong-suat-20261130105033873.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-30T04:08:27+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Dự thảo điều chỉnh cập nhật Quy hoạch điện 8 cho thấy cả nước có thể mở rộng 24 dự án thủy điện, tổng công suất 4.250MW, gấp 4,4 lần quy hoạch năm 2023.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-cdfff57459e68b730666",
+      "title": "Hạ tầng, chi phí tăng sức cạnh tranh bất động sản công nghiệp",
+      "url": "https://vnexpress.net/ha-tang-chi-phi-tang-suc-canh-tranh-bat-dong-san-cong-nghiep-5150407.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-30T03:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Dòng vốn sản xuất tạo nhu cầu mặt bằng công nghiệp, trong khi hạ tầng logistics, tổng chi phí và tiến độ vận hành ngày càng ảnh hưởng đến lựa chọn địa điểm.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-3269827efdde11ca13ec",
       "title": "Người dân TPHCM lúng túng khi nhiều tuyến đường đổi hướng để làm Metro số 2",
