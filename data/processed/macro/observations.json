@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T03:45:32.701159+00:00",
-  "record_count": 141,
+  "generated_at": "2026-11-30T03:45:38.631694+00:00",
+  "record_count": 144,
   "production_write": true,
   "repository_publish": true,
   "frontend_publish": false,
-  "source_run_id": "20261129T034525Z",
+  "source_run_id": "20261130T034532Z",
   "data": [
     {
       "indicator_id": "bank-funding-growth-ytd",
@@ -1805,6 +1805,35 @@
       "promotion_run_id": "20261129T034525Z"
     },
     {
+      "period": "2026-11-30",
+      "period_type": "day",
+      "data_date": "2026-11-30",
+      "unit": "vnd-per-tael",
+      "source_id": "baonghean-gold",
+      "source_url": "https://baonghean.vn/gia-vang-hom-nay/gia-vang-sjc",
+      "published_at": "2026-11-30T10:22:00+07:00",
+      "fetched_at": "2026-11-30T03:45:34.269683+00:00",
+      "evidence_status": "corroborated",
+      "methodology_note": "Báo Nghệ An live SJC tracker aggregating public dealer quotes. Trusted-media fallback evidence; not a substitute for direct SJC verification.",
+      "indicator_id": "sjc-gold-buy",
+      "value": 131000000.0,
+      "id": "c061608812c83acf9f55",
+      "source_indicator_id": "sjc-gold-bar-buy",
+      "source_record_id": "c061608812c83acf9f55",
+      "corroboration_source_ids": [
+        "baonghean-gold",
+        "vietnamnet-gold"
+      ],
+      "corroboration_observation_ids": [
+        "c061608812c83acf9f55",
+        "7301b628b2f6293428d9"
+      ],
+      "corroboration_reason": "2 independent fallback sources agree for latest period 2026-11-30 within tolerance 500000.0.",
+      "observation_status": "final",
+      "promoted_at": "2026-11-30T03:45:38.631694+00:00",
+      "promotion_run_id": "20261130T034532Z"
+    },
+    {
       "period": "2026-10-05",
       "period_type": "day",
       "data_date": "2026-10-05",
@@ -3315,6 +3344,35 @@
       "promotion_run_id": "20261129T034525Z"
     },
     {
+      "period": "2026-11-30",
+      "period_type": "day",
+      "data_date": "2026-11-30",
+      "unit": "vnd-per-tael",
+      "source_id": "baonghean-gold",
+      "source_url": "https://baonghean.vn/gia-vang-hom-nay/gia-vang-sjc",
+      "published_at": "2026-11-30T10:22:00+07:00",
+      "fetched_at": "2026-11-30T03:45:34.269683+00:00",
+      "evidence_status": "corroborated",
+      "methodology_note": "Báo Nghệ An live SJC tracker aggregating public dealer quotes. Trusted-media fallback evidence; not a substitute for direct SJC verification.",
+      "indicator_id": "sjc-gold-sell",
+      "value": 136000000.0,
+      "id": "21db57a33557d888678c",
+      "source_indicator_id": "sjc-gold-bar-sell",
+      "source_record_id": "21db57a33557d888678c",
+      "corroboration_source_ids": [
+        "baonghean-gold",
+        "vietnamnet-gold"
+      ],
+      "corroboration_observation_ids": [
+        "21db57a33557d888678c",
+        "4089622bab85f5d50a4e"
+      ],
+      "corroboration_reason": "2 independent fallback sources agree for latest period 2026-11-30 within tolerance 500000.0.",
+      "observation_status": "final",
+      "promoted_at": "2026-11-30T03:45:38.631694+00:00",
+      "promotion_run_id": "20261130T034532Z"
+    },
+    {
       "indicator_id": "usd-vnd-central-rate",
       "period": "2026-10-05",
       "period_type": "day",
@@ -4013,10 +4071,38 @@
       "observation_status": "final",
       "promoted_at": "2026-11-25T03:45:40.927152+00:00",
       "promotion_run_id": "20261125T034535Z"
+    },
+    {
+      "indicator_id": "usd-vnd-central-rate",
+      "period": "2026-11-30",
+      "period_type": "day",
+      "data_date": "2026-11-30",
+      "value": 25682.0,
+      "unit": "vnd-per-usd",
+      "source_id": "vna-vietnamplus",
+      "source_url": "https://en.vietnamplus.vn/reference-exchange-rate-down-5-vnd-at-weeks-beginning-post356261.vnp",
+      "published_at": "2026-11-30",
+      "fetched_at": "2026-11-30T03:45:33.256597+00:00",
+      "evidence_status": "corroborated",
+      "methodology_note": "VNA/VietnamPlus report citing the State Bank of Vietnam daily reference rate; fallback evidence only.",
+      "id": "abda6751e5790495009b",
+      "source_record_id": "abda6751e5790495009b",
+      "corroboration_source_ids": [
+        "vna-vietnamplus",
+        "banking-times-vn"
+      ],
+      "corroboration_observation_ids": [
+        "abda6751e5790495009b",
+        "155d25805ef869125f85"
+      ],
+      "corroboration_reason": "2 independent fallback sources agree for latest period 2026-11-30 within tolerance 1.0.",
+      "observation_status": "final",
+      "promoted_at": "2026-11-30T03:45:38.631694+00:00",
+      "promotion_run_id": "20261130T034532Z"
     }
   ],
-  "repository_published_at": "2026-11-29T03:45:56.022566+00:00",
-  "repository_source_run_number": 303,
-  "repository_source_run_database_id": "46221762489",
+  "repository_published_at": "2026-11-30T03:45:56.850111+00:00",
+  "repository_source_run_number": 306,
+  "repository_source_run_database_id": "46349008737",
   "repository_persistence_mode": "controlled-daily-auto-persistence-v1"
 }
