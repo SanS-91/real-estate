@@ -1,9 +1,170 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261129T145139Z",
-  "generated_at": "2026-11-29T14:51:39.647280+00:00",
-  "record_count": 2506,
+  "build_id": "market-news-rss-20261130T005140Z",
+  "generated_at": "2026-11-30T00:51:40.874270+00:00",
+  "record_count": 2512,
   "data": [
+    {
+      "id": "article-market-rss-2d20ca820162ce97e3b0",
+      "title": "Đường sắt Bắc - Nam thông tuyến sau hơn một ngày bị phong tỏa vì sạt lở",
+      "url": "https://dantri.com.vn/thoi-su/duong-sat-bac-nam-thong-tuyen-sau-hon-mot-ngay-bi-phong-toa-vi-sat-lo-20261129221917255.htm",
+      "category": "legal",
+      "module_ids": [
+        "legal",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-29T23:48:05+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Sau hơn một ngày lực lượng chức năng nỗ lực khắc phục, điểm sạt lở trên tuyến đường sắt Bắc - Nam qua xã Canh Vinh (Gia Lai) đã được sửa chữa tạm thời, đảm bảo điều kiện cho tàu chạy trở lại.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-e9f6ce1f54b59dfb5ed6",
+      "title": "Thế khó của sân bay Long Thành nếu khai thác thương mại từ tháng 12",
+      "url": "https://vnexpress.net/the-kho-cua-san-bay-long-thanh-neu-khai-thac-thuong-mai-tu-thang-12-5150215.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-29T23:00:00+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Nhiều công trình thiết yếu chưa hoàn thành đồng bộ, giao thông kết nối và dịch vụ chưa sẵn sàng, đặt sân bay Long Thành vào thế khó nếu khai thác từ tháng 12.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-d89c57ca0bc56424ba59",
+      "title": "Nhiều shop khối đế chung cư vắng khách thuê",
+      "url": "https://vnexpress.net/nhieu-shop-khoi-de-chung-cu-vang-khach-thue-5150229.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-29T23:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Dù nằm dưới chân tòa chung cư đông dân, nhiều shophouse vẫn liên tục treo biển tìm khách do giá thuê cao, sức mua yếu và cạnh tranh ngày càng lớn.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-af51e66a5d5d064e6a5a",
+      "title": "Hà Nội điều chỉnh quy hoạch khu vực hồ Gươm, thi tuyển nhiều công trình",
+      "url": "https://dantri.com.vn/thoi-su/ha-noi-dieu-chinh-quy-hoach-khu-vuc-ho-guom-thi-tuyen-nhieu-cong-trinh-20261129234236779.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-29T23:00:00+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Hà Nội định hướng mở rộng không gian công cộng, làm thêm nhiều công viên quanh hồ Gươm. Trụ sở nhiều cơ quan xung quanh hồ cũng sẽ được di dời để tái thiết.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-7991c5857fe1639309aa",
+      "title": "Vì sao nên lùi thời hạn hoàn thành sân bay Long Thành?",
+      "url": "https://thanhnien.vn/vi-sao-nen-lui-thoi-han-hoan-thanh-san-bay-long-thanh-185261129202559658.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-29T23:00:00+00:00",
+      "source_id": "thanhnien-policy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Đề xuất kéo dài thời gian thực hiện giai đoạn một sân bay Long Thành đến năm 2027 - 2028 của Tổng công ty Cảng hàng không Việt Nam đang nhận được sự quan tâm của nhiều người.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/chinh-sach-phat-trien.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-de8f91dbbdd879baaa4e",
+      "title": "Cải tạo nhà ống theo phong cách đồng quê châu Âu",
+      "url": "https://vnexpress.net/cai-tao-nha-ong-theo-phong-cach-dong-que-chau-au-5150269.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-29T17:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Thiết kế căn nhà dung hòa nét kiến trúc cổ điển châu Âu với công năng hiện đại trên diện tích nhà phố hạn chế.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-79fbbbce00d86f7020f0",
       "title": "Tháo dỡ biển báo tốc độ bất hợp lý trên cao tốc Vân Phong - Nha Trang",
