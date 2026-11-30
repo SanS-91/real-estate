@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T09:44:40.341193+00:00",
+  "generated_at": "2026-11-30T09:46:20.113504+00:00",
   "overall_status": "stale",
   "modules": [
     {
@@ -32,7 +32,7 @@
     },
     {
       "module": "macro",
-      "status": "review",
+      "status": "degraded",
       "dataset_count": 5,
       "candidate_backlog": 0,
       "last_successful_run_at": "2026-11-30T03:46:05Z",
@@ -64,12 +64,18 @@
       "candidate_backlog": null,
       "candidate_conflicts": 0,
       "last_candidate_at": null,
-      "workflow_status": "healthy",
-      "last_workflow_run_at": "2026-11-30T03:46:05Z",
+      "workflow_status": "degraded",
+      "last_workflow_run_at": "2026-11-30T09:46:01Z",
       "last_successful_run_at": "2026-11-30T03:46:05Z",
-      "last_workflow_run_url": "https://github.com/SanS-91/real-estate/actions/runs/46349008737",
-      "last_workflow_conclusion": "success",
+      "last_workflow_run_url": "https://github.com/SanS-91/real-estate/actions/runs/46393539708",
+      "last_workflow_conclusion": "failure",
       "recent_attempts": [
+        {
+          "status": "completed",
+          "conclusion": "failure",
+          "at": "2026-11-30T09:46:01Z",
+          "url": "https://github.com/SanS-91/real-estate/actions/runs/46393539708"
+        },
         {
           "status": "completed",
           "conclusion": "success",
@@ -81,15 +87,9 @@
           "conclusion": "success",
           "at": "2026-11-29T11:54:38Z",
           "url": "https://github.com/SanS-91/real-estate/actions/runs/46259479536"
-        },
-        {
-          "status": "completed",
-          "conclusion": "success",
-          "at": "2026-11-29T09:46:29Z",
-          "url": "https://github.com/SanS-91/real-estate/actions/runs/46248957195"
         }
       ],
-      "status": "healthy",
+      "status": "degraded",
       "failure_behavior": "retain-last-good"
     },
     {
@@ -114,12 +114,18 @@
       "candidate_backlog": null,
       "candidate_conflicts": 0,
       "last_candidate_at": null,
-      "workflow_status": "healthy",
-      "last_workflow_run_at": "2026-11-30T03:46:05Z",
+      "workflow_status": "degraded",
+      "last_workflow_run_at": "2026-11-30T09:46:01Z",
       "last_successful_run_at": "2026-11-30T03:46:05Z",
-      "last_workflow_run_url": "https://github.com/SanS-91/real-estate/actions/runs/46349008737",
-      "last_workflow_conclusion": "success",
+      "last_workflow_run_url": "https://github.com/SanS-91/real-estate/actions/runs/46393539708",
+      "last_workflow_conclusion": "failure",
       "recent_attempts": [
+        {
+          "status": "completed",
+          "conclusion": "failure",
+          "at": "2026-11-30T09:46:01Z",
+          "url": "https://github.com/SanS-91/real-estate/actions/runs/46393539708"
+        },
         {
           "status": "completed",
           "conclusion": "success",
@@ -131,15 +137,9 @@
           "conclusion": "success",
           "at": "2026-11-29T11:54:38Z",
           "url": "https://github.com/SanS-91/real-estate/actions/runs/46259479536"
-        },
-        {
-          "status": "completed",
-          "conclusion": "success",
-          "at": "2026-11-29T09:46:29Z",
-          "url": "https://github.com/SanS-91/real-estate/actions/runs/46248957195"
         }
       ],
-      "status": "healthy",
+      "status": "degraded",
       "failure_behavior": "retain-last-good"
     },
     {
@@ -169,12 +169,18 @@
       "candidate_backlog": null,
       "candidate_conflicts": 0,
       "last_candidate_at": null,
-      "workflow_status": "healthy",
-      "last_workflow_run_at": "2026-11-30T03:46:05Z",
+      "workflow_status": "degraded",
+      "last_workflow_run_at": "2026-11-30T09:46:01Z",
       "last_successful_run_at": "2026-11-30T03:46:05Z",
-      "last_workflow_run_url": "https://github.com/SanS-91/real-estate/actions/runs/46349008737",
-      "last_workflow_conclusion": "success",
+      "last_workflow_run_url": "https://github.com/SanS-91/real-estate/actions/runs/46393539708",
+      "last_workflow_conclusion": "failure",
       "recent_attempts": [
+        {
+          "status": "completed",
+          "conclusion": "failure",
+          "at": "2026-11-30T09:46:01Z",
+          "url": "https://github.com/SanS-91/real-estate/actions/runs/46393539708"
+        },
         {
           "status": "completed",
           "conclusion": "success",
@@ -186,12 +192,6 @@
           "conclusion": "success",
           "at": "2026-11-29T11:54:38Z",
           "url": "https://github.com/SanS-91/real-estate/actions/runs/46259479536"
-        },
-        {
-          "status": "completed",
-          "conclusion": "success",
-          "at": "2026-11-29T09:46:29Z",
-          "url": "https://github.com/SanS-91/real-estate/actions/runs/46248957195"
         }
       ],
       "status": "review",
@@ -219,12 +219,18 @@
       "candidate_backlog": null,
       "candidate_conflicts": 0,
       "last_candidate_at": null,
-      "workflow_status": "healthy",
-      "last_workflow_run_at": "2026-11-30T03:46:05Z",
+      "workflow_status": "degraded",
+      "last_workflow_run_at": "2026-11-30T09:46:01Z",
       "last_successful_run_at": "2026-11-30T03:46:05Z",
-      "last_workflow_run_url": "https://github.com/SanS-91/real-estate/actions/runs/46349008737",
-      "last_workflow_conclusion": "success",
+      "last_workflow_run_url": "https://github.com/SanS-91/real-estate/actions/runs/46393539708",
+      "last_workflow_conclusion": "failure",
       "recent_attempts": [
+        {
+          "status": "completed",
+          "conclusion": "failure",
+          "at": "2026-11-30T09:46:01Z",
+          "url": "https://github.com/SanS-91/real-estate/actions/runs/46393539708"
+        },
         {
           "status": "completed",
           "conclusion": "success",
@@ -236,15 +242,9 @@
           "conclusion": "success",
           "at": "2026-11-29T11:54:38Z",
           "url": "https://github.com/SanS-91/real-estate/actions/runs/46259479536"
-        },
-        {
-          "status": "completed",
-          "conclusion": "success",
-          "at": "2026-11-29T09:46:29Z",
-          "url": "https://github.com/SanS-91/real-estate/actions/runs/46248957195"
         }
       ],
-      "status": "healthy",
+      "status": "degraded",
       "failure_behavior": "retain-last-good"
     },
     {
@@ -269,12 +269,18 @@
       "candidate_backlog": null,
       "candidate_conflicts": 0,
       "last_candidate_at": null,
-      "workflow_status": "healthy",
-      "last_workflow_run_at": "2026-11-30T03:46:05Z",
+      "workflow_status": "degraded",
+      "last_workflow_run_at": "2026-11-30T09:46:01Z",
       "last_successful_run_at": "2026-11-30T03:46:05Z",
-      "last_workflow_run_url": "https://github.com/SanS-91/real-estate/actions/runs/46349008737",
-      "last_workflow_conclusion": "success",
+      "last_workflow_run_url": "https://github.com/SanS-91/real-estate/actions/runs/46393539708",
+      "last_workflow_conclusion": "failure",
       "recent_attempts": [
+        {
+          "status": "completed",
+          "conclusion": "failure",
+          "at": "2026-11-30T09:46:01Z",
+          "url": "https://github.com/SanS-91/real-estate/actions/runs/46393539708"
+        },
         {
           "status": "completed",
           "conclusion": "success",
@@ -286,15 +292,9 @@
           "conclusion": "success",
           "at": "2026-11-29T11:54:38Z",
           "url": "https://github.com/SanS-91/real-estate/actions/runs/46259479536"
-        },
-        {
-          "status": "completed",
-          "conclusion": "success",
-          "at": "2026-11-29T09:46:29Z",
-          "url": "https://github.com/SanS-91/real-estate/actions/runs/46248957195"
         }
       ],
-      "status": "healthy",
+      "status": "degraded",
       "failure_behavior": "retain-last-good"
     },
     {
@@ -309,7 +309,7 @@
       "record_count": 18,
       "last_production_at": "2026-10-28T15:19:00+07:00",
       "last_data_change_at": "2026-10-28T15:19:00+07:00",
-      "age_hours": 793.4,
+      "age_hours": 793.5,
       "stale_after_hours": 192,
       "freshness": "stale",
       "latest_source_period": null,
@@ -460,7 +460,7 @@
       "record_count": 16,
       "last_production_at": "2026-10-07T21:55:00+07:00",
       "last_data_change_at": "2026-10-07T21:55:00+07:00",
-      "age_hours": 1290.8,
+      "age_hours": 1290.9,
       "stale_after_hours": 192,
       "freshness": "stale",
       "latest_source_period": null,
