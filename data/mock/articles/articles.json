@@ -1,9 +1,146 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261130T145152Z",
-  "generated_at": "2026-11-30T14:51:52.633082+00:00",
-  "record_count": 2551,
+  "build_id": "market-news-rss-20261130T232921Z",
+  "generated_at": "2026-11-30T23:29:21.160368+00:00",
+  "record_count": 2556,
   "data": [
+    {
+      "id": "article-market-rss-b636f5713aef9a504e7b",
+      "title": "Dự án tháp đôi ở chợ Sắt vẫn là bãi cỏ sau 5 năm",
+      "url": "https://vnexpress.net/du-an-thap-doi-o-cho-sat-van-la-bai-co-sau-5-nam-5149865.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-30T17:27:14+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "sales"
+      ],
+      "importance": 2,
+      "summary": "Hơn 15.000 m2 đất ở khu chợ Sắt cũ, phường Hồng Bàng, được chấp thuận làm tổ hợp thương mại, khách sạn từ năm 2021, nhưng đến nay vẫn quây kín, cỏ mọc um tùm.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-8fe386b61970111c0ac3",
+      "title": "Đồng Nai có thêm cơ chế, chính sách để phát triển đô thị sân bay Long Thành",
+      "url": "https://dantri.com.vn/thoi-su/dong-nai-co-them-co-che-chinh-sach-de-phat-trien-do-thi-san-bay-long-thanh-20261130135406130.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-30T17:09:30+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "dong-nai"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Đề cập đến phát triển kinh tế đô thị sân bay Long Thành, Phó Chủ tịch Thường trực UBND TP Đồng Nai cho hay điều TP quan tâm là tổ chức những hoạt động kinh tế nào quanh sân bay để từ sự kết nối ấy hình thành thêm giá trị, việc làm và thu nhập.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-994abb1bb6e92c977bf9",
+      "title": "Đào ao nuôi lươn, trồng cây trên đất quy hoạch mở rộng quốc lộ",
+      "url": "https://vnexpress.net/dao-ao-nuoi-luon-trong-cay-tren-dat-quy-hoach-mo-rong-quoc-lo-5150750.html",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-30T17:08:32+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal",
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "10 hộ dân ở phường Hoàng Mai bị phát hiện đào bể nuôi lươn, trồng cây, cải tạo đất trong phạm vi dự kiến mở rộng quốc lộ 48D đã bị lập biên bản xử lý.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-b58a44022449b173437d",
+      "title": "TP HCM tính làm trung tâm thương mại, bãi xe ngầm dưới công viên Lê Văn Tám",
+      "url": "https://vnexpress.net/tp-hcm-tinh-lam-trung-tam-thuong-mai-bai-xe-ngam-duoi-cong-vien-le-van-tam-5150721.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-30T15:42:32+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Công trình được nghiên cứu tối đa 5 tầng ngầm, kết hợp trung tâm thương mại, dịch vụ và bãi đỗ xe, trong khi không gian công viên phía trên vẫn ưu tiên cây xanh công cộng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-92bb96b35566b3dcf812",
+      "title": "Bộ Xây dựng có Cục Chuyển đổi số trong cơ cấu mới",
+      "url": "https://dantri.com.vn/bat-dong-san/bo-xay-dung-co-cuc-chuyen-doi-so-trong-co-cau-moi-20261130211111513.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-30T14:47:13+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Theo cơ cấu tổ chức mới, Bộ Xây dựng có 22 đơn vị trực thuộc, trong đó Trung tâm Công nghệ thông tin được chuyển thành Cục Chuyển đổi số.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-d3b31522a5b500997d18",
       "title": "Yếu tố khiến giá vàng chưa thể bứt phá trở lại",
