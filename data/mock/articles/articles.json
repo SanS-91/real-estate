@@ -1,9 +1,168 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261130T045145Z",
-  "generated_at": "2026-11-30T04:51:45.975822+00:00",
-  "record_count": 2521,
+  "build_id": "market-news-rss-20261130T065142Z",
+  "generated_at": "2026-11-30T06:51:42.381860+00:00",
+  "record_count": 2527,
   "data": [
+    {
+      "id": "article-market-rss-63ba7bbb72e3176f0b2c",
+      "title": "Hai trường hợp sắp được chuyển sang đất ở mà không mất tiền sử dụng đất",
+      "url": "https://dantri.com.vn/bat-dong-san/hai-truong-hop-sap-duoc-chuyen-sang-dat-o-ma-khong-mat-tien-su-dung-dat-20261130123321643.htm",
+      "category": "market",
+      "module_ids": [
+        "legal"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-30T06:07:52+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Luật Đất đai (sửa đổi) quy định hai trường hợp được chuyển mục đích sử dụng đất sang đất ở mà không phải xin phép cơ quan có thẩm quyền và không phải nộp tiền sử dụng đất.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-fb422b7d4b4658b42ba4",
+      "title": "Bất động sản nghỉ dưỡng Phú Quốc trước bài toán hậu APEC",
+      "url": "https://vnexpress.net/bat-dong-san-nghi-duong-phu-quoc-truoc-bai-toan-hau-apec-5146583.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-30T06:00:23+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "APEC 2027 có thể tạo cú hích cho bất động sản Phú Quốc, song giới đầu tư cũng đối mặt bài toán thanh khoản và hiệu quả khai thác khi sự kiện kết thúc, theo chuyên gia.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-defdb03738d83dc0f9a2",
+      "title": "Novaland tăng tốc thi công Đảo Phượng Hoàng",
+      "url": "https://vnexpress.net/novaland-tang-toc-thi-cong-dao-phuong-hoang-5150515.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-30T06:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [
+        "aqua-city"
+      ],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Các phân khu tại Đảo Phượng Hoàng (Aqua City) đang đồng loạt thi công nhà ở và hạ tầng, hàng nghìn công nhân, kỹ sư cùng hàng trăm máy móc thiết bị cùng đẩy nhanh tiến độ.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-5ec5d116025aafb0eea7",
+      "title": "Townhouse One Era hưởng lợi nhờ liền kề cụm trường học",
+      "url": "https://vnexpress.net/townhouse-one-era-huong-loi-nho-lien-ke-cum-truong-hoc-5150047.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-30T06:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Dãy townhouse tại phân khu Central District, đô thị One Era, nằm cạnh trường Mầm non Kindup và trường Liên cấp quốc tế VAS Saigon, thuận tiện cho các gia đình có con nhỏ.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-4fc7a02add18f9767855",
+      "title": "9 ngân hàng giảm lãi suất huy động trong tháng 11",
+      "url": "https://dantri.com.vn/kinh-doanh/9-ngan-hang-giam-lai-suat-huy-dong-trong-thang-11-20261130112411962.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-30T05:43:52+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Trong tháng 11, có 9 ngân hàng điều chỉnh giảm lãi suất huy động. Trong đó, Agribank hạ lãi suất tiền gửi trực tuyến tới 3,1 điểm phần trăm ở một số kỳ hạn, mức giảm mạnh nhất từ đầu năm.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-b3c9f809373f42d2ee94",
+      "title": "Hưng Yên tìm nhà đầu tư khu đô thị 15.000 tỷ đồng ở Phố Hiến",
+      "url": "https://vnexpress.net/hung-yen-tim-nha-dau-tu-khu-do-thi-15-000-ty-dong-o-pho-hien-5150487.html",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-30T05:20:14+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Khu đô thị mới Liên Phương gần 100 ha nằm giáp Quốc lộ 39 được tỉnh đấu thầu tìm nhà đầu tư.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-13afbc1d17d8b484e3cf",
       "title": "Trí Dương Group khai trương nhà mẫu The Sensia phong cách Tân Đông Dương",
