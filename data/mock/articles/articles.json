@@ -1,9 +1,113 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261130T125139Z",
-  "generated_at": "2026-11-30T12:51:39.608732+00:00",
-  "record_count": 2546,
+  "build_id": "market-news-rss-20261130T145152Z",
+  "generated_at": "2026-11-30T14:51:52.633082+00:00",
+  "record_count": 2551,
   "data": [
+    {
+      "id": "article-market-rss-d3b31522a5b500997d18",
+      "title": "Yếu tố khiến giá vàng chưa thể bứt phá trở lại",
+      "url": "https://dantri.com.vn/kinh-doanh/yeu-to-khien-gia-vang-chua-the-but-pha-tro-lai-20261130194847346.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-30T13:41:37+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Dù được nâng đỡ bởi lực mua bền bỉ từ các ngân hàng trung ương, giá vàng thế giới khó sớm bứt phá trở lại khi áp lực bán gom tiền mặt và chính sách tiền tệ thắt chặt vẫn đang bủa vây.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-ba126b396fb0a31d6461",
+      "title": "Hưng Yên tìm nhà đầu tư cho khu đô thị hơn 15.000 tỷ đồng",
+      "url": "https://dantri.com.vn/bat-dong-san/hung-yen-tim-nha-dau-tu-cho-khu-do-thi-hon-15000-ty-dong-20261130200344830.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-30T13:24:13+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Khu đô thị mới Liên Phương tại phường Phố Hiến và xã Tân Hưng (Hưng Yên) có quy mô gần 98ha, tổng vốn đầu tư hơn 15.171 tỷ đồng, đang được tỉnh tổ chức đấu thầu quốc tế để tìm nhà đầu tư.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-0a70f1fa1b160b50c318",
+      "title": "Hé lộ lý do nhiều thương vụ mua bán, sáp nhập bất động sản \"mắc kẹt\"",
+      "url": "https://dantri.com.vn/bat-dong-san/he-lo-ly-do-nhieu-thuong-vu-mua-ban-sap-nhap-bat-dong-san-mac-ket-20261130174702296.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-30T12:29:11+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "sales"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Hoạt động mua bán, sáp nhập (M&A) bất động sản năm nay vẫn có nhiều giao dịch, nhưng không ít thương vụ mắc kẹt ở khâu đàm phán khi bên bán kỳ vọng giá cao, còn bên mua thận trọng trước rủi ro.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-91de463094e42ef32e00",
+      "title": "Lộ diện 3 tuyến cao tốc nghìn tỷ, dự kiến khởi công trong năm 2027",
+      "url": "https://dantri.com.vn/bat-dong-san/lo-dien-3-tuyen-cao-toc-nghin-ty-du-kien-khoi-cong-trong-nam-2027-20261130191441307.htm",
+      "category": "market",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-30T12:24:41+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Ba tuyến cao tốc dài hơn 430km, tổng vốn đầu tư sơ bộ trên 162.000 tỷ đồng, dự kiến được triển khai từ năm 2027, phấn đấu hoàn thành vào năm 2030.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-ef97cd4b326d17fed144",
       "title": "Lãi suất liên ngân hàng quay lại mức 8,8%/năm",
@@ -219,6 +323,36 @@
         "method": "official-rss",
         "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
         "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-a082148afd885a907655",
+      "title": "Giá căn hộ thứ cấp Hà Nội, TPHCM về quanh mức 60 triệu đồng/m2",
+      "url": "https://dantri.com.vn/bat-dong-san/gia-can-ho-thu-cap-ha-noi-tphcm-ve-quanh-muc-60-trieu-dongm2-20261130151510397.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-30T08:44:40+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc",
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "pricing"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - CBRE cho biết giá bán căn hộ trên thị trường thứ cấp tại Hà Nội và TPHCM trong quý III đều lùi về khoảng 60 triệu đồng/m2.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
         "publication_date_from_feed": true
       }
     },
