@@ -1,9 +1,196 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261130T065142Z",
-  "generated_at": "2026-11-30T06:51:42.381860+00:00",
-  "record_count": 2527,
+  "build_id": "market-news-rss-20261130T084344Z",
+  "generated_at": "2026-11-30T08:43:44.126218+00:00",
+  "record_count": 2534,
   "data": [
+    {
+      "id": "article-market-rss-4dcea53a63414f06eb3c",
+      "title": "Khách sạn Mường Thanh Quy Nhơn thông báo ngừng hoạt động",
+      "url": "https://dantri.com.vn/bat-dong-san/khach-san-muong-thanh-quy-nhon-thong-bao-ngung-hoat-dong-20261130132222704.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-30T08:12:31+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Khách sạn Mường Thanh Quy Nhơn thông báo chính thức ngừng hoạt động kể từ ngày 30/11.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-a81e86bfef104ba3e79a",
+      "title": "TPHCM thi tuyển kiến trúc nút giao đường Võ Văn Kiệt nối dài đến Tây Ninh",
+      "url": "https://dantri.com.vn/thoi-su/tphcm-thi-tuyen-kien-truc-nut-giao-duong-vo-van-kiet-noi-dai-den-tay-ninh-20261130142745353.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-30T08:00:02+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - UBND TPHCM duyệt kế hoạch thi tuyển kiến trúc nút giao Võ Trần Chí, nơi dự kiến có cầu vượt 8 làn xe vượt qua ga đầu mối Tân Kiên.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-8e2ed70779fe252e22b0",
+      "title": "Người dân TPHCM tất bật dỡ nhà, nhường đất để khu Mả Lạng được \"hồi sinh\"",
+      "url": "https://dantri.com.vn/thoi-su/nguoi-dan-tphcm-tat-bat-do-nha-nhuong-dat-de-khu-ma-lang-duoc-hoi-sinh-20261130144206336.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-30T07:42:37+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Những ngày cuối tháng 11, tiếng búa đập tường vang khắp các hẻm nhỏ khu Mả Lạng (TPHCM). Hơn 1.000 hộ dân đang tất bật tháo dỡ nhà, thu dọn đồ đạc di dời để bàn giao mặt bằng chỉnh trang đô thị.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-dea7664c837436a94bb0",
+      "title": "Novaland dùng vốn tại chủ dự án Taekwang để vay gần 2.200 tỷ đồng",
+      "url": "https://vnexpress.net/novaland-dung-von-tai-chu-du-an-taekwang-de-vay-gan-2-200-ty-dong-5150541.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-30T07:16:39+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Hai công ty con của Novaland được cấp hạn mức tín dụng tối đa 2.177 tỷ đồng, được bảo đảm bằng vốn góp tại công ty chủ dự án Taekwang.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-0950e5c276a6d3bd9343",
+      "title": "Ngân hàng cho vay lãi suất bình quân vượt 11% một năm",
+      "url": "https://vnexpress.net/ngan-hang-cho-vay-lai-suat-binh-quan-vuot-11-mot-nam-5150533.html",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-30T07:02:50+00:00",
+      "source_id": "vnexpress-economy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Lãi suất cho vay bình quân tiếp tục đi lên trong tháng 10, lần đầu vượt 11% sau nhiều năm, theo số liệu Ngân hàng Nhà nước mới công bố.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/kinh-doanh.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-b2ec39c4730226be0cf8",
+      "title": "Phường Phú Thuận ở TPHCM thu hồi đất làm cầu Phú Mỹ 2",
+      "url": "https://dantri.com.vn/thoi-su/phuong-phu-thuan-o-tphcm-thu-hoi-dat-lam-cau-phu-my-2-20261130122249717.htm",
+      "category": "legal",
+      "module_ids": [
+        "legal"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-30T06:55:56+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - UBND phường Phú Thuận (TPHCM) công khai danh sách 127 trường hợp bị thu hồi đất để thực hiện dự án cầu Phú Mỹ 2, trong đó có 6 tổ chức, 120 hộ dân và một trường hợp chưa xác định được chủ.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-51e1aa96868db6154f0d",
+      "title": "TP HCM thi tuyển thiết kế nút giao có cầu vượt 8 làn",
+      "url": "https://vnexpress.net/tp-hcm-thi-tuyen-thiet-ke-nut-giao-co-cau-vuot-8-lan-5150529.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-30T06:45:38+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Nút giao Võ Trần Chí trên đoạn nối dài đại lộ Võ Văn Kiệt đến Tây Ninh có cầu vượt 8 làn xe và 4 nhánh rẽ được TP HCM thi tuyển kiến trúc để tìm phương án tối ưu.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-63ba7bbb72e3176f0b2c",
       "title": "Hai trường hợp sắp được chuyển sang đất ở mà không mất tiền sử dụng đất",
