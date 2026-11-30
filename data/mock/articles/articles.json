@@ -1,9 +1,119 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261130T105136Z",
-  "generated_at": "2026-11-30T10:51:36.904512+00:00",
-  "record_count": 2540,
+  "build_id": "market-news-rss-20261130T125139Z",
+  "generated_at": "2026-11-30T12:51:39.608732+00:00",
+  "record_count": 2546,
   "data": [
+    {
+      "id": "article-market-rss-ef97cd4b326d17fed144",
+      "title": "Lãi suất liên ngân hàng quay lại mức 8,8%/năm",
+      "url": "https://thanhnien.vn/lai-suat-lien-ngan-hang-quay-lai-muc-88-nam-185261130185500417.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-30T11:59:00+00:00",
+      "source_id": "thanhnien-banking",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Lãi suất bình quân thị trường liên ngân hàng tăng trở lại, trong khi một ngân hàng giảm mạnh lãi tiết kiệm.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-7e4f98ff4d5e67aa370b",
+      "title": "Tây Ninh phấn đấu giải phóng mặt bằng cho dự án 20.000 tỷ đồng trong 60 ngày",
+      "url": "https://dantri.com.vn/thoi-su/tay-ninh-phan-dau-giai-phong-mat-bang-cho-du-an-20000-ty-dong-trong-60-ngay-20261130183535042.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-30T11:57:40+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "long-an"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Tây Ninh phát động chiến dịch 60 ngày đêm, từ 1/12/2026 đến 1/2/2027, nhằm hoàn thành giải phóng mặt bằng dự án Trục kết nối Long An - Tân Ninh có tổng vốn đầu tư hơn 20.746 tỷ đồng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-68718ec539009e7ad6e7",
+      "title": "Đại gia bất động sản Malaysia trúng đấu giá đất Thủ Thiêm gần 1.772 tỷ đồng",
+      "url": "https://vnexpress.net/dai-gia-bat-dong-san-malaysia-trung-dau-gia-dat-thu-thiem-gan-1-772-ty-dong-5150704.html",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "legal"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-30T11:19:25+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "pricing"
+      ],
+      "importance": 2,
+      "summary": "Tập đoàn bất động sản United Overseas Australia Ldt (UOA) thông qua công ty con trúng đấu giá khu đất hơn 5.000 m2 tại Thủ Thiêm, TP HCM, với giá gần 1.772 tỷ đồng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-a0a7042d4b361b1c2809",
+      "title": "Cao tốc Cam Lâm - Vĩnh Hảo tăng mức thu phí lên 1.900 đồng/km",
+      "url": "https://dantri.com.vn/thoi-su/cao-toc-cam-lam-vinh-hao-tang-muc-thu-phi-len-1900-dongkm-20261130175342777.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-30T11:10:38+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Từ đầu năm 2027, đơn vị khai thác cao tốc Cam Lâm - Vĩnh Hảo (Khánh Hòa) sẽ tăng giá dịch vụ sử dụng đường bộ từ 1.700 đồng/km lên 1.900 đồng/km.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-2d9abc8af6ce1cec6e6a",
       "title": "Hầm chui Cổ Linh dự kiến thông xe trước 30/4/2027",
@@ -266,6 +376,31 @@
       "tags": [],
       "importance": 2,
       "summary": "Lãi suất cho vay bình quân tiếp tục đi lên trong tháng 10, lần đầu vượt 11% sau nhiều năm.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/kinh-doanh.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-6a344c6cf10e689bc57d",
+      "title": "Ngân hàng vẫn cho vay lãi suất bình quân vượt 10% một năm",
+      "url": "https://vnexpress.net/ngan-hang-van-cho-vay-lai-suat-binh-quan-vuot-10-mot-nam-5150533.html",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-30T07:02:50+00:00",
+      "source_id": "vnexpress-economy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Lãi suất cho vay bình quân của các ngân hàng tiếp tục đi lên, duy trì mức trên 10% tháng thứ 6 liên tiếp.",
       "source_verification": {
         "method": "official-rss",
         "feed_url": "https://vnexpress.net/rss/kinh-doanh.rss",
@@ -2009,6 +2144,31 @@
         "method": "official-rss",
         "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
         "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-ae276026ea3013454bdd",
+      "title": "The Aristo đưa cảm hứng ruộng bậc thang vào kiến trúc",
+      "url": "https://vnexpress.net/the-aristo-dua-cam-hung-ruong-bac-thang-vao-kien-truc-5150676.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-28T10:30:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "BYG Project (Malaysia) lấy cảm hứng từ ruộng bậc thang để thiết kế công trình giật cấp, kết hợp cảnh quan xanh do Vscape thực hiện tại Phú Mỹ Hưng The Aristo.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
         "publication_date_from_feed": true
       }
     },
