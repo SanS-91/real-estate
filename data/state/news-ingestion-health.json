@@ -1,47 +1,38 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-11-30T08:43:44.126218+00:00",
+  "checked_at": "2026-11-30T10:51:36.904512+00:00",
   "feeds_configured": 16,
   "feeds_fetched": 16,
-  "accepted_new": 7,
+  "accepted_new": 6,
   "production_written": true,
-  "article_total": 2534,
+  "article_total": 2540,
   "published_by_module": {
-    "market": 3,
-    "legal": 1,
+    "market": 2,
+    "legal": 0,
     "infrastructure": 2,
-    "macro": 1
+    "macro": 2
   },
   "recent_by_module_7d": {
-    "market": 179,
-    "legal": 41,
-    "infrastructure": 105,
-    "macro": 48
+    "market": 175,
+    "legal": 40,
+    "infrastructure": 104,
+    "macro": 50
   },
   "recent_by_module_30d": {
-    "market": 796,
+    "market": 794,
     "legal": 169,
-    "infrastructure": 369,
-    "macro": 241
+    "infrastructure": 370,
+    "macro": 243
   },
   "latest_published_by_module": {
-    "market": "2026-11-30T08:12:31+00:00",
+    "market": "2026-11-30T09:16:00+00:00",
     "legal": "2026-11-30T06:55:56+00:00",
-    "infrastructure": "2026-11-30T08:00:02+00:00",
-    "macro": "2026-11-30T07:02:50+00:00"
+    "infrastructure": "2026-11-30T09:54:18+00:00",
+    "macro": "2026-11-30T09:41:58+00:00"
   },
   "feed_status": [
     {
       "source_id": "vnexpress-real-estate",
-      "status": "parsed",
-      "feed_items": 50,
-      "new": 1,
-      "skipped": 49,
-      "duplicates": 49,
-      "filtered": 0
-    },
-    {
-      "source_id": "thanhnien-real-estate",
       "status": "parsed",
       "feed_items": 50,
       "new": 0,
@@ -50,12 +41,21 @@
       "filtered": 0
     },
     {
+      "source_id": "thanhnien-real-estate",
+      "status": "parsed",
+      "feed_items": 50,
+      "new": 1,
+      "skipped": 49,
+      "duplicates": 49,
+      "filtered": 0
+    },
+    {
       "source_id": "dantri-real-estate",
       "status": "parsed",
       "feed_items": 50,
-      "new": 2,
-      "skipped": 48,
-      "duplicates": 48,
+      "new": 1,
+      "skipped": 49,
+      "duplicates": 49,
       "filtered": 0
     },
     {
@@ -116,19 +116,19 @@
       "source_id": "dantri-business",
       "status": "parsed",
       "feed_items": 50,
-      "new": 0,
-      "skipped": 50,
-      "duplicates": 8,
+      "new": 1,
+      "skipped": 49,
+      "duplicates": 7,
       "filtered": 42
     },
     {
       "source_id": "dantri-current-affairs",
       "status": "parsed",
       "feed_items": 50,
-      "new": 2,
-      "skipped": 48,
-      "duplicates": 7,
-      "filtered": 41
+      "new": 0,
+      "skipped": 50,
+      "duplicates": 8,
+      "filtered": 42
     },
     {
       "source_id": "dantri-legal",
@@ -161,10 +161,10 @@
       "source_id": "thanhnien-policy",
       "status": "parsed",
       "feed_items": 50,
-      "new": 0,
-      "skipped": 50,
+      "new": 1,
+      "skipped": 49,
       "duplicates": 12,
-      "filtered": 38
+      "filtered": 37
     },
     {
       "source_id": "thanhnien-transport",
