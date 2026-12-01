@@ -1,9 +1,251 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261201T005142Z",
-  "generated_at": "2026-12-01T00:51:42.842533+00:00",
-  "record_count": 2561,
+  "build_id": "market-news-rss-20261201T025144Z",
+  "generated_at": "2026-12-01T02:51:44.221393+00:00",
+  "record_count": 2571,
   "data": [
+    {
+      "id": "article-market-rss-54cb9e17c919bbd38ed4",
+      "title": "Sacombank dành 10.000 tỉ đồng cho vay nhà ở với lãi suất từ 10,35%/năm",
+      "url": "https://thanhnien.vn/sacombank-danh-10000-ti-dong-cho-vay-nha-o-voi-lai-suat-tu-1035-nam-185261201091310739.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-01T02:46:00+00:00",
+      "source_id": "thanhnien-banking",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Ngân hàng TMCP Sài Gòn Tài Lộc (Sacombank) dành 10.000 tỉ đồng cho khách hàng vay mua nhà với lãi suất từ 10,35%/năm trong khoảng thời gian cố định 3 năm.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-cab13408bb1cf5bdfd6b",
+      "title": "Xu hướng thay chụp đèn họa tiết giúp nhà cửa thêm cá tính",
+      "url": "https://dantri.com.vn/bat-dong-san/xu-huong-thay-chup-den-hoa-tiet-giup-nha-cua-them-ca-tinh-20261130151610191.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-01T02:25:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Xu hướng dùng chụp đèn họa tiết hoa cỏ, hình học đang được nhiều gia đình ưa chuộng nhờ khả năng điều tiết ánh sáng dịu mắt và tạo điểm nhấn cá tính cho ngôi nhà.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-9751bb9cd4c274dc07d3",
+      "title": "Lô đất xã vùng sâu khởi điểm 110 triệu đồng, đấu giá trúng gần 6,2 tỷ đồng",
+      "url": "https://dantri.com.vn/bat-dong-san/lo-dat-xa-vung-sau-khoi-diem-110-trieu-dong-dau-gia-trung-gan-62-ty-dong-20261201080346174.htm",
+      "category": "market",
+      "module_ids": [
+        "legal"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-01T02:15:29+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Thu hút hơn 20 người tham gia với các mức trả đều trên 4 tỷ đồng, thửa đất 2 mặt tiền vốn là trụ sở Đội Thuế số 1 cũ tại xã Ia Krêl (Gia Lai) đã chốt giá trúng cao gấp hơn 55 lần mức khởi điểm.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-3effa9919a3aaa8a018a",
+      "title": "Giá vàng hôm nay 1.12.2026: Đang giảm về mức thấp nhất trong năm",
+      "url": "https://thanhnien.vn/gia-vang-hom-nay-1122026-dang-giam-ve-muc-thap-nhat-trong-nam-185261201084748152.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-01T02:05:00+00:00",
+      "source_id": "thanhnien-banking",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Giá vàng trong nước có xu hướng giảm về mức thấp nhất trong năm, có sự phân hóa rõ nét giữa các công ty, sự chênh lệch giá giữa các đơn vị từ 1,3 - 1,5 triệu đồng/lượng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-5c2943347a3f85ba5952",
+      "title": "Hà Nội sẽ lập quy hoạch Tổ hợp công nghiệp đường sắt 250ha",
+      "url": "https://dantri.com.vn/bat-dong-san/ha-noi-se-lap-quy-hoach-to-hop-cong-nghiep-duong-sat-250ha-20261201082718849.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-01T02:03:24+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal",
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Tổ hợp công nghiệp đường sắt quy mô khoảng 250ha được thống nhất quy hoạch tại khu vực xã Chuyên Mỹ và xã Ứng Hòa, Hà Nội, phục vụ cả đường sắt quốc gia, đô thị và tốc độ cao.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-2c914ce582eb71bc0520",
+      "title": "Bất động sản ven sông khu Nam TP HCM hưởng lợi từ hạ tầng",
+      "url": "https://vnexpress.net/bat-dong-san-ven-song-khu-nam-tp-hcm-huong-loi-tu-ha-tang-5150810.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-01T02:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Dự án mở rộng đường Nguyễn Tất Thành, xây cầu Thủ Thiêm 4 và nâng cấp đường Đào Trí giúp cải thiện khả năng kết nối khu Nam TP HCM, mở thêm dư địa bất động sản khu vực.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-e46d3c93a066c0375d8c",
+      "title": "Triển vọng đầu tư từ mô hình căn hộ đa công năng M Riverside Danang",
+      "url": "https://vnexpress.net/trien-vong-dau-tu-tu-mo-hinh-can-ho-da-cong-nang-m-riverside-danang-5149780.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-01T01:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "M Riverside Danang phát triển theo mô hình kết hợp không gian làm việc, sinh sống và nghỉ dưỡng, hướng đến nhiều nhóm khách thuê tại Đà Nẵng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-9def0705180ac1c2e292",
+      "title": "5 yếu tố tạo giá trị cho phân khu Izumi Gardenia",
+      "url": "https://vnexpress.net/5-yeu-to-tao-gia-tri-cho-phan-khu-izumi-gardenia-5150659.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-01T01:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [
+        "izumi-city"
+      ],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "Phân khu Izumi Gardenia tại Izumi City được quy hoạch để đáp ứng 5 giá trị xanh - tinh tế - thư thái - riêng tư - kết nối, kỳ vọng thu hút các gia đình đa thế hệ.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-5724ec62c43a2cde1dc5",
+      "title": "The Heritage Tay Ninh: Tâm điểm đô thị đa trải nghiệm giữa miền đất giàu bản sắc",
+      "url": "https://dantri.com.vn/bat-dong-san/the-heritage-tay-ninh-tam-diem-do-thi-da-trai-nghiem-giua-mien-dat-giau-ban-sac-20261130175446806.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-01T01:00:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Tây Ninh có sức hút du lịch riêng nhờ sự kết hợp giữa cảnh quan thiên nhiên, văn hóa và lịch sử. Những điểm đến như núi Bà Đen, hồ Dầu Tiếng hay Tòa Thánh Cao Đài, góp phần tạo nên sự đa dạng cho các hành trình khám phá địa phương.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-18746300d3fcebba1fac",
       "title": "Giá vàng giảm, người mua đỉnh lịch sử tạm lỗ hơn 60 triệu đồng/lượng",
@@ -26,6 +268,31 @@
         "method": "official-rss",
         "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
         "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-ccae33a7758319cb927d",
+      "title": "Người mua nhà bắt đầu tìm căn hộ giảm giá sâu",
+      "url": "https://vnexpress.net/nguoi-mua-nha-bat-dau-tim-can-ho-giam-gia-sau-5149096.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-30T23:14:43+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Sau thời gian dài quan sát, người mua ở thực và nhà đầu tư bắt đầu tìm kiếm căn hộ hoàn thiện, có vị trí thuận lợi và giá giảm 20-30% để xuống tiền.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
         "publication_date_from_feed": true
       }
     },
