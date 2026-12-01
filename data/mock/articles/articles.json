@@ -1,9 +1,248 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261201T025144Z",
-  "generated_at": "2026-12-01T02:51:44.221393+00:00",
-  "record_count": 2571,
+  "build_id": "market-news-rss-20261201T045139Z",
+  "generated_at": "2026-12-01T04:51:39.946760+00:00",
+  "record_count": 2581,
   "data": [
+    {
+      "id": "article-market-rss-83a45caa13bf88e13099",
+      "title": "Ô tô khách cháy trơ khung trên cao tốc Nội Bài - Lào Cai",
+      "url": "https://dantri.com.vn/thoi-su/o-to-khach-chay-tro-khung-tren-cao-toc-noi-bai-lao-cai-20261201111125482.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-01T04:18:18+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Theo CSGT, chiếc ô tô khách đang di chuyển trên cao tốc Nội Bài - Lào Cai bất ngờ bốc cháy ngùn ngụt. Rất may, vụ việc không làm ai bị thương.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-79720e8e04c8dfdd8f15",
+      "title": "Công binh dùng mìn phá những tảng đá lớn vùi lấp đoạn quốc lộ 15D",
+      "url": "https://dantri.com.vn/thoi-su/cong-binh-dung-min-pha-nhung-tang-da-lon-vui-lap-doan-quoc-lo-15d-20261201105110157.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-01T04:07:29+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Đơn vị công binh đã nổ mìn phá những tảng đá có đường kính lớn chồng lên nhau, vùi lấp quốc lộ 15D ở tỉnh Quảng Trị. Các lực lượng đang khẩn trương thu dọn đất đá để sớm thông đường.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-16263b711f74f211cfad",
+      "title": "Siêu nút giao kết nối sân bay Long Thành có thể thông xe trước ngày 20/12",
+      "url": "https://dantri.com.vn/thoi-su/sieu-nut-giao-ket-noi-san-bay-long-thanh-co-the-thong-xe-truoc-ngay-2012-20261201102222209.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-01T04:07:01+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - PMU 85 đề xuất đưa nút giao Tân Hiệp tại điểm cuối cao tốc Bến Lức - Long Thành vào khai thác; đồng thời nâng tốc độ cao tốc Biên Hòa - Vũng Tàu lên 100km/h, gỡ bỏ hạn chế loại phương tiện.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-1aafd3444954b45bbb9d",
+      "title": "Loạt cổ phiếu bất động sản giảm 60-94%, giá chỉ ngang cốc trà đá",
+      "url": "https://dantri.com.vn/bat-dong-san/loat-co-phieu-bat-dong-san-giam-60-94-gia-chi-ngang-coc-tra-da-20261201094912065.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-01T03:44:30+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Chịu sức ép từ làn sóng bán giải chấp cổ phiếu lãnh đạo, lãi suất neo cao và gánh nặng đáo hạn trái phiếu cuối năm, hàng loạt cổ phiếu địa ốc đã thủng mệnh giá.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-f3b25ffece22be534b94",
+      "title": "Vinhomes Hải Vân Bay kiến tạo tổ ấm cho người miền Trung xa quê",
+      "url": "https://dantri.com.vn/bat-dong-san/vinhomes-hai-van-bay-kien-tao-to-am-cho-nguoi-mien-trung-xa-que-20261201100417743.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-01T03:33:26+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc",
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [
+        "vinhomes"
+      ],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Với Việt kiều và những người miền Trung thành đạt đang sống tại Hà Nội, TPHCM, mỗi chuyến về quê dịp Tết không chỉ là cuộc thăm thân ngắn ngày mà còn khơi dậy mong muốn có một nơi để gia đình gặp gỡ thường xuyên hơn.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-edaf5701e406e1b2e27f",
+      "title": "Giá vàng thế giới đảo chiều giảm: Vì sao chuyên gia vẫn lạc quan?",
+      "url": "https://dantri.com.vn/kinh-doanh/gia-vang-the-gioi-dao-chieu-giam-vi-sao-chuyen-gia-van-lac-quan-20261201073508229.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-01T03:18:46+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Dù liên tục chịu sức ép bán tháo và lùi sâu so với đỉnh lịch sử, giá vàng vẫn được giới phân tích quốc tế đánh giá cao về tiềm năng phục hồi dài hạn.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-a445d78a82c6c92efeea",
+      "title": "M RIVERSIDE DANANG: Khả năng khai thác đa dạng từ mô hình Work - Live - Resort",
+      "url": "https://dantri.com.vn/bat-dong-san/m-riverside-danang-kha-nang-khai-thac-da-dang-tu-mo-hinh-work-live-resort-20261201092632648.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-01T03:00:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Làn sóng làm việc từ xa đang đưa Đà Nẵng trở thành điểm đến mới của cộng đồng Digital Nomad quốc tế - những người vừa làm việc trực tuyến, vừa dịch chuyển và trải nghiệm cuộc sống tại nhiều điểm đến khác nhau.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-9987bd0d2f05616866c8",
+      "title": "Mô hình tích hợp tại The Heritage Tay Ninh",
+      "url": "https://vnexpress.net/mo-hinh-tich-hop-tai-the-heritage-tay-ninh-5150809.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-01T03:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "The Heritage Tay Ninh phát triển mô hình đô thị đa chức năng, tích hợp 38 tiện ích và hệ thống nhà phố thương mại, khai thác lợi thế kết nối các điểm du lịch tại Tây Ninh.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-e3b4bc676e3df95f3770",
+      "title": "Biệt thự song lập tại Vinhomes Global Gate Hạ Long: Trọn nếp nhà, rộng mở tương lai",
+      "url": "https://dantri.com.vn/bat-dong-san/biet-thu-song-lap-tai-vinhomes-global-gate-ha-long-tron-nep-nha-rong-mo-tuong-lai-20261201093952042.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-01T02:48:47+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [
+        "vinhomes"
+      ],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Sở hữu diện tích 162m², khoảng sân vườn riêng, dòng biệt thự song lập tại Vinhomes Global Gate Hạ Long không chỉ là tổ ấm xứng tầm cho gia đình nhiều thế hệ, mà còn mở ra lựa chọn lập nghiệp, kinh doanh với các mô hình dịch vụ cao cấp ngay tại nhà.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-54cb9e17c919bbd38ed4",
       "title": "Sacombank dành 10.000 tỉ đồng cho vay nhà ở với lãi suất từ 10,35%/năm",
@@ -29,6 +268,34 @@
         "method": "official-rss",
         "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
         "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-88e48d586819829c682c",
+      "title": "Người dân làm công trình, trồng cây dọc quốc lộ nghi \"đón đầu\" dự án",
+      "url": "https://dantri.com.vn/thoi-su/nguoi-dan-lam-cong-trinh-trong-cay-doc-quoc-lo-nghi-don-dau-du-an-20261130154739014.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-01T02:39:12+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Nhiều hộ dân tại phường Hoàng Mai (Nghệ An) làm công trình, trồng cây dọc tuyến quốc lộ 48D nghi để \"đón đầu\" dự án mở đường nghìn tỷ.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
         "publication_date_from_feed": true
       }
     },
