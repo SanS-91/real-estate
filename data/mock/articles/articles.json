@@ -1,9 +1,143 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261130T232921Z",
-  "generated_at": "2026-11-30T23:29:21.160368+00:00",
-  "record_count": 2556,
+  "build_id": "market-news-rss-20261201T005142Z",
+  "generated_at": "2026-12-01T00:51:42.842533+00:00",
+  "record_count": 2561,
   "data": [
+    {
+      "id": "article-market-rss-18746300d3fcebba1fac",
+      "title": "Giá vàng giảm, người mua đỉnh lịch sử tạm lỗ hơn 60 triệu đồng/lượng",
+      "url": "https://dantri.com.vn/kinh-doanh/gia-vang-giam-nguoi-mua-dinh-lich-su-tam-lo-hon-60-trieu-dongluong-20261201062529343.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-30T23:37:20+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Biên độ mua - bán trong nước tiếp tục neo cao 5 triệu đồng/lượng, khiến người mua vàng miếng SJC và vàng nhẫn vùng đỉnh tạm lỗ hơn 60 triệu đồng/lượng, mất hơn 31% vốn.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-2de05a3ade1a5fac2324",
+      "title": "Người mua nhà bắt đầu săn căn hộ giảm giá sâu",
+      "url": "https://vnexpress.net/nguoi-mua-nha-bat-dau-san-can-ho-giam-gia-sau-5149096.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-30T23:14:43+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Sau thời gian dài quan sát, người mua ở thực và nhà đầu tư bắt đầu tìm kiếm căn hộ hoàn thiện, có vị trí thuận lợi và giá giảm 20-30% để xuống tiền.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-5ba3e762c46b286f5cfc",
+      "title": "Biến nhà cũ bỏ hoang 20 năm thành 'bảo tàng ký ức' gia đình",
+      "url": "https://vnexpress.net/bien-nha-cu-bo-hoang-20-nam-thanh-bao-tang-ky-uc-gia-dinh-5150583.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-30T23:06:32+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Ngôi nhà được cải tạo theo hướng lưu giữ dấu ấn sinh hoạt của nhiều thế hệ, đồng thời bổ sung không gian phục vụ nhu cầu sử dụng hiện tại.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-61a7061c186812d39a7c",
+      "title": "HoREA đề xuất cơ chế đặc thù gỡ 4 dự án treo hơn 20 năm tại TP HCM",
+      "url": "https://vnexpress.net/horea-de-xuat-co-che-dac-thu-go-4-du-an-treo-hon-20-nam-tai-tp-hcm-5150767.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-30T23:05:16+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "Hiệp hội Bất động sản TP HCM (HoREA) kiến nghị thay chủ đầu tư thứ cấp yếu kém, điều chỉnh quy hoạch để gỡ bốn dự án tồn đọng hơn 20 năm.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-ddb82b9812f6b57dbe2c",
+      "title": "Diện mạo những dự án rút ngắn thời gian TP HCM đến sân bay Long Thành",
+      "url": "https://vnexpress.net/dien-mao-nhung-du-an-rut-ngan-thoi-gian-tp-hcm-den-san-bay-long-thanh-5150094.html",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-11-30T23:00:00+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Các tuyến cao tốc nối Long Thành, Biên Hoà, Bến Lức cơ bản hoàn thiện cùng đường T1, T2, 25C... giúp liên kết, rút ngắn thời gian từ trung tâm TP HCM đến sân bay lớn nhất nước.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-b636f5713aef9a504e7b",
       "title": "Dự án tháp đôi ở chợ Sắt vẫn là bãi cỏ sau 5 năm",
