@@ -1,9 +1,149 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261201T105141Z",
-  "generated_at": "2026-12-01T10:51:41.878204+00:00",
-  "record_count": 2601,
+  "build_id": "market-news-rss-20261201T125143Z",
+  "generated_at": "2026-12-01T12:51:43.581898+00:00",
+  "record_count": 2606,
   "data": [
+    {
+      "id": "article-market-rss-dc120e6b30ae3a9fa545",
+      "title": "“Chuyện của Thanh Xuân Vol.3”: Đặc quyền nghệ thuật dành cho chủ sở hữu Thanh Xuan Valley",
+      "url": "https://dantri.com.vn/bat-dong-san/chuyen-cua-thanh-xuan-vol3-dac-quyen-nghe-thuat-danh-cho-chu-so-huu-thanh-xuan-valley-20261201182625636.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-01T11:39:03+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Những tràng pháo tay kéo dài khép lại hai đêm nhạc \"Chuyện của Thanh Xuân Vol.3 - Nơi ta bắt đầu\", chương trình nghệ thuật giàu cảm xúc do BIM Land tổ chức như lời tri ân trao tới những chủ sở hữu đã tin tưởng và đồng hành cùng Thanh Xuan Valley.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-c5ca983ee447326179cf",
+      "title": "Bay hiệu chuẩn siêu sân bay Long Thành",
+      "url": "https://thanhnien.vn/bay-hieu-chuan-sieu-san-bay-long-thanh-185261201181354954.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-01T11:23:00+00:00",
+      "source_id": "thanhnien-policy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Theo kế hoạch, tàu bay hiệu chuẩn chuyên dụng Beechcraft B300 mang số hiệu T7-CAL, xuất phát từ sân bay Tân Sơn Nhất, thực hiện các bài bay kiểm tra, hiệu chuẩn hệ thống hạ cánh chính xác ILS/DME, hệ thống đèn chỉ thị góc tiếp cận chính xác PAPI và hệ thống đèn tiếp cận ALS tại Cảng hàng không quốc ",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/chinh-sach-phat-trien.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-3ab8778e2ef74e7303c0",
+      "title": "Hàng nghìn căn hộ TPHCM mở bán cuối năm, giá có giảm như người mua kỳ vọng?",
+      "url": "https://dantri.com.vn/bat-dong-san/hang-nghin-can-ho-tphcm-mo-ban-cuoi-nam-gia-co-giam-nhu-nguoi-mua-ky-vong-20261201171549085.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-01T11:22:30+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "supply",
+        "pricing"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Quý IV, thị trường TPHCM có thể đón 6.000-10.000 căn hộ mở bán mới. Nhiều người có sẵn tiền vẫn chờ giá giảm sâu hơn. Tuy nhiên, giới chuyên gia cho rằng giá căn hộ khó giảm mạnh, nếu có điều chỉnh thì chủ yếu qua chính sách bán hàng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-738f97500435a6386b2f",
+      "title": "Hà Nội lấy ý kiến quy hoạch 28 nhà ga ưu tiên: Metro tạo giá trị cho bất động sản ra sao?",
+      "url": "https://dantri.com.vn/bat-dong-san/ha-noi-lay-y-kien-quy-hoach-28-nha-ga-uu-tien-metro-tao-gia-tri-cho-bat-dong-san-ra-sao-20261201164744242.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-01T11:08:59+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal",
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Theo Savills, vị trí gần nhà ga metro là một lợi thế nhưng chưa đủ bảo đảm bất động sản tăng giá. Khả năng kết nối, quy hoạch và nhu cầu thực tế mới quyết định giá trị dài hạn.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-4cadf3affc17239b3f1e",
+      "title": "Bay hiệu chuẩn đường băng thứ 2 trước ngày khai thác sân bay Long Thành",
+      "url": "https://dantri.com.vn/thoi-su/bay-hieu-chuan-duong-bang-thu-2-truoc-ngay-khai-thac-san-bay-long-thanh-20261201170740231.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-01T10:46:49+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Từ ngày 30/11 đến 3/12, Tổng Công ty Quản lý bay Việt Nam phối hợp với các đơn vị tổ chức bay hiệu chuẩn hệ thống thiết bị dẫn đường và đèn hiệu hàng không tại đường băng thứ 2 sân bay Long Thành.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-e2698b12ec65d459c7ab",
       "title": "Hà Nội sắp đấu giá 15 thửa đất, giá khởi điểm gây chú ý",
