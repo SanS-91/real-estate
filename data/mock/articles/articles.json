@@ -1,9 +1,228 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261201T065139Z",
-  "generated_at": "2026-12-01T06:51:39.929804+00:00",
-  "record_count": 2586,
+  "build_id": "market-news-rss-20261201T085137Z",
+  "generated_at": "2026-12-01T08:51:37.858510+00:00",
+  "record_count": 2594,
   "data": [
+    {
+      "id": "article-market-rss-517462a651a796836d8c",
+      "title": "Đề xuất dự án hơn 3.100 tỷ đồng cung ứng xăng dầu từ Nghệ An sang Lào",
+      "url": "https://dantri.com.vn/kinh-doanh/de-xuat-du-an-hon-3100-ty-dong-cung-ung-xang-dau-tu-nghe-an-sang-lao-20261201142339085.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-01T08:07:06+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "supply",
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Dự án xây dựng hạ tầng kỹ thuật cung ứng xăng dầu Việt - Lào (đoạn trên lãnh thổ Việt Nam) có ý nghĩa trong việc đa dạng hóa nguồn cung, góp phần bảo đảm an ninh năng lượng cho nước bạn Lào.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-a50a74e586e458b9481a",
+      "title": "Tự nguyện rút tiến độ thi công 1 năm, Tập đoàn Sơn Hải vẫn bị nhắc nhở",
+      "url": "https://thanhnien.vn/tu-nguyen-rut-tien-do-thi-cong-1-nam-tap-doan-son-hai-van-bi-nhac-nho-185261201084711981.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-01T07:26:00+00:00",
+      "source_id": "thanhnien-policy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Sau khi UBND tỉnh Đắk Lắk ra văn bản về việc chấn chỉnh, đẩy nhanh tiến độ thi công dự án tuyến đường ven biển tỉnh Phú Yên (cũ), đoạn kết nối huyện Tuy An - TP.Tuy Hòa (giai đoạn 1), Công ty TNHH Tập đoàn Sơn Hải (gọi tắt là Tập đoàn Sơn Hải) đã có phản hồi.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/chinh-sach-phat-trien.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-4d47ea7a4afcb020dea0",
+      "title": "TPHCM đặt mốc thời hạn xử lý toàn bộ 429 công trình, dự án tồn đọng",
+      "url": "https://dantri.com.vn/thoi-su/tphcm-dat-moc-thoi-han-xu-ly-toan-bo-429-cong-trinh-du-an-ton-dong-20261201133015815.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-01T07:23:06+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - UBND TPHCM yêu cầu 7 cơ quan, đơn vị tập trung tháo gỡ vướng mắc cho 429 công trình, dự án còn tồn đọng, hoàn thành trước ngày 15/12. Người đứng đầu có thể bị xem xét trách nhiệm nếu chậm trễ.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-14b0d5143b619c2e1f1f",
+      "title": "Hai sân bay phối hợp tìm đồng hồ Rolex gần 600 triệu đồng cho khách ở TPHCM",
+      "url": "https://dantri.com.vn/thoi-su/hai-san-bay-phoi-hop-tim-dong-ho-rolex-gan-600-trieu-dong-cho-khach-o-tphcm-20261201124636779.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-01T07:11:16+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Một hành khách làm thủ tục tại sân bay Tân Sơn Nhất (TPHCM) vô tình thất lạc đồng hồ Rolex gần 600 triệu đồng. Lực lượng chức năng hai sân bay đã nhanh chóng xác minh và tìm lại tài sản.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-d184db2496e93e9b59e2",
+      "title": "Giá bán vàng SJC giảm hơn 1 triệu đồng/lượng sau hai phiên, chênh lệch mua - bán thu hẹp",
+      "url": "https://dantri.com.vn/kinh-doanh/gia-ban-vang-sjc-giam-hon-1-trieu-dongluong-sau-hai-phien-chenh-lech-mua-ban-thu-hep-20261201124806594.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-01T07:08:01+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "pricing"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Lúc 11h30 ngày 1/12, giá vàng miếng SJC được Công ty SJC và DOJI niêm yết ở mức 130,4-134,9 triệu đồng/lượng (mua vào - bán ra).",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-86c96f571e17d8351bb1",
+      "title": "Cơ quan thuế nắm dữ liệu hơn 14 tỷ giao dịch thương mại điện tử",
+      "url": "https://dantri.com.vn/kinh-doanh/co-quan-thue-nam-du-lieu-hon-14-ty-giao-dich-thuong-mai-dien-tu-20261201132431869.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-01T06:44:12+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "sales"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Cơ quan thuế đã hình thành kho dữ liệu thương mại điện tử với hơn 14 tỷ lượt giao dịch, đồng thời tăng quản lý người bán hàng online, KOL, KOC và các nền tảng số.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-898f299d3d866f8fadab",
+      "title": "Masterise Homes chính thức bàn giao Masteri Rivera Danang, hiện thực hóa ‘Nơi nhịp sống giao hòa’",
+      "url": "https://thanhnien.vn/masterise-homes-chinh-thuc-ban-giao-masteri-rivera-danang-hien-thuc-hoa-noi-nhip-song-giao-hoa-185261201134835153.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-01T06:42:00+00:00",
+      "source_id": "thanhnien-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [
+        "masterise"
+      ],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "Ngày 29.11.2026, Masterise Homes chính thức tổ chức Lễ bàn giao dự án Masteri Rivera Danang, chào đón cư dân về tổ ấm mới. Với tiến độ bàn giao đúng cam kết, chất lượng căn hộ hoàn thiện theo tiêu chuẩn Masteri Collection và nền tảng pháp lý vững vàng, dự án góp phần hiện thực hóa chuẩn sống quốc tế",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-3dd01122e841bfd4049c",
+      "title": "Cao tốc Diễn Châu - Bãi Vọt tăng phí từ 2027",
+      "url": "https://vnexpress.net/cao-toc-dien-chau-bai-vot-tang-phi-tu-2027-5150949.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-01T06:24:33+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Từ 1/1/2027, ôtô dưới 12 chỗ đi hết cao tốc Diễn Châu - Bãi Vọt phải trả gần 94.000 đồng, tăng hơn 11.000 đồng so với hiện nay.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-c4951b9124eef7a726e1",
       "title": "Lính đặc công phô diễn kỹ năng biểu diễn tại sân bay Gia Lâm",
