@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261201T145149Z",
-  "generated_at": "2026-12-01T14:51:49.314568+00:00",
-  "record_count": 2612,
+  "build_id": "market-news-rss-20261201T161720Z",
+  "generated_at": "2026-12-01T16:17:20.273591+00:00",
+  "record_count": 2613,
   "data": [
     {
       "id": "article-market-rss-9548bd97878935a877bc",
@@ -55,6 +55,36 @@
         "method": "official-rss",
         "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
         "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-19719b1d3e9d3815118e",
+      "title": "Xây nhà không cần giấy phép ở TP HCM vẫn phải thông báo khởi công",
+      "url": "https://vnexpress.net/xay-nha-khong-can-giay-phep-o-tp-hcm-van-phai-thong-bao-khoi-cong-5151184.html",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-01T14:11:55+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "Nhà ở dưới 7 tầng được miễn giấy phép xây dựng tại TP HCM vẫn phải thông báo khởi công, tuân thủ quy hoạch và chịu giám sát, kiểm tra trong suốt quá trình thi công.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
         "publication_date_from_feed": true
       }
     },
