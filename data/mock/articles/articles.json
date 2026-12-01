@@ -1,9 +1,171 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261201T125143Z",
-  "generated_at": "2026-12-01T12:51:43.581898+00:00",
-  "record_count": 2606,
+  "build_id": "market-news-rss-20261201T145149Z",
+  "generated_at": "2026-12-01T14:51:49.314568+00:00",
+  "record_count": 2612,
   "data": [
+    {
+      "id": "article-market-rss-9548bd97878935a877bc",
+      "title": "Metro số 1 thường xuyên đông nghẹt khách, TP.HCM quyết định tăng chuyến",
+      "url": "https://thanhnien.vn/metro-so-1-thuong-xuyen-dong-nghet-khach-tphcm-quyet-dinh-tang-chuyen-185261201212621547.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-01T14:28:00+00:00",
+      "source_id": "thanhnien-policy",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Từ 2.12, tuyến đường sắt đô thị số 1 (Bến Thành - Suối Tiên) chính thức áp dụng biểu đồ chạy tàu mới với thời gian hoạt động kéo dài hơn, tần suất tàu chạy nhiều hơn.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/chinh-sach-phat-trien.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-652380fcdcc7e8b45a12",
+      "title": "Trúng đấu giá hơn 7 năm chưa nhận đất, doanh nghiệp được Phó Thủ tướng gỡ vướng",
+      "url": "https://dantri.com.vn/bat-dong-san/trung-dau-gia-hon-7-nam-chua-nhan-dat-doanh-nghiep-duoc-pho-thu-tuong-go-vuong-20261201171743404.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-01T14:14:33+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Chiều 1/12, Phó Thủ tướng Hồ Quốc Dũng chủ trì cuộc họp với Bộ Tài chính, Bộ Nông nghiệp và Môi trường, Bộ Tư pháp, Văn phòng Chính phủ, UBND tỉnh Hưng Yên, VCCI về kiến nghị của Công ty Cổ phần Dragonmats 1.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-909cdf8ce4613a604be6",
+      "title": "Ba hãng hàng không đồng loạt lên tiếng về việc lùi khai thác sân bay Long Thành",
+      "url": "https://thanhnien.vn/ba-hang-hang-khong-dong-loat-len-tieng-ve-viec-lui-khai-thac-san-bay-long-thanh-18526120121092944.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-01T14:11:00+00:00",
+      "source_id": "thanhnien-policy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Ba hãng hàng không trong nước gồm Tổng công ty Hàng không Việt Nam (Vietnam Airlines - VNA), Công ty CP Hàng không Vietjet và Công ty CP Hàng không Lữ hành Việt Nam (Vietravel Airlines) vừa lần lượt gửi văn bản chính thức tới Bộ Xây dựng, Cục Hàng không Việt Nam và Tổng công ty Cảng hàng không (ACV)",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/chinh-sach-phat-trien.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-6b3f97dbdb873bb5b39e",
+      "title": "Metro số 1 TPHCM tăng chuyến phục vụ dịp Noel và ngày cuối năm",
+      "url": "https://dantri.com.vn/thoi-su/metro-so-1-tphcm-tang-chuyen-phuc-vu-dip-noel-va-ngay-cuoi-nam-20261201203842449.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-01T14:00:12+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Tuyến Metro Bến Thành - Suối Tiên sẽ chạy 264 chuyến tàu vào ngày 24/12 và 31/12, nhiều hơn 18 chuyến so với ngày thường.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-9f0a4557cda35b2d54cb",
+      "title": "Đấu giá khu đất và tòa nhà 9 tầng của trường cao đẳng, khởi điểm gần 416 tỷ đồng",
+      "url": "https://dantri.com.vn/kinh-doanh/dau-gia-khu-dat-va-toa-nha-9-tang-cua-truong-cao-dang-khoi-diem-gan-416-ty-dong-20261201184917993.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-01T13:36:55+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Tài sản tại số 138 Hà Huy Giáp, phường An Phú Đông, TPHCM của Trường Cao đẳng Kinh tế - Công nghệ TPHCM bị kê biên để thi hành án, sau nhiều lần Agribank rao bán khoản nợ của trường không thành.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-e01a47ba78e81dd91b59",
+      "title": "Chính phủ thông qua hồ sơ thành lập 16 phường thuộc tỉnh Vĩnh Long",
+      "url": "https://dantri.com.vn/bat-dong-san/chinh-phu-thong-qua-ho-so-thanh-lap-16-phuong-thuoc-tinh-vinh-long-20261201183504939.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-01T12:53:48+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Chính phủ thông qua hồ sơ Đề án thành lập 16 phường thuộc tỉnh Vĩnh Long, giao Bộ Nội vụ hoàn thiện hồ sơ, trình Ủy ban Thường vụ Quốc hội xem xét theo quy định.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-dc120e6b30ae3a9fa545",
       "title": "“Chuyện của Thanh Xuân Vol.3”: Đặc quyền nghệ thuật dành cho chủ sở hữu Thanh Xuan Valley",
