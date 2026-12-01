@@ -68,6 +68,32 @@
         }
       ],
       "conflict": false
+    },
+    "masteri-thao-dien|2026-12": {
+      "fingerprint": "50c88a18f52eeebac3fe9e68532210a4f1e5db9e79ec94a5e71168e4c11639e3",
+      "period": "2026-12",
+      "target_id": "masteri-thao-dien",
+      "first_checked_at": "2026-12-01T19:34:50.264731+00:00",
+      "checks": [
+        {
+          "run_id": "46727849371",
+          "checked_at": "2026-12-01T19:34:50.264731+00:00"
+        }
+      ],
+      "conflict": false
+    },
+    "the-panorama|2026-12": {
+      "fingerprint": "afd7195e0b875d7917a08aaae5b4bb462ea21fee8bc704d1db9353f3d0f0dec2",
+      "period": "2026-12",
+      "target_id": "the-panorama",
+      "first_checked_at": "2026-12-01T19:34:50.264731+00:00",
+      "checks": [
+        {
+          "run_id": "46727849371",
+          "checked_at": "2026-12-01T19:34:50.264731+00:00"
+        }
+      ],
+      "conflict": false
     }
   }
 }
