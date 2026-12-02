@@ -1,52 +1,52 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-02T00:51:38.937191+00:00",
+  "checked_at": "2026-12-02T02:51:43.016924+00:00",
   "feeds_configured": 16,
   "feeds_fetched": 16,
-  "accepted_new": 5,
+  "accepted_new": 7,
   "production_written": true,
-  "article_total": 2618,
+  "article_total": 2625,
   "published_by_module": {
-    "market": 4,
-    "legal": 0,
-    "infrastructure": 1,
-    "macro": 0
+    "market": 0,
+    "legal": 1,
+    "infrastructure": 3,
+    "macro": 3
   },
   "recent_by_module_7d": {
-    "market": 199,
-    "legal": 42,
-    "infrastructure": 121,
-    "macro": 51
+    "market": 194,
+    "legal": 44,
+    "infrastructure": 124,
+    "macro": 52
   },
   "recent_by_module_30d": {
-    "market": 831,
-    "legal": 177,
-    "infrastructure": 389,
-    "macro": 246
+    "market": 825,
+    "legal": 179,
+    "infrastructure": 391,
+    "macro": 247
   },
   "latest_published_by_module": {
     "market": "2026-12-01T23:31:08+00:00",
-    "legal": "2026-12-01T14:11:55+00:00",
-    "infrastructure": "2026-12-01T17:00:00+00:00",
-    "macro": "2026-12-01T07:08:01+00:00"
+    "legal": "2026-12-02T01:54:53+00:00",
+    "infrastructure": "2026-12-02T02:00:00+00:00",
+    "macro": "2026-12-02T02:07:35+00:00"
   },
   "feed_status": [
     {
       "source_id": "vnexpress-real-estate",
       "status": "parsed",
       "feed_items": 50,
-      "new": 2,
-      "skipped": 48,
-      "duplicates": 48,
+      "new": 0,
+      "skipped": 50,
+      "duplicates": 50,
       "filtered": 0
     },
     {
       "source_id": "thanhnien-real-estate",
       "status": "parsed",
       "feed_items": 50,
-      "new": 1,
-      "skipped": 49,
-      "duplicates": 49,
+      "new": 0,
+      "skipped": 50,
+      "duplicates": 50,
       "filtered": 0
     },
     {
@@ -64,17 +64,17 @@
       "feed_items": 50,
       "new": 0,
       "skipped": 50,
-      "duplicates": 4,
-      "filtered": 46
+      "duplicates": 3,
+      "filtered": 47
     },
     {
       "source_id": "vnexpress-current-affairs",
       "status": "parsed",
       "feed_items": 50,
-      "new": 2,
-      "skipped": 48,
-      "duplicates": 8,
-      "filtered": 40
+      "new": 1,
+      "skipped": 49,
+      "duplicates": 10,
+      "filtered": 39
     },
     {
       "source_id": "vnexpress-legal",
@@ -116,18 +116,18 @@
       "source_id": "dantri-business",
       "status": "parsed",
       "feed_items": 50,
-      "new": 0,
-      "skipped": 50,
-      "duplicates": 7,
+      "new": 1,
+      "skipped": 49,
+      "duplicates": 6,
       "filtered": 43
     },
     {
       "source_id": "dantri-current-affairs",
       "status": "parsed",
       "feed_items": 50,
-      "new": 0,
-      "skipped": 50,
-      "duplicates": 9,
+      "new": 3,
+      "skipped": 47,
+      "duplicates": 6,
       "filtered": 41
     },
     {
@@ -152,9 +152,9 @@
       "source_id": "thanhnien-banking",
       "status": "parsed",
       "feed_items": 50,
-      "new": 0,
-      "skipped": 50,
-      "duplicates": 29,
+      "new": 2,
+      "skipped": 48,
+      "duplicates": 27,
       "filtered": 21
     },
     {

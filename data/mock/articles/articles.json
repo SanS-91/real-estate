@@ -1,9 +1,199 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261202T005138Z",
-  "generated_at": "2026-12-02T00:51:38.937191+00:00",
-  "record_count": 2618,
+  "build_id": "market-news-rss-20261202T025143Z",
+  "generated_at": "2026-12-02T02:51:43.016924+00:00",
+  "record_count": 2625,
   "data": [
+    {
+      "id": "article-market-rss-fdd799c3a74bbdb3b218",
+      "title": "Giá vàng trong nước, thế giới cùng giảm",
+      "url": "https://dantri.com.vn/kinh-doanh/gia-vang-trong-nuoc-the-gioi-cung-giam-20261202005303921.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-02T02:07:35+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Giá vàng miếng SJC sáng 2/12 giảm 800.000 đồng/lượng ở cả hai chiều mua và bán. Trên thị trường thế giới, giá vàng cũng lùi về dưới 3.600 USD/ounce.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-afbea22278914ee09ab6",
+      "title": "Giá vàng hôm nay 2.12.2026: Vàng trong nước đắt hơn thế giới 22 triệu đồng/lượng",
+      "url": "https://thanhnien.vn/gia-vang-hom-nay-2122026-vang-trong-nuoc-dat-hon-the-gioi-22-trieu-dong-luong-18526120208444426.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-02T02:02:00+00:00",
+      "source_id": "thanhnien-banking",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Giá vàng trong nước tiếp tục giảm nhưng tốc độ chậm hơn khiến mức đắt đỏ gia tăng lên 22 triệu đồng mỗi lượng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-4ecd772a821348461a11",
+      "title": "Giá USD hôm nay 2.12.2026: Đồng loạt tăng cao, tỷ giá trung tâm lập kỷ lục mới",
+      "url": "https://thanhnien.vn/gia-usd-hom-nay-2122026-dong-loat-tang-cao-ty-gia-trung-tam-lap-ky-luc-moi-185261202075830784.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-02T02:02:00+00:00",
+      "source_id": "thanhnien-banking",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Giá USD trong nước bật tăng mạnh khi thị trường thế giới tiếp tục lên mức cao nhất trong gần 2 năm qua.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-c18b9721b2815cd2a939",
+      "title": "Nỗi lo vận tải đường sắt từ ga Hà Nội chuyển về Phú Xuyên",
+      "url": "https://vnexpress.net/noi-lo-van-tai-duong-sat-tu-ga-ha-noi-chuyen-ve-phu-xuyen-5150952.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-02T02:00:00+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Hành khách lo ngại mất thời gian, tăng chi phí đi lại; ngành đường sắt lo xáo trộn, mất khách nếu vận tải đường sắt từ ga Hà Nội chuyển về ga tạm Phú Xuyên.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-3884fcde1cf9a615cdc5",
+      "title": "Lan tỏa văn hóa giao thông từ sân khấu học đường TPHCM",
+      "url": "https://dantri.com.vn/thoi-su/lan-toa-van-hoa-giao-thong-tu-san-khau-hoc-duong-tphcm-20261201222701542.htm",
+      "category": "legal",
+      "module_ids": [
+        "legal"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-02T01:54:53+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Qua câu chuyện sân khấu gần gũi sau giờ tan trường, đội thi Trường THPT Tenlơman gửi gắm thông điệp tuân thủ luật giao thông, từ bỏ tâm lý chủ quan để giữ an toàn cho bản thân và cộng đồng, vừa nhận giải Nhất ở cuộc thi tìm hiểu an toàn giao thông.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-a1e14ddfd1644fb09bfc",
+      "title": "Diện mạo mới của “đường đắt nhất hành tinh” khi hai cầu vượt dần về đích",
+      "url": "https://dantri.com.vn/thoi-su/dien-mao-moi-cua-duong-dat-nhat-hanh-tinh-khi-hai-cau-vuot-dan-ve-dich-20261201235212674.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-02T01:25:00+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Những đoạn tuyến cuối của Vành đai 1 đoạn Hoàng Cầu - Voi Phục (Hà Nội) đã hoàn thiện. Hai cầu vượt tại nút giao Láng Hạ - Giảng Võ và Nguyễn Chí Thanh đang được đẩy nhanh thi công.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-82c12ba7e9ca9cc0590f",
+      "title": "Cú lột xác của sân bay Long Thành sau gần 30 năm",
+      "url": "https://dantri.com.vn/dt360/cu-lot-xac-cua-san-bay-long-thanh-sau-gan-30-nam-20261130145153814.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-02T00:32:00+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "dong-nai"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal",
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Từ lần đầu có tên trong quy hoạch năm 1997, sân bay Long Thành (Đồng Nai) đã đón chuyến bay đầu tiên và dự kiến khai thác thương mại từ ngày 24/12.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-dfda4eae60de05ee7d38",
       "title": "TP HCM thu hồi 220 ha đất dự án khu nghỉ dưỡng Paradise",
