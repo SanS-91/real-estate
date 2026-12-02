@@ -1,9 +1,143 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261202T065141Z",
-  "generated_at": "2026-12-02T06:51:41.666009+00:00",
-  "record_count": 2636,
+  "build_id": "market-news-rss-20261202T085212Z",
+  "generated_at": "2026-12-02T08:52:12.323455+00:00",
+  "record_count": 2641,
   "data": [
+    {
+      "id": "article-market-rss-fb6815623a99aed7d615",
+      "title": "Lộ diện 4 lô đất đầu tiên đấu giá xây \"thành phố sân bay Long Thành\"",
+      "url": "https://dantri.com.vn/bat-dong-san/lo-dien-4-lo-dat-dau-tien-dau-gia-xay-thanh-pho-san-bay-long-thanh-20261202125959025.htm",
+      "category": "market",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-02T08:07:46+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "dong-nai"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Cơ quan chức năng TP Đồng Nai đang thông báo nhận hồ sơ đấu giá 4 lô đất thuộc công trình \"thành phố sân bay Long Thành\" với tổng diện tích hơn 41ha.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-3c9dbd47c597ae435200",
+      "title": "Gần nghìn căn nhà xã hội Vinhomes tiếp tục mở bán từ 690 triệu đồng",
+      "url": "https://vnexpress.net/gan-nghin-can-nha-xa-hoi-vinhomes-tiep-tuc-mo-ban-tu-690-trieu-dong-5151481.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-02T07:52:50+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [
+        "vinhomes"
+      ],
+      "tags": [
+        "supply"
+      ],
+      "importance": 2,
+      "summary": "Loạt nhà xã hội Happy Home Tràng Cát dự kiến nhận hồ sơ từ ngày 21/12 với giá trung bình 22,7 triệu đồng một m2.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-ae093c4a19eae6c81938",
+      "title": "Căn hộ hướng sông từ 1,3 tỷ đồng tại Hải Phòng",
+      "url": "https://vnexpress.net/can-ho-huong-song-tu-1-3-ty-dong-tai-hai-phong-5151354.html",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-02T07:30:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Căn hộ The Harbor Skyline trên đảo Vũ Yên được giới thiệu từ 1,3 tỷ đồng, áp dụng chính sách chiết khấu và hỗ trợ lãi suất 0% trong 24 tháng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-85a081a2ac74190a63c5",
+      "title": "Tỷ giá USD/VND giảm hơn 1% so với cuối năm 2025",
+      "url": "https://dantri.com.vn/kinh-doanh/ty-gia-usdvnd-giam-hon-1-so-voi-cuoi-nam-2025-20261202133849488.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-02T07:24:25+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Tỷ giá USD/VND hiện thấp hơn hơn 1% so với cuối năm 2025, dù có thời điểm tăng trở lại. Ngân hàng Nhà nước cho biết sẽ điều hành linh hoạt và can thiệp thị trường ngoại tệ khi cần thiết.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-a99e2965fd3be54a0152",
+      "title": "Bộ Tài chính: 20/34 địa phương đạt tăng trưởng hai con số, CPI hạ nhiệt",
+      "url": "https://dantri.com.vn/kinh-doanh/bo-tai-chinh-2034-dia-phuong-dat-tang-truong-hai-con-so-cpi-ha-nhiet-20261202133003118.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-02T06:36:50+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - CPI tháng 11 có tín hiệu tích cực khi ước giảm khoảng 1-1,5% so với tháng trước và chỉ tăng 3,1-3,6% so với cùng kỳ.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-dc7e02067cfffcc26142",
       "title": "Lợi thế của Long Thành trong thu hút đầu tư trung tâm dữ liệu",

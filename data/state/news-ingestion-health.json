@@ -1,34 +1,34 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-02T06:51:41.666009+00:00",
+  "checked_at": "2026-12-02T08:52:12.323455+00:00",
   "feeds_configured": 16,
-  "feeds_fetched": 16,
-  "accepted_new": 6,
+  "feeds_fetched": 15,
+  "accepted_new": 5,
   "production_written": true,
-  "article_total": 2636,
+  "article_total": 2641,
   "published_by_module": {
-    "market": 4,
-    "legal": 1,
+    "market": 2,
+    "legal": 0,
     "infrastructure": 1,
-    "macro": 1
+    "macro": 3
   },
   "recent_by_module_7d": {
     "market": 191,
-    "legal": 42,
-    "infrastructure": 120,
-    "macro": 51
+    "legal": 41,
+    "infrastructure": 119,
+    "macro": 54
   },
   "recent_by_module_30d": {
-    "market": 827,
-    "legal": 179,
-    "infrastructure": 394,
-    "macro": 247
+    "market": 826,
+    "legal": 177,
+    "infrastructure": 395,
+    "macro": 250
   },
   "latest_published_by_module": {
-    "market": "2026-12-02T06:00:00+00:00",
+    "market": "2026-12-02T08:07:46+00:00",
     "legal": "2026-12-02T06:00:00+00:00",
-    "infrastructure": "2026-12-02T06:00:00+00:00",
-    "macro": "2026-12-02T05:59:12+00:00"
+    "infrastructure": "2026-12-02T08:07:46+00:00",
+    "macro": "2026-12-02T07:30:00+00:00"
   },
   "feed_status": [
     {
@@ -69,12 +69,7 @@
     },
     {
       "source_id": "vnexpress-current-affairs",
-      "status": "parsed",
-      "feed_items": 50,
-      "new": 0,
-      "skipped": 50,
-      "duplicates": 9,
-      "filtered": 41
+      "status": "fetch-error"
     },
     {
       "source_id": "vnexpress-legal",
@@ -116,10 +111,10 @@
       "source_id": "dantri-business",
       "status": "parsed",
       "feed_items": 50,
-      "new": 1,
-      "skipped": 49,
+      "new": 2,
+      "skipped": 48,
       "duplicates": 6,
-      "filtered": 43
+      "filtered": 42
     },
     {
       "source_id": "dantri-current-affairs",
@@ -127,8 +122,8 @@
       "feed_items": 50,
       "new": 0,
       "skipped": 50,
-      "duplicates": 7,
-      "filtered": 43
+      "duplicates": 6,
+      "filtered": 44
     },
     {
       "source_id": "dantri-legal",
@@ -161,9 +156,9 @@
       "source_id": "thanhnien-policy",
       "status": "parsed",
       "feed_items": 50,
-      "new": 2,
-      "skipped": 48,
-      "duplicates": 11,
+      "new": 0,
+      "skipped": 50,
+      "duplicates": 13,
       "filtered": 37
     },
     {
@@ -176,5 +171,10 @@
       "filtered": 48
     }
   ],
-  "fetch_errors": []
+  "fetch_errors": [
+    {
+      "source_id": "vnexpress-current-affairs",
+      "error": "HTTPError"
+    }
+  ]
 }
