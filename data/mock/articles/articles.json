@@ -1,9 +1,39 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261202T125141Z",
-  "generated_at": "2026-12-02T12:51:41.019516+00:00",
-  "record_count": 2646,
+  "build_id": "market-news-rss-20261202T145144Z",
+  "generated_at": "2026-12-02T14:51:44.771198+00:00",
+  "record_count": 2647,
   "data": [
+    {
+      "id": "article-market-rss-c89748f03ad4b4f6ae8e",
+      "title": "3 xã ở TPHCM tham vấn người dân về metro Tham Lương - Khu đô thị Tây Bắc",
+      "url": "https://dantri.com.vn/thoi-su/3-xa-o-tphcm-tham-van-nguoi-dan-ve-metro-tham-luong-khu-do-thi-tay-bac-20261202200219674.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-02T13:29:18+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Người dân tại 3 xã Củ Chi, Tân An Hội và Thái Mỹ được lấy ý kiến về hướng tuyến, vị trí nhà ga và các công trình phụ trợ thuộc dự án metro kéo dài từ An Hạ đến Khu đô thị Tây Bắc TPHCM.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-0a59366661789d662821",
       "title": "Hai tuyến metro nối TPHCM - Bình Dương cũ dự kiến khởi công cuối năm nay",
