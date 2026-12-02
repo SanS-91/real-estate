@@ -1,9 +1,147 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261202T025143Z",
-  "generated_at": "2026-12-02T02:51:43.016924+00:00",
-  "record_count": 2625,
+  "build_id": "market-news-rss-20261202T045138Z",
+  "generated_at": "2026-12-02T04:51:38.768602+00:00",
+  "record_count": 2630,
   "data": [
+    {
+      "id": "article-market-rss-86c5b53bde1faee20c28",
+      "title": "Vinhomes sắp mở bán nhà ở xã hội giá từ 653 triệu đồng",
+      "url": "https://dantri.com.vn/bat-dong-san/vinhomes-sap-mo-ban-nha-o-xa-hoi-gia-tu-653-trieu-dong-20261202104326985.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-02T03:56:17+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [
+        "vinhomes"
+      ],
+      "tags": [
+        "supply",
+        "pricing"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Vinhomes dự kiến tiếp nhận hồ sơ mua 889 căn nhà ở xã hội tại dự án Happy Home Tràng Cát (Hải Phòng) từ ngày 21/12, với giá bán trung bình 22,68 triệu đồng/m2.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-19ab54d23b30536f598a",
+      "title": "8 mẹo giữ nhà ít bụi, không phải lau dọn liên tục",
+      "url": "https://dantri.com.vn/bat-dong-san/8-meo-giu-nha-it-bui-khong-phai-lau-don-lien-tuc-20261201114358685.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-02T03:53:54+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Không cần lau dọn liên tục, bạn vẫn có thể hạn chế bụi tích tụ trong nhà nhờ 8 mẹo đơn giản từ các chuyên gia vệ sinh.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-8928d12c28160a2336f8",
+      "title": "TPHCM thu thập thông tin 7.505 tuyến đường để xây dựng bảng giá đất mới",
+      "url": "https://dantri.com.vn/thoi-su/tphcm-thu-thap-thong-tin-7505-tuyen-duong-de-xay-dung-bang-gia-dat-moi-20261202103116134.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "legal",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-02T03:45:28+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "pricing"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - TPHCM sẽ tổ chức 27.000 phiếu khảo sát trên 7.505 tuyến đường, đoạn đường để xây dựng bảng giá đất mới áp dụng từ ngày 1/1/2027.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-cb0ed41691b499e44294",
+      "title": "Thủ tướng yêu cầu làm rõ phương án phân bổ hãng bay tại sân bay Long Thành",
+      "url": "https://dantri.com.vn/thoi-su/thu-tuong-yeu-cau-lam-ro-phuong-an-phan-bo-hang-bay-tai-san-bay-long-thanh-20261202083618659.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-02T03:44:37+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Thủ tướng yêu cầu Bộ Xây dựng làm rõ phương án bố trí các hãng bay, việc giao hãng hàng không đầu tư khai thác nhà ga hàng hóa và thẩm quyền định giá dịch vụ tại sân bay Long Thành.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-aadd4e866bc52a8763ea",
+      "title": "Vụ lô đất vùng sâu 110 triệu đồng đấu giá lên 6,2 tỷ: Gia đình lên tiếng",
+      "url": "https://dantri.com.vn/bat-dong-san/vu-lo-dat-vung-sau-110-trieu-dong-dau-gia-len-62-ty-gia-dinh-len-tieng-20261202053056573.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-02T03:05:57+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Đại diện gia đình người trúng đấu giá lô đất 6,2 tỷ đồng ở Gia Lai cho rằng khu đất sở hữu vị trí đắc địa, hiếm có trong khu vực. Gia đình mua đất thực sự, không có chuyện thổi giá như lời đồn.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-fdd799c3a74bbdb3b218",
       "title": "Giá vàng trong nước, thế giới cùng giảm",
