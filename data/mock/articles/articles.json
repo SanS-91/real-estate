@@ -1,9 +1,62 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261202T085212Z",
-  "generated_at": "2026-12-02T08:52:12.323455+00:00",
-  "record_count": 2641,
+  "build_id": "market-news-rss-20261202T105137Z",
+  "generated_at": "2026-12-02T10:51:37.243373+00:00",
+  "record_count": 2643,
   "data": [
+    {
+      "id": "article-market-rss-bd846ac6577dabdedc35",
+      "title": "Những thương vụ M&A đình đám trên thị trường bất động sản",
+      "url": "https://thanhnien.vn/nhung-thuong-vu-ma-dinh-dam-tren-thi-truong-bat-dong-san-18526120217132683.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-02T10:45:00+00:00",
+      "source_id": "thanhnien-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "10 tháng của năm 2026 chứng kiến hàng loạt thương vụ M&A đình đám trong lĩnh vực bất động sản. Trong đó có những thương vụ lên đến 1,2 tỉ USD.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-66b443b6d71e8978c864",
+      "title": "Thêm hàng loạt chung cư được gỡ vướng cấp sổ hồng",
+      "url": "https://thanhnien.vn/them-hang-loat-chung-cu-duoc-go-vuong-cap-so-hong-18526120216342071.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "legal"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-02T10:13:00+00:00",
+      "source_id": "thanhnien-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "Chiều 2.12, Tổ Công tác 1645 tiếp tục làm việc với hàng loạt chủ đầu tư để tháo gỡ vướng mắc cấp giấy chứng nhận (sổ hồng) cho người mua nhà tại các chung cư.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-fb6815623a99aed7d615",
       "title": "Lộ diện 4 lô đất đầu tiên đấu giá xây \"thành phố sân bay Long Thành\"",
