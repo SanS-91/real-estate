@@ -1,9 +1,162 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261202T045138Z",
-  "generated_at": "2026-12-02T04:51:38.768602+00:00",
-  "record_count": 2630,
+  "build_id": "market-news-rss-20261202T065141Z",
+  "generated_at": "2026-12-02T06:51:41.666009+00:00",
+  "record_count": 2636,
   "data": [
+    {
+      "id": "article-market-rss-dc7e02067cfffcc26142",
+      "title": "Lợi thế của Long Thành trong thu hút đầu tư trung tâm dữ liệu",
+      "url": "https://vnexpress.net/loi-the-cua-long-thanh-trong-thu-hut-dau-tu-trung-tam-du-lieu-5151424.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-02T06:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Long Thành có vị trí kết nối vùng, khả năng tiếp cận hạ tầng viễn thông quốc tế và quỹ đất công nghiệp, tạo điều kiện phát triển trung tâm dữ liệu quy mô lớn.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-4cc38f4dbfe9ad15ca68",
+      "title": "Cà Mau đề xuất thu hồi đất gần 110 ha làm sân golf Tân Thành",
+      "url": "https://thanhnien.vn/ca-mau-de-xuat-thu-hoi-dat-gan-110-ha-lam-san-golf-tan-thanh-185261202103850754.htm",
+      "category": "legal",
+      "module_ids": [
+        "legal"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-02T06:00:00+00:00",
+      "source_id": "thanhnien-policy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "UBND tỉnh Cà Mau đề xuất thu hồi hơn 222 ha đất để thực hiện 10 dự án trong năm 2027; trong đó sân golf Tân Thành chiếm gần một nửa diện tích.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/chinh-sach-phat-trien.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-a757c488c208d353e655",
+      "title": "Đồng USD cao nhất gần hai năm, tỷ giá tại Việt Nam đi lên",
+      "url": "https://dantri.com.vn/kinh-doanh/dong-usd-cao-nhat-gan-hai-nam-ty-gia-tai-viet-nam-di-len-20261202120603472.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-02T05:59:12+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Tỷ giá USD/VND ngày 2/12 đồng loạt đi lên khi chỉ số USD-Index trên thị trường quốc tế tiến sát mốc 105 điểm - vùng cao nhất trong gần hai năm qua.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-cf19dbba4a8e2c694a0e",
+      "title": "Khởi công Dự án chỉnh trang đô thị Phú Quốc phục vụ APEC 2027",
+      "url": "https://thanhnien.vn/khoi-cong-du-an-chinh-trang-do-thi-phu-quoc-phuc-vu-apec-2027-185261202115629118.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-02T05:58:00+00:00",
+      "source_id": "thanhnien-policy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Dự án chỉnh trang đô thị đặc khu Phú Quốc với tổng vốn đầu tư 406 tỉ đồng đã được khởi công. Đây là công trình trọng điểm nhằm phục vụ APEC 2027.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/chinh-sach-phat-trien.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-653b2b3e58e06e56f00f",
+      "title": "Căn nhà 31.500 USD giữ chân tỷ phú Warren Buffett suốt gần 7 thập kỷ",
+      "url": "https://dantri.com.vn/bat-dong-san/can-nha-31500-usd-giu-chan-ty-phu-warren-buffett-suot-gan-7-thap-ky-20261202121602832.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-02T05:50:57+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Sở hữu khối tài sản lên tới 160 tỷ USD, huyền thoại đầu tư Warren Buffett cả đời chỉ gắn bó với căn nhà mua từ năm 1958 có giá 31.500 USD, hiện được định giá khoảng 1,4 triệu USD.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-8fbbc68ed32f288b893f",
+      "title": "Căn nhà Warren Buffett gắn bó gần 70 năm",
+      "url": "https://vnexpress.net/can-nha-warren-buffett-gan-bo-gan-70-nam-5151276.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-02T04:11:26+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Dù có khối tài sản hàng trăm tỷ USD, Warren Buffett vẫn hài lòng với không gian sống trong ngôi nhà hơn 100 tuổi, mua với giá 31.500 USD.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-86c5b53bde1faee20c28",
       "title": "Vinhomes sắp mở bán nhà ở xã hội giá từ 653 triệu đồng",
