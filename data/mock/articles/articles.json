@@ -1,9 +1,142 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261201T161720Z",
-  "generated_at": "2026-12-01T16:17:20.273591+00:00",
-  "record_count": 2613,
+  "build_id": "market-news-rss-20261202T005138Z",
+  "generated_at": "2026-12-02T00:51:38.937191+00:00",
+  "record_count": 2618,
   "data": [
+    {
+      "id": "article-market-rss-dfda4eae60de05ee7d38",
+      "title": "TP HCM thu hồi 220 ha đất dự án khu nghỉ dưỡng Paradise",
+      "url": "https://vnexpress.net/tp-hcm-thu-hoi-220-ha-dat-du-an-khu-nghi-duong-paradise-5151213.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-01T23:31:08+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "220 ha đất giáp biển Bãi Sau, phường Tam Thắng, thuộc dự án khu nghỉ dưỡng phức hợp Paradise, được thông báo thu hồi do hết hạn sử dụng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-b0ad6f4e2a30288539af",
+      "title": "Chủ đầu tư đua chiết khấu kích cầu mua nhà",
+      "url": "https://vnexpress.net/chu-dau-tu-dua-chiet-khau-kich-cau-mua-nha-5150893.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-01T23:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "pricing"
+      ],
+      "importance": 2,
+      "summary": "Chiết khấu 10-14% giá nhà, tặng voucher cho khách cũ, giãn tiến độ thanh toán... là những ưu đãi được nhiều chủ đầu tư tung ra để hút khách mua dịp cuối năm.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-bece1cfcfe8afaf14733",
+      "title": "Đề xuất thay chủ đầu tư để cứu dự án",
+      "url": "https://thanhnien.vn/de-xuat-thay-chu-dau-tu-de-cuu-du-an-185261201215243674.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-01T22:47:00+00:00",
+      "source_id": "thanhnien-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "TP.HCM đang lấy ý kiến dự thảo nghị quyết về cơ chế đặc thù tháo gỡ khó khăn cho các dự án chậm triển khai căn cứ luật Phát triển đô thị. Đáng chú ý, trong đó có đề xuất chọn nhà đầu tư trục chính mới thay cho nhà đầu tư \"đứng hình\". Giải pháp này được cho là sẽ giúp nhiều dự án treo hàng thập niên ",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-b84ac9af906b5dfafe9e",
+      "title": "Nhà hướng tây không cần khép kín để tránh nắng",
+      "url": "https://vnexpress.net/nha-huong-tay-khong-can-khep-kin-de-tranh-nang-5150916.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-01T17:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Lợi thế của lô đất góc giúp mở rộng không gian sống về phía sân vườn, tăng khả năng tiếp cận ánh sáng và cây xanh.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-486ab835b74ee58be3f9",
+      "title": "Metro Bến Thành - Suối Tiên tăng chuyến, kéo dài giờ chạy",
+      "url": "https://vnexpress.net/metro-ben-thanh-suoi-tien-tang-chuyen-keo-dai-gio-chay-5151207.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-01T17:00:00+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Tuyến tàu điện tăng 18-20 chuyến mỗi ngày từ 2/12, đồng thời kéo dài thời gian hoạt động vào cuối tuần và dịp lễ, Tết để đáp ứng nhu cầu đi lại tăng cao.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-9548bd97878935a877bc",
       "title": "Metro số 1 thường xuyên đông nghẹt khách, TP.HCM quyết định tăng chuyến",
