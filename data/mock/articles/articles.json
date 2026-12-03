@@ -1,9 +1,86 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261203T045143Z",
-  "generated_at": "2026-12-03T04:51:43.274515+00:00",
-  "record_count": 2672,
+  "build_id": "market-news-rss-20261203T065141Z",
+  "generated_at": "2026-12-03T06:51:41.052867+00:00",
+  "record_count": 2675,
   "data": [
+    {
+      "id": "article-market-rss-7eb1a0e0acd3aafc1871",
+      "title": "Người đàn ông liều lĩnh trèo vào cao tốc để nhặt ve chai",
+      "url": "https://dantri.com.vn/thoi-su/nguoi-dan-ong-lieu-linh-treo-vao-cao-toc-de-nhat-ve-chai-20261203115858900.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-03T06:41:58+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Một người đàn ông ở Hà Tĩnh vượt hàng rào, băng qua dải phân cách cao tốc Bãi Vọt - Hàm Nghi để nhặt ve chai. Sự việc đang được các cơ quan chức năng vào cuộc xử lý.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-7ca7643661fa332fb653",
+      "title": "Giá vàng SJC tăng 1,6 triệu đồng mỗi lượng",
+      "url": "https://dantri.com.vn/kinh-doanh/gia-vang-sjc-tang-16-trieu-dong-moi-luong-20261203130221224.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-03T06:17:42+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Giá vàng miếng SJC bật tăng lên mốc 136 triệu đồng/lượng chiều bán ra, cùng nhịp hồi phục của giá thế giới sau tín hiệu hạ nhiệt từ thị trường việc làm Mỹ.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-7ae1b1368cb7504e06c6",
+      "title": "Giá xăng giảm liên tục, chỉ số giá tiêu dùng đi xuống",
+      "url": "https://dantri.com.vn/kinh-doanh/gia-xang-giam-lien-tuc-chi-so-gia-tieu-dung-di-xuong-20261203112829282.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-03T04:44:34+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Giá xăng trong nước giảm 21,5%, dầu diesel giảm 5,7% trong tháng 11, góp phần kéo chỉ số giá tiêu dùng (CPI) giảm 1,41% so với tháng trước.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-3db9e8ef0b5983176a4d",
       "title": "Hoàn thành bay hiệu chuẩn đường cất hạ cánh 05L/23R sân bay Long Thành",
