@@ -1,9 +1,171 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261202T214425Z",
-  "generated_at": "2026-12-02T21:44:25.436921+00:00",
-  "record_count": 2654,
+  "build_id": "market-news-rss-20261203T005146Z",
+  "generated_at": "2026-12-03T00:51:46.670244+00:00",
+  "record_count": 2660,
   "data": [
+    {
+      "id": "article-market-rss-c6882bea696a9db26cb5",
+      "title": "4 bài học đầu tư bất động sản từ Warren Buffett",
+      "url": "https://vnexpress.net/4-bai-hoc-dau-tu-bat-dong-san-tu-warren-buffett-5151648.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-03T00:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Tỷ phú Warren Buffett khuyên nhà đầu tư mua bất động sản ở định giá thấp, chú trọng khả năng khai thác và tránh chạy theo sốt giá, đòn bẩy.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-b8456bd0d5ab1c9e15ab",
+      "title": "Giá vàng thế giới phục hồi, trong nước vẫn cao hơn 18,6 triệu đồng/lượng",
+      "url": "https://dantri.com.vn/kinh-doanh/gia-vang-the-gioi-phuc-hoi-trong-nuoc-van-cao-hon-186-trieu-dongluong-20261203063115832.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-02T23:46:10+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Giá vàng thế giới tăng hơn 50 USD, lên quanh 3.660 USD/ounce sau khi số liệu việc làm khu vực tư nhân Mỹ thấp hơn dự báo. Trong nước, vàng miếng SJC chốt phiên 2/12 ở mức 134,9 triệu đồng/lượng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-7f95596f2ab8fc0ff63e",
+      "title": "KTS Ngô Viết Nam Sơn: Có sân bay Long Thành, Tân Sơn Nhất vẫn là mắt xích chiến lược",
+      "url": "https://dantri.com.vn/thoi-su/kts-ngo-viet-nam-son-co-san-bay-long-thanh-tan-son-nhat-van-la-mat-xich-chien-luoc-20261201191936518.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-02T23:40:00+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Theo Tiến sĩ khoa học, kiến trúc sư Ngô Viết Nam Sơn, Long Thành và Tân Sơn Nhất cần vận hành như một cặp sân bay bổ trợ. Giai đoạn đầu, sân bay mới chưa cần nhận hết lưu lượng mà chỉ cần giảm tải cho Tân Sơn Nhất.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-2d47a8af0c110b4b051d",
+      "title": "Dự án chống ngập 10.000 tỷ đồng ở TPHCM: Cần tìm giải pháp giảm tiếng ồn ban đêm",
+      "url": "https://dantri.com.vn/thoi-su/du-an-chong-ngap-10000-ty-dong-o-tphcm-can-tim-giai-phap-giam-tieng-on-ban-dem-20261202091957287.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-02T23:03:00+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Dự án chống ngập 10.000 tỷ đồng ở TPHCM còn một số vị trí chưa khép kín, cần sớm hoàn thiện để kiểm soát triều hiệu quả hơn. Cạnh đó, việc điều chỉnh còi cảnh báo khi vận hành xuyên đêm cũng được đặt ra nhằm hạn chế ảnh hưởng đến đời sống người dân.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-2efe5c7278ecc3ecb01f",
+      "title": "TP.HCM rốt ráo tăng tốc metro",
+      "url": "https://thanhnien.vn/tphcm-rot-rao-tang-toc-metro-18526120222310329.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-02T22:47:00+00:00",
+      "source_id": "thanhnien-policy",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Sau gần 2 năm vận hành thương mại, tuyến đường sắt đô thị số 1 (Bến Thành - Suối Tiên) đã tạo nên cuộc \"cách mạng\" thay đổi thói quen đi lại của người dân TP.HCM, song cũng bắt đầu bộc lộ áp lực quá tải cục bộ. Trước sức ép ùn tắc giao thông ngày càng cao, TP.HCM đang dồn lực đẩy nhanh tiến độ các t",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/chinh-sach-phat-trien.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-28702bf279f288190e35",
+      "title": "Bạn ở đâu trong quy hoạch tầm nhìn 100 năm của TP HCM?",
+      "url": "https://vnexpress.net/ban-o-dau-trong-quy-hoach-tam-nhin-100-nam-cua-tp-hcm-5142822.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-02T22:00:00+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "Đến năm 2050, TP HCM sẽ dành khoảng 57% diện tích đất cho xây dựng, trong khi khu nông nghiệp thu hẹp dần. Độc giả có thể tra cứu vị trí cụ thể trong bản đồ quy hoạch.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-c7774429ec579cfa8372",
       "title": "Giá thuê mặt bằng bán lẻ Việt Nam tăng nhanh top 10 thế giới",
