@@ -1,9 +1,172 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261203T025354Z",
-  "generated_at": "2026-12-03T02:53:54.308713+00:00",
-  "record_count": 2664,
+  "build_id": "market-news-rss-20261203T045143Z",
+  "generated_at": "2026-12-03T04:51:43.274515+00:00",
+  "record_count": 2672,
   "data": [
+    {
+      "id": "article-market-rss-3db9e8ef0b5983176a4d",
+      "title": "Hoàn thành bay hiệu chuẩn đường cất hạ cánh 05L/23R sân bay Long Thành",
+      "url": "https://thanhnien.vn/hoan-thanh-bay-hieu-chuan-duong-cat-ha-canh-05l-23r-san-bay-long-thanh-185261203111857065.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-03T04:25:00+00:00",
+      "source_id": "thanhnien-policy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Đợt bay kiểm tra, hiệu chuẩn cơ bản hệ thống thiết bị dẫn đường và đèn hiệu hàng không tại đường cất hạ cánh 05L/23R, Cảng hàng không quốc tế Long Thành đã hoàn thành theo đúng kế hoạch, bảo đảm an toàn tuyệt đối.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/chinh-sach-phat-trien.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-c4a562f196d6f5506366",
+      "title": "Huế nghiên cứu làm công viên văn hóa ba miền rộng 12 ha",
+      "url": "https://vnexpress.net/hue-nghien-cuu-lam-cong-vien-van-hoa-ba-mien-rong-12-ha-5151658.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-03T04:04:43+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "hcmc",
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Công viên Hà Nội - Huế - Sài Gòn rộng 12,06 ha, đối diện Aeon Mall Huế, được định hướng thành không gian văn hóa, vui chơi, giải trí và tổ chức các sự kiện lớn.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-59b4bdc726bdca920ebd",
+      "title": "Đô thị Waterpoint sắp xây trường đại học và bệnh viện quốc tế",
+      "url": "https://vnexpress.net/do-thi-waterpoint-sap-xay-truong-dai-hoc-va-benh-vien-quoc-te-5151839.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-03T04:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [
+        "waterpoint"
+      ],
+      "developer_ids": [
+        "nam-long"
+      ],
+      "tags": [],
+      "importance": 2,
+      "summary": "Nam Long hợp tác đầu tư Bệnh viện Đại học Quốc tế Hồng Bàng và phân hiệu trường Đại học Quốc tế Hồng Bàng tại đô thị Waterpoint 355 ha (Tây Ninh), xây dựng từ tháng 3/2027.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-15397a251c60aaaef86a",
+      "title": "Qtopia Phước Hải theo đuổi tiêu chuẩn vận hành quốc tế",
+      "url": "https://vnexpress.net/qtopia-phuoc-hai-theo-duoi-tieu-chuan-van-hanh-quoc-te-5151795.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-03T03:20:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Qtopia Phước Hải hợp tác CBRE trong quản lý vận hành tổ hợp nghỉ dưỡng, hướng đến duy trì chất lượng tiện ích, chăm sóc căn hộ và hỗ trợ chủ sở hữu khai thác lưu trú.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-b442c9f96c6d6c6f8d79",
+      "title": "Đông Sơn: Từ vùng ven đến cửa ngõ phát triển của đô thị Thanh Hóa",
+      "url": "https://dantri.com.vn/bat-dong-san/dong-son-tu-vung-ven-den-cua-ngo-phat-trien-cua-do-thi-thanh-hoa-20261203100223674.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-03T03:15:13+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Sự mở rộng không gian đô thị cùng lợi thế giao thoa giữa các trục giao thông huyết mạch đang từng bước thay đổi vị thế của Đông Sơn, mở ra triển vọng phát triển thương mại, dịch vụ và đầu tư bất động sản tại cửa ngõ phía Tây đô thị Thanh Hóa.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-06a33bc5aa1fdac05d03",
+      "title": "Sắp diễn tập chữa cháy, cứu nạn tại kho nhiên liệu sân bay Long Thành",
+      "url": "https://dantri.com.vn/thoi-su/sap-dien-tap-chua-chay-cuu-nan-tai-kho-nhien-lieu-san-bay-long-thanh-20261203093200858.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-03T02:44:39+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "dong-nai"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Dự kiến ngày 10/12, Công an TP Đồng Nai sẽ phối hợp với Tổng Công ty Cảng hàng không Việt Nam (ACV) và các đơn vị liên quan tổ chức diễn tập chữa cháy, cứu nạn, cứu hộ tại sân bay Long Thành.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-7a6279a2731d97de463c",
       "title": "Đâm gãy cần chắn đường sắt ở Hà Nội, tài xế xe tải bị phạt 22,5 triệu đồng",
@@ -55,6 +218,31 @@
         "method": "official-rss",
         "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
         "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-e0fcc5743f790b603050",
+      "title": "Giá vàng hôm nay 3.12.2026: Bật tăng nhưng người mua lỗ ngay 4,5 triệu đồng",
+      "url": "https://thanhnien.vn/gia-vang-hom-nay-3122026-bat-tang-nhung-nguoi-mua-lo-ngay-45-trieu-dong-185261203075719926.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-03T01:51:00+00:00",
+      "source_id": "thanhnien-banking",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Giá vàng trong nước lẫn thế giới cùng gia tăng khi dự báo Mỹ tăng lãi suất giảm bớt.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
+        "publisher_host": "thanhnien.vn",
         "publication_date_from_feed": true
       }
     },
@@ -265,6 +453,35 @@
       ],
       "importance": 2,
       "summary": "Đến năm 2050, TP HCM sẽ dành khoảng 57% diện tích đất cho xây dựng, trong khi khu nông nghiệp thu hẹp dần. Độc giả có thể tra cứu vị trí cụ thể trong bản đồ quy hoạch.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-bbb9948a32f546fe610d",
+      "title": "Nguy cơ gián đoạn vận tải đường sắt khi chuyển ga Giáp Bát",
+      "url": "https://vnexpress.net/nguy-co-gian-doan-van-tai-duong-sat-khi-chuyen-ga-giap-bat-5151325.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-02T21:00:00+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Việc chuyển hoạt động vận tải về ga tạm Phú Xuyên có thể kéo dài thời gian giao nhận hàng hóa, gia tăng áp lực giao thông cửa ngõ Hà Nội.",
       "source_verification": {
         "method": "official-rss",
         "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
