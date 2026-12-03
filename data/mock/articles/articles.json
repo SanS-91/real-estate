@@ -1,9 +1,86 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261203T105146Z",
-  "generated_at": "2026-12-03T10:51:46.402359+00:00",
-  "record_count": 2690,
+  "build_id": "market-news-rss-20261203T125144Z",
+  "generated_at": "2026-12-03T12:51:44.432678+00:00",
+  "record_count": 2694,
   "data": [
+    {
+      "id": "article-market-rss-8aed92be29d2f6976c97",
+      "title": "Vinhomes nói gì về tin đồn giãn tiến độ nhiều dự án do thiếu nguồn lực?",
+      "url": "https://dantri.com.vn/bat-dong-san/vinhomes-noi-gi-ve-tin-don-gian-tien-do-nhieu-du-an-do-thieu-nguon-luc-20261203190022255.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-03T12:07:52+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [
+        "vinhomes"
+      ],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Ông Phạm Anh Khôi, Giám đốc Tài chính - Đầu tư Vinhomes, cho biết doanh nghiệp đang rà soát các hạng mục chưa bán để tối ưu nguồn lực, không thay đổi tiến độ bàn giao sản phẩm đã bán.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-333a623b7a5154ad38fb",
+      "title": "113 dự án trị giá 27,3 tỷ USD được đưa vào hợp tác Tiểu vùng Mekong mở rộng",
+      "url": "https://dantri.com.vn/bat-dong-san/113-du-an-tri-gia-273-ty-usd-duoc-dua-vao-hop-tac-tieu-vung-mekong-mo-rong-20261203174120783.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-03T11:05:54+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Hội nghị Bộ trưởng Chương trình Hợp tác kinh tế Tiểu vùng Mekong mở rộng (GMS) đã thông qua Khung Đầu tư Khu vực giai đoạn 2027-2029, gồm 113 dự án với tổng vốn đầu tư ước tính khoảng 27,31 tỷ USD.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-cb78fe9ee64034afcee2",
+      "title": "Vốn FDI tăng mạnh, bất động sản công nghiệp cần thêm gì ngoài giá thuê rẻ?",
+      "url": "https://dantri.com.vn/bat-dong-san/von-fdi-tang-manh-bat-dong-san-cong-nghiep-can-them-gi-ngoai-gia-thue-re-20261203154412412.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-03T10:45:40+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Vốn FDI đăng ký 11 tháng đạt 58,11 tỷ USD, tăng 72,5%, trong khi tỷ lệ lấp đầy mặt bằng công nghiệp gần 90%. Nhà đầu tư sẽ quan tâm hơn đến nguồn điện, lao động, logistics, bên cạnh giá thuê.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-8f13dac83eb6e1e9042c",
       "title": "17 năm chờ đợi một bãi đậu xe ngầm giữa trung tâm TP.HCM",
@@ -109,6 +186,33 @@
         "method": "official-rss",
         "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
         "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-09d28779cc04137e32fc",
+      "title": "Vinhomes: Không chậm tiến độ tại các dự án đã bán",
+      "url": "https://vnexpress.net/vinhomes-khong-cham-tien-do-tai-cac-du-an-da-ban-5151983.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-03T09:53:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [
+        "vinhomes"
+      ],
+      "tags": [],
+      "importance": 2,
+      "summary": "Lãnh đạo Vinhomes khẳng định không chậm bàn giao tại các dự án đã bán cho khách hàng, nhưng điều chỉnh tiến độ các hạng mục chưa đưa ra thị trường.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
         "publication_date_from_feed": true
       }
     },
