@@ -1,9 +1,146 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261204T045136Z",
-  "generated_at": "2026-12-04T04:51:36.127631+00:00",
-  "record_count": 2720,
+  "build_id": "market-news-rss-20261204T065131Z",
+  "generated_at": "2026-12-04T06:51:31.728843+00:00",
+  "record_count": 2725,
   "data": [
+    {
+      "id": "article-market-rss-060f27173362c27128ef",
+      "title": "Shophouse tại đô thị One Era và lợi thế từ quy hoạch",
+      "url": "https://dantri.com.vn/bat-dong-san/shophouse-tai-do-thi-one-era-va-loi-the-tu-quy-hoach-20261204084746160.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-04T05:00:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - So với mô hình shophouse đơn lẻ dọc các tuyến phố thông thường, mô hình shophouse trong đô thị có lợi thế về khả năng tiếp cận khách hàng nhờ quy hoạch tổng thể bài bản, hệ sinh thái tiện ích đồng bộ và kết nối giao thông thuận tiện.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-75dddf42e9c0fc7b2c24",
+      "title": "Thêm một tài xế cố vượt đường sắt, khiến tàu phải dừng khẩn cấp",
+      "url": "https://dantri.com.vn/dt360/them-mot-tai-xe-co-vuot-duong-sat-khien-tau-phai-dung-khan-cap-20261204111325047.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-04T04:55:19+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Sự việc xảy ra ngày 8/11, tại đường ngang Km19+800, thuộc xã Thường Tín, Hà Nội. Dù cần chắn đang hạ xuống, tài xế vẫn cố vượt qua. Trên xe thời điểm đó còn có trẻ em.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-daea2db0b944af83c85a",
+      "title": "Giá vàng hôm nay 4.12.2026: Vàng trong nước tăng mạnh",
+      "url": "https://thanhnien.vn/gia-vang-hom-nay-4122026-vang-trong-nuoc-tang-manh-185261204092157462.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-04T04:51:00+00:00",
+      "source_id": "thanhnien-banking",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Giá vàng trong nước tăng mạnh sau khi kim loại quý thế giới đột ngột đi lên, bất chấp giá USD tăng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-db69bb597edf742e6a22",
+      "title": "Hạn 5/12, loạt đơn vị báo cáo tiến độ sân bay Long Thành nếu chậm kế hoạch",
+      "url": "https://dantri.com.vn/thoi-su/han-512-loat-don-vi-bao-cao-tien-do-san-bay-long-thanh-neu-cham-ke-hoach-20261204111839784.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-04T04:35:14+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Bộ Xây dựng yêu cầu ACV, Vietnam Airlines, Vietjet xác định rõ thời gian đưa các hạng mục sân bay Long Thành vào khai thác; nếu không kịp, phải đề xuất điều chỉnh tiến độ trước 5/12.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-99d7968a99e927228769",
+      "title": "Đề xuất chừa 6 m giữa quốc lộ 22 để bố trí metro",
+      "url": "https://vnexpress.net/de-xuat-chua-6-m-giua-quoc-lo-22-de-bo-tri-metro-5152293.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-04T04:11:24+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Khi mở rộng quốc lộ 22 lên 60 m, TP HCM dự kiến chừa khoảng giữa rộng 6 m cho tuyến metro nối dài từ Tham Lương đến cửa ngõ Tây Bắc, giữ quy mô 10 làn xe.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-2b1e92262fd9308532ba",
       "title": "Các chung cư bắt buộc phải bố trí trạm sạc xe điện",
