@@ -1,9 +1,203 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261204T085135Z",
-  "generated_at": "2026-12-04T08:51:35.616246+00:00",
-  "record_count": 2729,
+  "build_id": "market-news-rss-20261204T105140Z",
+  "generated_at": "2026-12-04T10:51:40.263891+00:00",
+  "record_count": 2736,
   "data": [
+    {
+      "id": "article-market-rss-4827752f534a3e352e40",
+      "title": "Cao tốc Trung Lương - Mỹ Thuận đóng một chiều ban đêm trong 10 ngày",
+      "url": "https://vnexpress.net/cao-toc-trung-luong-my-thuan-dong-mot-chieu-ban-dem-trong-10-ngay-5152484.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-04T10:25:46+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Đoạn cao tốc dài 16 km từ nút giao Cai Lậy đến Thân Cửu Nghĩa, hướng về TP HCM, sẽ tạm đóng từ 22h đến 1h hôm sau trong 10 ngày để vận chuyển, lắp dầm cầu.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-48fa553b257ce9cf6e3f",
+      "title": "Vàng SJC đảo chiều giảm theo giá thế giới, về 135,5 triệu đồng/lượng",
+      "url": "https://dantri.com.vn/kinh-doanh/vang-sjc-dao-chieu-giam-theo-gia-the-gioi-ve-1355-trieu-dongluong-20261204170159416.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-04T10:19:43+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Giá vàng giảm cùng với cổ phiếu công nghệ, sau một đợt tăng ngắn ngủi do Bitcoin và các đồng tiền mã hóa khác bị bán tháo.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-4706814814191c045ed0",
+      "title": "Bộ Xây dựng yêu cầu rà soát thời điểm chính thức khai thác sân bay Long Thành",
+      "url": "https://thanhnien.vn/bo-xay-dung-yeu-cau-ra-soat-thoi-diem-chinh-thuc-khai-thac-san-bay-long-thanh-185261204171225229.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-04T10:15:00+00:00",
+      "source_id": "thanhnien-policy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Bộ Xây dựng vừa có văn bản đôn đốc Tổng công ty Cảng hàng không Việt Nam (ACV), Vietnam Airlines (VNA) và Vietjet (VJ) khẩn trương rà soát khối lượng công việc, xác định rõ các mốc hoàn thành và thời gian đưa các hạng mục của Dự án Cảng hàng không quốc tế (HKQT) Long Thành giai đoạn 1 vào khai thác.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/chinh-sach-phat-trien.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-fff74f732c9b75131b3c",
+      "title": "Cao tốc TPHCM - Mỹ Thuận điều chỉnh giao thông, tài xế cần lưu ý",
+      "url": "https://dantri.com.vn/thoi-su/cao-toc-tphcm-my-thuan-dieu-chinh-giao-thong-tai-xe-can-luu-y-20261204163504039.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-04T09:47:28+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Cao tốc TPHCM - Trung Lương - Mỹ Thuận sẽ điều chỉnh, phân luồng giao thông ban đêm từ ngày 7/12 để phục vụ vận chuyển, lao lắp dầm cầu Kênh Xáng tại tỉnh Đồng Tháp.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-23d7fd54b25360b26552",
+      "title": "Hà Nội nói về xử lý sai phạm tại HH Linh Đàm và các dự án của Mường Thanh",
+      "url": "https://dantri.com.vn/thoi-su/ha-noi-noi-ve-xu-ly-sai-pham-tai-hh-linh-dam-va-cac-du-an-cua-muong-thanh-20261204163034869.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-04T09:35:00+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Trưởng Ban Đô thị HĐND TP Hà Nội nhấn mạnh việc xử lý 12 dự án của Tập đoàn Mường Thanh phải bảo đảm quyền lợi của người dân nhưng phải thượng tôn pháp luật, không có chuyện hợp thức hóa sai phạm.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-ca910668804ca501c8c8",
+      "title": "Xây nhà không cần giấy phép ở TPHCM: Làm gì để không bị buộc dừng thi công?",
+      "url": "https://dantri.com.vn/bat-dong-san/xay-nha-khong-can-giay-phep-o-tphcm-lam-gi-de-khong-bi-buoc-dung-thi-cong-20261204155654450.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-04T09:16:43+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Từ ngày 30/11, một số nhà ở riêng lẻ tại TPHCM được miễn giấy phép xây dựng. Tuy nhiên, chủ nhà vẫn phải kiểm tra quy hoạch, chuẩn bị bản vẽ và thông báo khởi công trước khi xây dựng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-8dc86bc563a607d19864",
+      "title": "Căn nhà liên quan bà Trương Mỹ Lan giá hơn 3 tỷ đồng/m2 đấu giá bất thành",
+      "url": "https://dantri.com.vn/bat-dong-san/can-nha-lien-quan-ba-truong-my-lan-gia-hon-3-ty-dongm2-dau-gia-bat-thanh-20261204150857480.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-04T08:33:54+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Căn nhà tại số 123 Nguyễn Huệ, TPHCM, có diện tích 115,8m2, được đưa ra đấu giá với giá khởi điểm hơn 349,4 tỷ đồng, tương đương trên 3 tỷ đồng/m2 nhưng không có người mua.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-7ab40c44e087dc94063d",
       "title": "'Ông lớn' nào bỏ vốn cho 21 dự án APEC Phú Quốc?",
