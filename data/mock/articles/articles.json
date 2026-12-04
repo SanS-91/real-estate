@@ -1,9 +1,66 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261204T134343Z",
-  "generated_at": "2026-12-04T13:43:43.420410+00:00",
-  "record_count": 2744,
+  "build_id": "market-news-rss-20261204T145135Z",
+  "generated_at": "2026-12-04T14:51:35.051149+00:00",
+  "record_count": 2746,
   "data": [
+    {
+      "id": "article-market-rss-3220ea0687fd3814ac93",
+      "title": "Lạng Sơn điều chỉnh quy hoạch khu công nghiệp - đô thị rộng 4.900ha",
+      "url": "https://dantri.com.vn/thoi-su/lang-son-dieu-chinh-quy-hoach-khu-cong-nghiep-do-thi-rong-4900ha-20261204184513460.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-04T14:30:00+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal",
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Lạng Sơn điều chỉnh quy hoạch Khu công nghiệp - đô thị - dịch vụ Hữu Lũng rộng 4.900ha, bổ sung tuyến đường sắt Hà Nội - Đồng Đăng, cảng cạn và hệ thống logistics đa phương thức.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-0b40c0f5cb66bec07ac8",
+      "title": "Sân vận động lớn nhất thế giới của Vingroup hoàn thành 8 siêu trụ",
+      "url": "https://dantri.com.vn/bat-dong-san/san-van-dong-lon-nhat-the-gioi-cua-vingroup-hoan-thanh-8-sieu-tru-20261204193242773.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-04T13:40:27+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [
+        "vinhomes"
+      ],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Sân vận động VinFast - Trống Đồng đã hoàn thành 8 trụ bê tông chịu lực chính cao tới 72m, tạo nền tảng triển khai hệ mái thép, hướng tới mục tiêu hoàn thành vào tháng 7/2027.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-6bb3551c479e4ce2e64d",
       "title": "Central Park khai thác lợi thế cảnh quan công viên Yên Sở",
