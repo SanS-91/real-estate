@@ -1,9 +1,114 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261204T025147Z",
-  "generated_at": "2026-12-04T02:51:47.177850+00:00",
-  "record_count": 2715,
+  "build_id": "market-news-rss-20261204T045136Z",
+  "generated_at": "2026-12-04T04:51:36.127631+00:00",
+  "record_count": 2720,
   "data": [
+    {
+      "id": "article-market-rss-2b1e92262fd9308532ba",
+      "title": "Các chung cư bắt buộc phải bố trí trạm sạc xe điện",
+      "url": "https://thanhnien.vn/cac-chung-cu-bat-buoc-phai-bo-tri-tram-sac-xe-dien-185261204105206894.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "legal"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-04T04:11:00+00:00",
+      "source_id": "thanhnien-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Theo quy định của Thông tư 31/2026, đối với các nhà chung cư hiện hữu, trong vòng 6 tháng kể từ ngày thông tư có hiệu lực từ 15.12, chủ sở hữu hoặc đơn vị được giao quản lý bắt buộc phải bố trí trạm sạc xe điện. Nhưng thực tế đến nay, nhiều chung cư vẫn đang bỏ ngỏ quy định này.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-634c829dbce85111daa6",
+      "title": "The Heritage Tay Ninh: Thêm “mảnh ghép” cho kinh tế đêm Tây Ninh",
+      "url": "https://dantri.com.vn/bat-dong-san/the-heritage-tay-ninh-them-manh-ghep-cho-kinh-te-dem-tay-ninh-20261203145407360.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-04T03:00:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Theo Sở Văn hóa, Thể thao và Du lịch Tây Ninh, 9 tháng đầu năm 2026, tỉnh đón khoảng 7,45 triệu lượt khách (tăng 18,8% so với cùng kỳ), doanh thu đạt 6.740 tỷ đồng (tăng 52,8%).",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-0d725c10fa3acf3e297c",
+      "title": "Vượt rào, băng qua cao tốc nhặt ve chai",
+      "url": "https://vnexpress.net/vuot-rao-bang-qua-cao-toc-nhat-ve-chai-5152014.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-04T02:46:05+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Người đàn ông vượt hàng rào bảo vệ, băng qua dải phân cách cao tốc Bãi Vọt - Hàm Nghi, đoạn qua xã Xuân Lộc, để nhặt ve chai.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-af858d55a1d413d8783f",
+      "title": "Đợt bán tháo bitcoin bất ngờ giúp giá vàng thế giới giữ đà tăng",
+      "url": "https://dantri.com.vn/kinh-doanh/dot-ban-thao-bitcoin-bat-ngo-giup-gia-vang-the-gioi-giu-da-tang-20261204090141257.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-04T02:45:30+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "sales"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Giá vàng giữ vững đà tăng khi giới giao dịch tìm đến các tài sản trú ẩn sau đợt bán tháo bitcoin và các đồng tiền mã hóa khác, qua đó hướng tới tuần tăng giá thứ hai liên tiếp.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-441ccbdf78ebe3eb973b",
       "title": "5 chi tiết thiết kế nhỏ tạo nên khác biệt lớn cho ngôi nhà bạn",
@@ -26,6 +131,33 @@
         "method": "official-rss",
         "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
         "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-1c6380f84a5c818ba6f7",
+      "title": "Masterise Homes bàn giao căn hộ tại Đà Nẵng",
+      "url": "https://vnexpress.net/masterise-homes-ban-giao-can-ho-tai-da-nang-5151364.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-04T02:30:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [
+        "masterise"
+      ],
+      "tags": [],
+      "importance": 2,
+      "summary": "Masterise Homes bàn giao căn hộ dự án Masteri Rivera Danang cuối tháng 11 theo tiến độ cam kết, đồng thời triển khai dịch vụ quản lý vận hành tại dự án đầu tiên của doanh nghiệp ở Đà Nẵng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
         "publication_date_from_feed": true
       }
     },
