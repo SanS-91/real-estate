@@ -1,9 +1,221 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261203T145133Z",
-  "generated_at": "2026-12-03T14:51:33.839080+00:00",
-  "record_count": 2697,
+  "build_id": "market-news-rss-20261204T005147Z",
+  "generated_at": "2026-12-04T00:51:47.763498+00:00",
+  "record_count": 2705,
   "data": [
+    {
+      "id": "article-market-rss-9672c74edf0c6e81c47c",
+      "title": "Giá vàng thế giới lên cao nhất hai tuần",
+      "url": "https://vnexpress.net/gia-vang-the-gioi-len-cao-nhat-hai-tuan-5152151.html",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-04T00:44:05+00:00",
+      "source_id": "vnexpress-economy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Giá vàng lần đầu quay lại mốc 3.700 USD kể từ giữa tháng 11, một phần do tiền số toàn cầu bị bán tháo",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/kinh-doanh.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-e37ed2e95ec89869fbc7",
+      "title": "Lãi suất cho vay hạ nhiệt, người mua nhà vẫn dè dặt",
+      "url": "https://dantri.com.vn/kinh-doanh/lai-suat-cho-vay-ha-nhiet-nguoi-mua-nha-van-de-dat-20261203170314088.htm",
+      "category": "market",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-03T23:13:08+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Các ngân hàng đã giảm lãi suất cho vay nhưng nhu cầu vay mua nhà vẫn yếu khi nhiều người còn thận trọng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-af14d40122193a089152",
+      "title": "5 bước cần làm trước khi xây nhà diện miễn giấy phép ở TP HCM",
+      "url": "https://vnexpress.net/5-buoc-can-lam-truoc-khi-xay-nha-dien-mien-giay-phep-o-tp-hcm-5150556.html",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-03T23:12:34+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "Từ ngày 30/11, nhà ở riêng lẻ đủ điều kiện tại TP HCM được miễn giấy phép xây dựng, nhưng chủ nhà vẫn phải kiểm tra quy hoạch, chuẩn bị bản vẽ và thông báo khởi công.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-77b3df184fa8b4e9cdf8",
+      "title": "Những đô thị đìu hiu, vắng người quanh sân bay Long Thành",
+      "url": "https://dantri.com.vn/bat-dong-san/nhung-do-thi-diu-hiu-vang-nguoi-quanh-san-bay-long-thanh-20261203192841473.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-03T23:04:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Các dự án bất động sản lớn được các nhà đầu tư xây dựng \"đón đầu\" sân bay Long Thành rơi vào cảnh đìu hiu, vắng người dù hạ tầng, các công trình phúc lợi khá hiện đại, đầy đủ.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-9b4df3e339f6b9734073",
+      "title": "Doanh thu bất động sản TP HCM tăng hơn 11%",
+      "url": "https://vnexpress.net/doanh-thu-bat-dong-san-tp-hcm-tang-hon-11-5151339.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-03T22:51:22+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Trong 11 tháng đầu năm, doanh thu dịch vụ kinh doanh bất động sản tại TP HCM ước đạt 420.939 tỷ đồng, tăng 11,5% so với cùng kỳ năm trước.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-854b1ec95012130b07ef",
+      "title": "Biệt thự trăm tuổi của Lisa Blackpink tại Mỹ",
+      "url": "https://vnexpress.net/biet-thu-tram-tuoi-cua-lisa-blackpink-tai-my-5151985.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-03T20:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Lisa, thành viên nhóm nhạc Blackpink, chi 3,95 triệu USD mua biệt thự ba tầng mang dấu ấn kiến trúc Tây Ban Nha tại Beverly Hills.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-33634214c04f1920340d",
+      "title": "Tối 3/12, giá vàng, bạc bất ngờ tăng cao",
+      "url": "https://dantri.com.vn/kinh-doanh/toi-312-gia-vang-bac-bat-ngo-tang-cao-20261203215044489.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-03T15:13:28+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Giá vàng thế giới tăng vọt gần 3% lên trên 3.762 USD/ounce, trong khi giá bạc tăng hơn 4%, bất chấp sức ép từ kỳ vọng Cục Dự trữ Liên bang Mỹ (Fed) nâng lãi suất tuần tới.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-edf4304e882ab7760bab",
+      "title": "Sống tiện nghi, giao thương sầm uất giữa lòng đô thị 31ha Happy Home Phố Hiến",
+      "url": "https://dantri.com.vn/bat-dong-san/song-tien-nghi-giao-thuong-sam-uat-giua-long-do-thi-31ha-happy-home-pho-hien-20261203205617530.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-03T14:40:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [
+        "vinhomes"
+      ],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Happy Home Phố Hiến được phát triển theo chuẩn đô thị Vinhomes, kết hợp nhà ở cao tầng, thấp tầng thương mại, cảnh quan, hệ tiện ích đa dạng, hướng tới kiến tạo môi trường sống tiện nghi, đáp ứng nhu cầu an cư và giao thương của hơn vạn cư dân.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-29054fbc6892b72cb84b",
       "title": "Phú Quốc khởi công ba dự án điện phục vụ APEC 2027",
