@@ -1,9 +1,167 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261204T145135Z",
-  "generated_at": "2026-12-04T14:51:35.051149+00:00",
-  "record_count": 2746,
+  "build_id": "market-news-rss-20261204T220359Z",
+  "generated_at": "2026-12-04T22:03:59.048958+00:00",
+  "record_count": 2752,
   "data": [
+    {
+      "id": "article-market-rss-f3a63456df5d7b8ba99e",
+      "title": "Nghi nổ khí gas gây sập nhà ở TP HCM, 5 người bị thương",
+      "url": "https://vnexpress.net/nghi-no-khi-gas-gay-sap-nha-o-tp-hcm-5-nguoi-bi-thuong-5152579.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-04T19:35:51+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Căn nhà hai tầng gần vòng xoay Hàng Xanh bất ngờ phát nổ rồi đổ sập, hai nhà bên cạnh bị vỡ tường, 5 người bị thương, nghi rò rỉ khí gas, sáng 5/12.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-a7dc14c777bd4e6ab4b7",
+      "title": "Ngôi nhà có phòng ngủ phản chiếu biển trời",
+      "url": "https://vnexpress.net/ngoi-nha-co-phong-ngu-phan-chieu-bien-troi-5152452.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-04T17:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Giải pháp tổ chức không gian theo ba cao độ giúp gia chủ vừa có nơi sinh hoạt kín đáo, vừa có những khoảng mở hướng biển.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-4df41392c96f4c27526f",
+      "title": "Bộ Giáo dục và Đà Nẵng tìm cách gỡ vướng dự án khu đô thị đại học 300 ha",
+      "url": "https://vnexpress.net/bo-giao-duc-va-da-nang-tim-cach-go-vuong-du-an-khu-do-thi-dai-hoc-300-ha-5152464.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-04T15:17:38+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "pricing"
+      ],
+      "importance": 2,
+      "summary": "Giải phóng mặt bằng theo phân kỳ và hỗ trợ chênh lệch giá đất tái định cư là hai giải pháp được đề xuất để thúc đẩy dự án Khu đô thị Đại học Đà Nẵng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-b2a613c33fb440433b24",
+      "title": "Hà Nội phân luồng giao thông nhiều tuyến đường quanh Sân vận động Mỹ Đình",
+      "url": "https://dantri.com.vn/thoi-su/ha-noi-phan-luong-giao-thong-nhieu-tuyen-duong-quanh-san-van-dong-my-dinh-20261204220248625.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-04T15:12:39+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Từ 14h đến 23h ngày 5/12, cảnh sát sẽ hạn chế các phương tiện tham gia giao thông hoạt động trên một số tuyến đường gồm Lê Quang Đạo, Lê Đức Thọ.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-117cdc02e78adac8fc34",
+      "title": "Xã Nhà Bè ở TPHCM thu hồi đất của 53 hộ dân để làm cầu Phú Mỹ 2",
+      "url": "https://dantri.com.vn/thoi-su/xa-nha-be-o-tphcm-thu-hoi-dat-cua-53-ho-dan-de-lam-cau-phu-my-2-20261204215721258.htm",
+      "category": "legal",
+      "module_ids": [
+        "legal"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-04T15:05:23+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Dự án cầu Phú Mỹ 2 dự kiến ảnh hưởng tới 53 hộ dân trên địa bàn xã Nhà Bè (TPHCM). Chính quyền địa phương đang đẩy nhanh công tác bồi thường, hỗ trợ, tái định cư.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-8d57f34d5e9cfa1785d0",
+      "title": "Xin phép xây dựng trực tuyến có thể không phải nộp bản sao sổ đỏ",
+      "url": "https://vnexpress.net/xin-phep-xay-dung-truc-tuyen-co-the-khong-phai-nop-ban-sao-so-do-5152563.html",
+      "category": "market",
+      "module_ids": [
+        "legal"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-04T14:52:46+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Người dân xin cấp phép xây dựng trực tuyến không phải nộp lại bản sao sổ đỏ nếu thông tin đã có và khai thác được từ cơ sở dữ liệu đất đai, theo đại diện Bộ Xây dựng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-3220ea0687fd3814ac93",
       "title": "Lạng Sơn điều chỉnh quy hoạch khu công nghiệp - đô thị rộng 4.900ha",
