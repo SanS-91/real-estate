@@ -1,9 +1,275 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261204T005147Z",
-  "generated_at": "2026-12-04T00:51:47.763498+00:00",
-  "record_count": 2705,
+  "build_id": "market-news-rss-20261204T025147Z",
+  "generated_at": "2026-12-04T02:51:47.177850+00:00",
+  "record_count": 2715,
   "data": [
+    {
+      "id": "article-market-rss-441ccbdf78ebe3eb973b",
+      "title": "5 chi tiết thiết kế nhỏ tạo nên khác biệt lớn cho ngôi nhà bạn",
+      "url": "https://dantri.com.vn/bat-dong-san/5-chi-tiet-thiet-ke-nho-tao-nen-khac-biet-lon-cho-ngoi-nha-ban-20261204084157863.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-04T02:31:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Nhiều gia đình chi tiền tỷ sắm sửa nhưng nhà vẫn thiếu sự thoải mái. Đôi khi, chỉ cần thay đổi 5 chi tiết thiết kế tinh tế này, không gian sống của bạn sẽ nâng tầm rõ rệt.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-3be33190ab6aff2885ad",
+      "title": "Giá vàng SJC tăng 1,5 triệu đồng/lượng, chênh thế giới gần 18 triệu đồng",
+      "url": "https://dantri.com.vn/kinh-doanh/gia-vang-sjc-tang-15-trieu-dongluong-chenh-the-gioi-gan-18-trieu-dong-20261204083922950.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-04T02:07:19+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Giá vàng miếng SJC sáng nay tăng 1,5 triệu đồng/lượng. Trong khi đó, vàng thế giới tiếp tục phục hồi song vẫn thấp hơn đỉnh lịch sử khoảng 33%.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-8724f53467af0fc2d6d7",
+      "title": "Bốn tầng tiện ích giúp mở rộng trải nghiệm cư dân tại Celesta Gold",
+      "url": "https://vnexpress.net/bon-tang-tien-ich-giup-mo-rong-trai-nghiem-cu-dan-tai-celesta-gold-5150486.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-04T02:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [
+        "celesta-gold"
+      ],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "Celesta Gold nằm trên đường Nguyễn Hữu Thọ, khu Nam TP HCM, quy hoạch 59 tiện ích vào 4 tầng, đáp ứng nhu cầu kết nối, thể thao, giải trí cho đến chăm sóc sức khỏe.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-17b76faf6dfa6ec8749a",
+      "title": "Dồn lực thi công sân bay Gia Bình, đường kết nối Hà Nội đón APEC 2027",
+      "url": "https://dantri.com.vn/bat-dong-san/don-luc-thi-cong-san-bay-gia-binh-duong-ket-noi-ha-noi-don-apec-2027-20261204082710491.htm",
+      "category": "market",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-04T01:57:08+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Đường cất hạ cánh sân bay Gia Bình đã hoàn thành 94% khối lượng bê tông và dự kiến về đích trong tháng 12, trong khi nhà ga VIP và tuyến kết nối trực tiếp phấn đấu xong vào tháng 2/2027.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-58e4ac153288ea179a35",
+      "title": "Tin vui cho người dân khi mua bán, sở hữu nhà đất",
+      "url": "https://thanhnien.vn/tin-vui-cho-nguoi-dan-khi-mua-ban-so-huu-nha-dat-185261204081441604.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "legal"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-04T01:46:00+00:00",
+      "source_id": "thanhnien-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "sales",
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "Từ 1.7.2027, khi luật Đất đai (sửa đổi) có hiệu lực, giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất dạng điện tử và sổ dạng giấy sẽ có giá trị pháp lý như nhau. Điều này giúp cho việc giao dịch, lưu trữ của người dân được an toàn và dễ dàng hơn",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-dd34306331463fb1ef91",
+      "title": "Trả lương đến 40 triệu đồng, doanh nghiệp xây dựng vẫn khó tuyển người",
+      "url": "https://vnexpress.net/tra-luong-den-40-trieu-dong-doanh-nghiep-xay-dung-van-kho-tuyen-nguoi-5151890.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-04T01:07:12+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Nhiều nhà thầu xây dựng chật vật tìm kỹ sư, thợ lành nghề đáp ứng nhu cầu thi công, dù liên tục nâng lương, tăng phúc lợi.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-e84c6f79b08ced86e347",
+      "title": "A&K Tower: Mời khách hàng tham quan, kiểm chứng thực tế chất lượng xây dựng",
+      "url": "https://dantri.com.vn/bat-dong-san/ak-tower-moi-khach-hang-tham-quan-kiem-chung-thuc-te-chat-luong-xay-dung-20261202160927143.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-04T01:00:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Với người mua nhà, niềm vui không chỉ đến từ thời điểm nhận bàn giao mà còn bắt đầu khi ngắm nhìn công trình từng bước hoàn thiện.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-d04fbc922986228be0ed",
+      "title": "Shophouse One Era khai thác lợi thế từ đô thị tích hợp",
+      "url": "https://vnexpress.net/shophouse-one-era-khai-thac-loi-the-tu-do-thi-tich-hop-5152104.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-04T01:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Shophouse tại One Era thiết kế mặt tiền rộng 5-6m, có lợi thế tiếp cận nhu cầu tiêu dùng từ cộng đồng cư dân, hệ thống tiện ích nội khu đa dạng từ đô thị 50 ha.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-a54f60190584f34da3de",
+      "title": "Sức hút của không gian nghỉ dưỡng cuối tuần tại Phước Hải, TP HCM",
+      "url": "https://vnexpress.net/suc-hut-cua-khong-gian-nghi-duong-cuoi-tuan-tai-phuoc-hai-tp-hcm-5151797.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-04T01:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Cảnh quan biển - núi, văn hóa làng chài, ẩm thực địa phương cùng những không gian vui chơi, giải trí mới mang đến nhiều lựa chọn nghỉ dưỡng cuối tuần cho các gia đình tại Phước Hải, TP HCM.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-4f68791bfae7fe684fe6",
+      "title": "HUD Sơn Tây trong không gian phát triển đô thị Sơn Tây",
+      "url": "https://dantri.com.vn/bat-dong-san/hud-son-tay-trong-khong-gian-phat-trien-do-thi-son-tay-20261203160106181.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-04T01:00:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Trong cấu trúc phát triển đa cực của Thủ đô, Sơn Tây giữ vai trò đô thị vệ tinh quan trọng ở phía Tây. Nằm ngay khu vực trung tâm, HUD Sơn Tây có nhiều lợi thế về vị trí, tạo nền tảng thuận lợi cho cả nhu cầu an cư và khai thác dịch vụ, thương mại.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-9672c74edf0c6e81c47c",
       "title": "Giá vàng thế giới lên cao nhất hai tuần",
