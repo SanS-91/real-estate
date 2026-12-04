@@ -1,9 +1,151 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261204T105140Z",
-  "generated_at": "2026-12-04T10:51:40.263891+00:00",
-  "record_count": 2736,
+  "build_id": "market-news-rss-20261204T125137Z",
+  "generated_at": "2026-12-04T12:51:37.136465+00:00",
+  "record_count": 2742,
   "data": [
+    {
+      "id": "article-market-rss-e28f64b157968db3f019",
+      "title": "TPHCM dự kiến mở rộng quốc lộ 22 lên 10 làn, dành 6m tim đường cho metro",
+      "url": "https://dantri.com.vn/thoi-su/tphcm-du-kien-mo-rong-quoc-lo-22-len-10-lan-danh-6m-tim-duong-cho-metro-20261204191906264.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-04T12:31:28+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Quốc lộ 22 đoạn An Sương - Vành đai 3 được TPHCM thiết kế lại, dành dải giữa rộng 6m cho dự án metro; phần vốn BOT tăng lên hơn 5.137 tỷ đồng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-d15a8ff3ab3066c9ebb0",
+      "title": "'Không hợp thức hóa sai phạm' ở 12 dự án Mường Thanh",
+      "url": "https://vnexpress.net/khong-hop-thuc-hoa-sai-pham-o-12-du-an-muong-thanh-5152494.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-04T11:01:19+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Ông Trần Hợp Dũng, Trưởng Ban Đô thị HĐND TP Hà Nội, khẳng định việc xử lý vi phạm phải bảo đảm quyền lợi người dân, nhưng phải thượng tôn pháp luật, không có chuyện hợp thức hóa sai phạm.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-36c7e266d77829fb6523",
+      "title": "Tiến độ mới nhất loạt dự án cao tốc, công trình trọng điểm ở TPHCM",
+      "url": "https://dantri.com.vn/kinh-doanh/tien-do-moi-nhat-loat-du-an-cao-toc-cong-trinh-trong-diem-o-tphcm-20261204171903809.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-04T10:33:45+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Dự án Metro số 2 (Bến Thành - Tham Lương) công tác giải phóng mặt bằng đã hoàn thành 100%, trong khi dự án đường nối cao tốc Biên Hòa - Vũng Tàu một số gói thầu đạt trên 90% khối lượng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-24fdc27afad94b100baf",
+      "title": "Khám phá nhà mẫu khu Vịnh Ngọc, trải nghiệm đô thị biển giữa lòng TPHCM",
+      "url": "https://dantri.com.vn/bat-dong-san/kham-pha-nha-mau-khu-vinh-ngoc-trai-nghiem-do-thi-bien-giua-long-tphcm-20261204171614681.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-04T10:32:26+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [
+        "vinhomes"
+      ],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Ngày 10/12, Vinhomes Green Paradise dự kiến khai trương nhà mẫu Vịnh Ngọc, đưa không gian sống tại siêu đô thị biển Cần Giờ đến gần khách hàng qua trải nghiệm thực tế.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-4e13da4dec8b5e2c6715",
+      "title": "Bất động sản TPHCM đạt doanh thu gần 421.000 tỷ đồng sau 11 tháng, chuyên gia nói gì?",
+      "url": "https://dantri.com.vn/bat-dong-san/bat-dong-san-tphcm-dat-doanh-thu-gan-421000-ty-dong-sau-11-thang-chuyen-gia-noi-gi-20261204170805326.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-04T10:29:08+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - 11 tháng, doanh thu kinh doanh bất động sản tại TPHCM đạt gần 421.000 tỷ đồng, tăng 11,5%; thu ngân sách từ nhà, đất tăng hơn 16%.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-4827752f534a3e352e40",
       "title": "Cao tốc Trung Lương - Mỹ Thuận đóng một chiều ban đêm trong 10 ngày",
@@ -415,6 +557,35 @@
       "id": "article-market-rss-99d7968a99e927228769",
       "title": "Đề xuất chừa 6 m giữa quốc lộ 22 để bố trí metro",
       "url": "https://vnexpress.net/de-xuat-chua-6-m-giua-quoc-lo-22-de-bo-tri-metro-5152293.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-04T04:11:24+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Khi mở rộng quốc lộ 22 lên 60 m, TP HCM dự kiến chừa khoảng giữa rộng 6 m cho tuyến metro nối dài từ Tham Lương đến cửa ngõ Tây Bắc, giữ quy mô 10 làn xe.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-50589bf4adedaf7eec59",
+      "title": "Đề xuất chừa 6 m giữa quốc lộ 22 để nối dài metro tới Tây Ninh",
+      "url": "https://vnexpress.net/de-xuat-chua-6-m-giua-quoc-lo-22-de-noi-dai-metro-toi-tay-ninh-5152293.html",
       "category": "infrastructure",
       "module_ids": [
         "infrastructure"

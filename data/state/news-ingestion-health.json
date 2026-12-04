@@ -1,33 +1,33 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-04T10:51:40.263891+00:00",
+  "checked_at": "2026-12-04T12:51:37.136465+00:00",
   "feeds_configured": 16,
   "feeds_fetched": 16,
-  "accepted_new": 7,
+  "accepted_new": 6,
   "production_written": true,
-  "article_total": 2736,
+  "article_total": 2742,
   "published_by_module": {
-    "market": 3,
+    "market": 4,
     "legal": 0,
-    "infrastructure": 4,
-    "macro": 1
+    "infrastructure": 3,
+    "macro": 0
   },
   "recent_by_module_7d": {
-    "market": 185,
-    "legal": 37,
-    "infrastructure": 108,
+    "market": 188,
+    "legal": 36,
+    "infrastructure": 111,
     "macro": 48
   },
   "recent_by_module_30d": {
-    "market": 820,
+    "market": 821,
     "legal": 173,
-    "infrastructure": 400,
-    "macro": 240
+    "infrastructure": 403,
+    "macro": 239
   },
   "latest_published_by_module": {
-    "market": "2026-12-04T09:35:00+00:00",
+    "market": "2026-12-04T11:01:19+00:00",
     "legal": "2026-12-04T09:16:43+00:00",
-    "infrastructure": "2026-12-04T10:25:46+00:00",
+    "infrastructure": "2026-12-04T12:31:28+00:00",
     "macro": "2026-12-04T10:19:43+00:00"
   },
   "feed_status": [
@@ -71,10 +71,10 @@
       "source_id": "vnexpress-current-affairs",
       "status": "parsed",
       "feed_items": 50,
-      "new": 1,
-      "skipped": 49,
+      "new": 2,
+      "skipped": 48,
       "duplicates": 10,
-      "filtered": 39
+      "filtered": 38
     },
     {
       "source_id": "vnexpress-legal",
@@ -118,17 +118,17 @@
       "feed_items": 50,
       "new": 1,
       "skipped": 49,
-      "duplicates": 6,
-      "filtered": 43
+      "duplicates": 7,
+      "filtered": 42
     },
     {
       "source_id": "dantri-current-affairs",
       "status": "parsed",
       "feed_items": 50,
-      "new": 2,
-      "skipped": 48,
-      "duplicates": 3,
-      "filtered": 45
+      "new": 1,
+      "skipped": 49,
+      "duplicates": 5,
+      "filtered": 44
     },
     {
       "source_id": "dantri-legal",
@@ -161,9 +161,9 @@
       "source_id": "thanhnien-policy",
       "status": "parsed",
       "feed_items": 50,
-      "new": 1,
-      "skipped": 49,
-      "duplicates": 12,
+      "new": 0,
+      "skipped": 50,
+      "duplicates": 13,
       "filtered": 37
     },
     {
