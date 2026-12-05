@@ -1,9 +1,124 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261205T105138Z",
-  "generated_at": "2026-12-05T10:51:38.140754+00:00",
-  "record_count": 2774,
+  "build_id": "market-news-rss-20261205T125138Z",
+  "generated_at": "2026-12-05T12:51:38.911352+00:00",
+  "record_count": 2778,
   "data": [
+    {
+      "id": "article-market-rss-e86d3f7845576642f200",
+      "title": "Chủ đầu tư cao tốc TPHCM - Long Thành gặp khó vì bị dự án khác hút nhân lực",
+      "url": "https://dantri.com.vn/thoi-su/chu-dau-tu-cao-toc-tphcm-long-thanh-gap-kho-vi-bi-du-an-khac-hut-nhan-luc-20261205182640547.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-05T11:43:30+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Dự án mở rộng cao tốc TPHCM - Long Thành đang bước vào giai đoạn nước rút nhưng gặp khó vì khan hiếm nhựa đường, đá xây dựng, trong khi kỹ sư, nhân công bị các dự án lớn thu hút.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-67e536f367d1a4157a67",
+      "title": "Hà Nội đặt hạn xử lý các dự án chậm triển khai",
+      "url": "https://dantri.com.vn/bat-dong-san/ha-noi-dat-han-xu-ly-cac-du-an-cham-trien-khai-20261205181307626.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-05T11:20:30+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - UBND TP Hà Nội đề xuất xử lý dứt điểm toàn bộ dự án tồn đọng, chậm tiến độ chậm nhất vào quý II/2027, không dừng lại ở khâu rà soát hay đề xuất phương án trên giấy.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-450876c99e47352cc33d",
+      "title": "Phường Hiệp Bình lấy ý kiến giá đất bồi thường làm Metro Thủ Dầu Một - TPHCM",
+      "url": "https://dantri.com.vn/thoi-su/phuong-hiep-binh-lay-y-kien-gia-dat-boi-thuong-lam-metro-thu-dau-mot-tphcm-20261205171926895.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-05T10:43:52+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "pricing",
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Phường Hiệp Bình dự kiến thu hồi khoảng 16,3ha đất, ảnh hưởng đến 900 trường hợp để thực hiện tuyến metro Thủ Dầu Một - TPHCM.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-71ff84dc552ea2e2c6f0",
+      "title": "Nam Long ADC bàn giao tòa T1 dự án An Zen Residences",
+      "url": "https://vnexpress.net/nam-long-adc-ban-giao-toa-t1-du-an-an-zen-residences-5151911.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-05T10:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [
+        "nam-long"
+      ],
+      "tags": [],
+      "importance": 2,
+      "summary": "Nam Long ADC cùng đối tác Nhật Bản Nishi-Nippon Railroad bàn giao căn hộ tòa T1, đưa hệ thống tiện ích tại An Zen Residences (Hải Phòng) vào phục vụ cư dân từ ngày 5/12.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-dd72d59c561921bfc141",
       "title": "Đất bỏ hoang như thế nào sẽ bị đánh thuế?",
