@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T16:22:47.170548+00:00",
+  "generated_at": "2026-12-05T10:37:07.304471+00:00",
   "source_id": "muaban-vn",
   "targets_checked": 6,
-  "listing_urls_discovered": 25,
-  "details_checked": 25,
+  "listing_urls_discovered": 24,
+  "details_checked": 24,
   "valid_unexpired_project_ads": 11,
   "newly_published": 1,
-  "published_current_individual_listings": 10,
+  "published_current_individual_listings": 11,
   "sources": [
     {
       "project_id": "akari-city",
@@ -26,12 +26,11 @@
       "project_id": "vinhomes-grand-park",
       "source_url": "https://muaban.net/bat-dong-san/ban-can-ho-chung-cu-du-an-vinhomes-grand-park-quan-9-ho-chi-minh",
       "access": "reachable",
-      "discovered": 2,
-      "checked": 2,
+      "discovered": 1,
+      "checked": 1,
       "qualified": 1,
       "reasons": {
-        "qualified-unexpired-listing": 1,
-        "publisher-expired": 1
+        "qualified-unexpired-listing": 1
       }
     },
     {
