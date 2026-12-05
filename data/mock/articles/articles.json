@@ -1,9 +1,142 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261205T005145Z",
-  "generated_at": "2026-12-05T00:51:45.788932+00:00",
-  "record_count": 2758,
+  "build_id": "market-news-rss-20261205T025140Z",
+  "generated_at": "2026-12-05T02:51:40.832059+00:00",
+  "record_count": 2765,
   "data": [
+    {
+      "id": "article-market-rss-90f4c3a704f25ca2fc8e",
+      "title": "Giá vàng hôm nay 5.12.2026: Tiếp tục tăng lên 138 triệu đồng một lượng",
+      "url": "https://thanhnien.vn/gia-vang-hom-nay-5122026-tiep-tuc-tang-len-138-trieu-dong-mot-luong-185261205083311869.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-05T01:58:00+00:00",
+      "source_id": "thanhnien-banking",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Giá vàng tiếp tục đi lên cả thế giới lẫn trong nước khi kỳ vọng Mỹ nâng lãi suất giảm bớt.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-e077597bdace223a4ebd",
+      "title": "TPHCM đề xuất Metro số 6 đi ngầm qua sân bay Tân Sơn Nhất",
+      "url": "https://dantri.com.vn/thoi-su/tphcm-de-xuat-metro-so-6-di-ngam-qua-san-bay-tan-son-nhat-20261204222235518.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-05T01:44:58+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Theo phương án TPHCM đề xuất, Metro số 6 đi ngầm qua sân bay Tân Sơn Nhất với 2 ga, kết nối các nhà ga T1, T2 và T3. Thành phố đang làm việc với các bộ, ngành để hoàn tất thủ tục.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-a7c953ad7d190be8b804",
+      "title": "17km cầu cạn Vành đai 3 TPHCM dự kiến thông xe giữa tháng 12",
+      "url": "https://dantri.com.vn/thoi-su/17km-cau-can-vanh-dai-3-tphcm-du-kien-thong-xe-giua-thang-12-20261205083619649.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-05T01:42:45+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Đoạn tuyến chính trên cao dài 17km của Vành đai 3 TPHCM đã cơ bản hoàn thành, dự kiến thông xe chính thức khoảng giữa tháng 12, sau khi hoàn tất thủ tục nghiệm thu.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-67a1bf688dd1246e477e",
+      "title": "Làm sao để được miễn giấy phép xây dựng khi xây nhà ở riêng lẻ?",
+      "url": "https://thanhnien.vn/lam-sao-de-duoc-mien-giay-phep-xay-dung-khi-xay-nha-o-rieng-le-185261205074633973.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-05T01:18:00+00:00",
+      "source_id": "thanhnien-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Từ 30.11, quyết định của UBND TP.HCM miễn giấy phép xây dựng đối với nhà ở riêng lẻ có hiệu lực. Quyết định này đã nhận được sự quan tâm rất lớn từ người dân. Vậy quy trình, thủ tục như thế nào để được miễn giấy phép xây dựng?",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-2e90e30867d0b9c29e94",
+      "title": "Dự báo mới nhất về thời điểm lãi suất sẽ hạ nhiệt",
+      "url": "https://dantri.com.vn/dt360/du-bao-moi-nhat-ve-thoi-diem-lai-suat-se-ha-nhiet-20261204114543091.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-05T01:01:00+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Lãi suất ngân hàng đã bắt đầu hạ nhiệt. Nhưng nếu đang có khoản vay mua nhà, mua xe hay vay vốn kinh doanh, nhiều người vẫn phải đối mặt với mức lãi vay tương đối cao.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-0aa443bd1183209c4cbd",
       "title": "Giá vàng thế giới tiếp tục tăng, lên sát 3.800 USD",
@@ -182,6 +315,60 @@
         "method": "official-rss",
         "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
         "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-3ffc00f4ae07ccee1937",
+      "title": "Nghi nổ khí gas gây sập nhà ở TP HCM, 6 người bị thương",
+      "url": "https://vnexpress.net/nghi-no-khi-gas-gay-sap-nha-o-tp-hcm-6-nguoi-bi-thuong-5152579.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-04T19:35:51+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Căn nhà hai tầng gần vòng xoay Hàng Xanh bất ngờ phát nổ rồi đổ sập, hai nhà bên cạnh bị vỡ tường, 6 người bị thương, nghi rò rỉ khí gas, sáng 5/12.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-64e3db2dbb71306e2a00",
+      "title": "Chiều nay Hà Nội hạn chế phương tiện nhiều tuyến đường quanh sân Mỹ Đình",
+      "url": "https://dantri.com.vn/thoi-su/chieu-nay-ha-noi-han-che-phuong-tien-nhieu-tuyen-duong-quanh-san-my-dinh-20261204220248625.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-04T18:12:00+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Từ 14h đến 23h ngày 5/12, cảnh sát sẽ hạn chế các phương tiện tham gia giao thông hoạt động trên một số tuyến đường gồm Lê Quang Đạo, Lê Đức Thọ.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
         "publication_date_from_feed": true
       }
     },
