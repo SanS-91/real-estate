@@ -1,9 +1,119 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261205T025140Z",
-  "generated_at": "2026-12-05T02:51:40.832059+00:00",
-  "record_count": 2765,
+  "build_id": "market-news-rss-20261205T045135Z",
+  "generated_at": "2026-12-05T04:51:35.926844+00:00",
+  "record_count": 2770,
   "data": [
+    {
+      "id": "article-market-rss-1f3b02496977d52b56b7",
+      "title": "Hà Nội đề xuất bổ sung thêm 5 tuyến đường sắt đô thị",
+      "url": "https://dantri.com.vn/bat-dong-san/ha-noi-de-xuat-bo-sung-them-5-tuyen-duong-sat-do-thi-20261205102810818.htm",
+      "category": "market",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-05T04:05:55+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Hà Nội đề xuất nâng mục tiêu hoàn thành đường sắt đô thị đến năm 2030 lên khoảng 342km, trong đó có 5 tuyến mới dài 253,5km.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-70054c618fdd2db5d223",
+      "title": "Giá vàng miếng SJC tăng mạnh 2,5 triệu đồng/lượng, cao nhất 3 tuần",
+      "url": "https://dantri.com.vn/kinh-doanh/gia-vang-mieng-sjc-tang-manh-25-trieu-dongluong-cao-nhat-3-tuan-20261205102339018.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-05T03:44:10+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Giá vàng trong nước tăng mạnh 2,5 triệu đồng lên 138 triệu đồng/lượng, thiết lập mức cao nhất kể từ ngày 13/11 theo đà phục hồi mạnh mẽ của giá thế giới.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-87d9eb25afa0785e9c00",
+      "title": "Tài xế lái xe tải đi ngược chiều quốc lộ, bị người dân \"mách\" CSGT",
+      "url": "https://dantri.com.vn/thoi-su/tai-xe-lai-xe-tai-di-nguoc-chieu-quoc-lo-bi-nguoi-dan-mach-csgt-20261205084450883.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-05T02:46:01+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Anh H. điều khiển ô tô tải mang BKS 29H-870.xx rồi đi ngược chiều quốc lộ 21B. Hành vi vi phạm của tài xế sau đó bị người dân ghi hình và gửi tới Cục CSGT.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-a1e1e732a3458ac00d7e",
+      "title": "Hà Nội lấy tiền ở đâu để xây dựng mạng lưới metro?",
+      "url": "https://dantri.com.vn/bat-dong-san/ha-noi-lay-tien-o-dau-de-xay-dung-mang-luoi-metro-20261205084348546.htm",
+      "category": "market",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-05T02:28:38+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Ngoài ngân sách thành phố và Trung ương, Hà Nội dự kiến phát hành hơn 121.600 tỷ đồng trái phiếu trong năm 2027, đồng thời khai thác quỹ đất quanh nhà ga để tạo nguồn lực phát triển mạng lưới metro.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-90f4c3a704f25ca2fc8e",
       "title": "Giá vàng hôm nay 5.12.2026: Tiếp tục tăng lên 138 triệu đồng một lượng",
@@ -322,6 +432,33 @@
       "id": "article-market-rss-3ffc00f4ae07ccee1937",
       "title": "Nghi nổ khí gas gây sập nhà ở TP HCM, 6 người bị thương",
       "url": "https://vnexpress.net/nghi-no-khi-gas-gay-sap-nha-o-tp-hcm-6-nguoi-bi-thuong-5152579.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-04T19:35:51+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Căn nhà hai tầng gần vòng xoay Hàng Xanh bất ngờ phát nổ rồi đổ sập, hai nhà bên cạnh bị vỡ tường, 6 người bị thương, nghi rò rỉ khí gas, sáng 5/12.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-01c1728bf63209ac7af6",
+      "title": "Cháy nổ gây sập nhà ở TP HCM, 6 người bị thương",
+      "url": "https://vnexpress.net/chay-no-gay-sap-nha-o-tp-hcm-6-nguoi-bi-thuong-5152579.html",
       "category": "market",
       "module_ids": [
         "market"

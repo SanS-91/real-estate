@@ -1,34 +1,34 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-05T02:51:40.832059+00:00",
+  "checked_at": "2026-12-05T04:51:35.926844+00:00",
   "feeds_configured": 16,
   "feeds_fetched": 16,
-  "accepted_new": 7,
+  "accepted_new": 5,
   "production_written": true,
-  "article_total": 2765,
+  "article_total": 2770,
   "published_by_module": {
-    "market": 2,
+    "market": 1,
     "legal": 0,
     "infrastructure": 3,
-    "macro": 2
+    "macro": 1
   },
   "recent_by_module_7d": {
-    "market": 189,
+    "market": 190,
     "legal": 40,
-    "infrastructure": 115,
-    "macro": 50
+    "infrastructure": 118,
+    "macro": 49
   },
   "recent_by_module_30d": {
-    "market": 817,
-    "legal": 174,
+    "market": 813,
+    "legal": 171,
     "infrastructure": 404,
     "macro": 242
   },
   "latest_published_by_module": {
-    "market": "2026-12-05T01:18:00+00:00",
+    "market": "2026-12-05T04:05:55+00:00",
     "legal": "2026-12-04T23:00:00+00:00",
-    "infrastructure": "2026-12-05T01:44:58+00:00",
-    "macro": "2026-12-05T01:58:00+00:00"
+    "infrastructure": "2026-12-05T04:05:55+00:00",
+    "macro": "2026-12-05T03:44:10+00:00"
   },
   "feed_status": [
     {
@@ -44,18 +44,18 @@
       "source_id": "thanhnien-real-estate",
       "status": "parsed",
       "feed_items": 50,
-      "new": 1,
-      "skipped": 49,
-      "duplicates": 49,
+      "new": 0,
+      "skipped": 50,
+      "duplicates": 50,
       "filtered": 0
     },
     {
       "source_id": "dantri-real-estate",
       "status": "parsed",
       "feed_items": 50,
-      "new": 0,
-      "skipped": 50,
-      "duplicates": 50,
+      "new": 2,
+      "skipped": 48,
+      "duplicates": 48,
       "filtered": 0
     },
     {
@@ -118,17 +118,17 @@
       "feed_items": 50,
       "new": 1,
       "skipped": 49,
-      "duplicates": 8,
-      "filtered": 41
+      "duplicates": 9,
+      "filtered": 40
     },
     {
       "source_id": "dantri-current-affairs",
       "status": "parsed",
       "feed_items": 50,
-      "new": 3,
-      "skipped": 47,
-      "duplicates": 8,
-      "filtered": 39
+      "new": 1,
+      "skipped": 49,
+      "duplicates": 9,
+      "filtered": 40
     },
     {
       "source_id": "dantri-legal",
@@ -152,9 +152,9 @@
       "source_id": "thanhnien-banking",
       "status": "parsed",
       "feed_items": 50,
-      "new": 1,
-      "skipped": 49,
-      "duplicates": 27,
+      "new": 0,
+      "skipped": 50,
+      "duplicates": 28,
       "filtered": 22
     },
     {
