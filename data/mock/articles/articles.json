@@ -1,9 +1,148 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261206T105144Z",
-  "generated_at": "2026-12-06T10:51:44.691491+00:00",
-  "record_count": 2805,
+  "build_id": "market-news-rss-20261206T125141Z",
+  "generated_at": "2026-12-06T12:51:41.052194+00:00",
+  "record_count": 2811,
   "data": [
+    {
+      "id": "article-market-rss-c6b2e195aa4ffc3a7670",
+      "title": "Đồng Nai muốn có cơ chế cùng TPHCM quy hoạch mạng metro liên vùng",
+      "url": "https://dantri.com.vn/thoi-su/dong-nai-muon-co-co-che-cung-tphcm-quy-hoach-mang-metro-lien-vung-20261206180647873.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-06T12:20:11+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc",
+        "dong-nai"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal",
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Theo quy hoạch, TP Đồng Nai có 5/10 tuyến metro kết nối với TPHCM. Địa phương đang nghiên cứu lại mạng lưới, đồng thời kiến nghị xác định cơ quan đầu mối chủ trì quy hoạch liên vùng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-3f19b269af0762accdb5",
+      "title": "Còn nhiều dự án 'trùm mền' chưa có lối ra",
+      "url": "https://thanhnien.vn/con-nhieu-du-an-trum-men-chua-co-loi-ra-185261206170750328.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-06T12:10:00+00:00",
+      "source_id": "thanhnien-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Hiện vẫn còn rất nhiều dự án dù khách hàng đã ký hợp đồng mua nhà, thậm chí đã đóng đến 95% giá trị bất động sản nhưng đình trệ nhiều năm khiến khách hàng khốn đốn.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-db3572d06a315d556b26",
+      "title": "Cầu vượt nút giao vào cao tốc Dầu Giây - Phan Thiết thông xe",
+      "url": "https://vnexpress.net/cau-vuot-nut-giao-vao-cao-toc-dau-giay-phan-thiet-thong-xe-5153026.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-06T12:09:15+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Cầu vượt 4 làn xe tại nút giao quốc lộ 1 với đường dẫn cao tốc Dầu Giây - Phan Thiết thông xe kỹ thuật, giúp giảm xung đột giao thông.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-106794a1d5a77ad098a7",
+      "title": "Sân bay Cà Mau bay hiệu chuẩn, khai thác trở lại giữa tháng 12",
+      "url": "https://thanhnien.vn/san-bay-ca-mau-bay-hieu-chuan-khai-thac-tro-lai-giua-thang-12-185261206163238784.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-06T11:05:00+00:00",
+      "source_id": "thanhnien-policy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Tàu bay chuyên dụng Beechcraft B300 (B350) thực hiện các bài bay kiểm tra, hiệu chuẩn hệ thống dẫn đường và đèn hiệu tại sân bay Cà Mau. Đây là bước chuẩn bị kỹ thuật quan trọng trước khi sân bay khai thác trở lại.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/chinh-sach-phat-trien.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-dc8a70d379f45a8256b0",
+      "title": "Phú Mỹ Hưng The Aristo đạt hấp thụ hơn 80% trong ngày mở bán",
+      "url": "https://vnexpress.net/phu-my-hung-the-aristo-dat-hap-thu-hon-80-trong-ngay-mo-ban-5153003.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-06T10:30:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "supply",
+        "sales"
+      ],
+      "importance": 2,
+      "summary": "Sự kiện mở bán The Aristo sáng 6/12 hút 300 người tham dự, gấp 2,5 lần tổng lượng căn hộ, hơn 80% giỏ hàng được lựa chọn.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-7486f91088c5b693f9e4",
       "title": "Chính phủ bổ sung điều kiện thu phí cao tốc",
@@ -28,6 +167,31 @@
         "method": "official-rss",
         "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
         "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-372c2de124b7e901d82f",
+      "title": "Bộ Tài chính đề xuất giao địa phương xác định đất bỏ hoang",
+      "url": "https://dantri.com.vn/bat-dong-san/bo-tai-chinh-de-xuat-giao-dia-phuong-xac-dinh-dat-bo-hoang-20261206153657675.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-06T10:05:01+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Bộ Tài chính đề xuất giao cơ quan quản lý đất đai tại địa phương xác định thời điểm, diện tích đất bỏ hoang và cung cấp thông tin cho cơ quan thuế làm căn cứ tính nghĩa vụ thuế.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
         "publication_date_from_feed": true
       }
     },
