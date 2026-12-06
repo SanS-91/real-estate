@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-06T12:51:41.052194+00:00",
+  "checked_at": "2026-12-06T14:51:39.828106+00:00",
   "feeds_configured": 16,
   "feeds_fetched": 16,
-  "accepted_new": 6,
+  "accepted_new": 1,
   "production_written": true,
-  "article_total": 2811,
+  "article_total": 2812,
   "published_by_module": {
-    "market": 4,
+    "market": 0,
     "legal": 0,
-    "infrastructure": 3,
+    "infrastructure": 1,
     "macro": 0
   },
   "recent_by_module_7d": {
-    "market": 188,
+    "market": 187,
     "legal": 40,
     "infrastructure": 110,
     "macro": 49
   },
   "recent_by_module_30d": {
-    "market": 794,
+    "market": 793,
     "legal": 171,
     "infrastructure": 401,
     "macro": 233
@@ -35,27 +35,27 @@
       "source_id": "vnexpress-real-estate",
       "status": "parsed",
       "feed_items": 50,
-      "new": 1,
-      "skipped": 49,
-      "duplicates": 49,
+      "new": 0,
+      "skipped": 50,
+      "duplicates": 50,
       "filtered": 0
     },
     {
       "source_id": "thanhnien-real-estate",
       "status": "parsed",
       "feed_items": 50,
-      "new": 1,
-      "skipped": 49,
-      "duplicates": 49,
+      "new": 0,
+      "skipped": 50,
+      "duplicates": 50,
       "filtered": 0
     },
     {
       "source_id": "dantri-real-estate",
       "status": "parsed",
       "feed_items": 50,
-      "new": 1,
-      "skipped": 49,
-      "duplicates": 49,
+      "new": 0,
+      "skipped": 50,
+      "duplicates": 50,
       "filtered": 0
     },
     {
@@ -125,9 +125,9 @@
       "source_id": "dantri-current-affairs",
       "status": "parsed",
       "feed_items": 50,
-      "new": 1,
-      "skipped": 49,
-      "duplicates": 6,
+      "new": 0,
+      "skipped": 50,
+      "duplicates": 7,
       "filtered": 43
     },
     {
@@ -161,9 +161,9 @@
       "source_id": "thanhnien-policy",
       "status": "parsed",
       "feed_items": 50,
-      "new": 1,
-      "skipped": 49,
-      "duplicates": 11,
+      "new": 0,
+      "skipped": 50,
+      "duplicates": 12,
       "filtered": 38
     },
     {

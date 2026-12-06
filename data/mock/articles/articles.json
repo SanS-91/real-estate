@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261206T125141Z",
-  "generated_at": "2026-12-06T12:51:41.052194+00:00",
-  "record_count": 2811,
+  "build_id": "market-news-rss-20261206T145139Z",
+  "generated_at": "2026-12-06T14:51:39.828106+00:00",
+  "record_count": 2812,
   "data": [
     {
       "id": "article-market-rss-c6b2e195aa4ffc3a7670",
@@ -147,6 +147,33 @@
       "id": "article-market-rss-7486f91088c5b693f9e4",
       "title": "Chính phủ bổ sung điều kiện thu phí cao tốc",
       "url": "https://vnexpress.net/chinh-phu-bo-sung-dieu-kien-thu-phi-cao-toc-5152992.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-06T10:29:09+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Các cao tốc do Nhà nước quản lý, phải lắp thiết bị tại điểm thu, kết nối liên thông với hệ thống điều hành và trung tâm dữ liệu thanh toán phí sử dụng mới được thu phí.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-192c22a212aa28ad47e9",
+      "title": "Cao tốc phải kết nối trung tâm dữ liệu thanh toán mới được thu phí",
+      "url": "https://vnexpress.net/cao-toc-phai-ket-noi-trung-tam-du-lieu-thanh-toan-moi-duoc-thu-phi-5152992.html",
       "category": "infrastructure",
       "module_ids": [
         "infrastructure"
