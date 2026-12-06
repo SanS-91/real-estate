@@ -1,9 +1,111 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261205T145130Z",
-  "generated_at": "2026-12-05T14:51:30.433630+00:00",
-  "record_count": 2779,
+  "build_id": "market-news-rss-20261206T005149Z",
+  "generated_at": "2026-12-06T00:51:49.241646+00:00",
+  "record_count": 2783,
   "data": [
+    {
+      "id": "article-market-rss-8dd42d4f83f27fa3ca7b",
+      "title": "Giá vàng hôm nay 6.12.2026: Tăng suốt tuần nhưng người mua vẫn lỗ 2 triệu đồng",
+      "url": "https://thanhnien.vn/gia-vang-hom-nay-6122026-tang-suot-tuan-nhung-nguoi-mua-van-lo-2-trieu-dong-185261205175456889.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-06T00:47:00+00:00",
+      "source_id": "thanhnien-banking",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Giá vàng trong nước tăng cao nhưng người mua vào cách nay một tuần vẫn bị thua lỗ.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-baf845e13a3424690111",
+      "title": "Cùng dự báo giá vàng 2027, vì sao các ngân hàng lệch nhau hơn 1.000 USD?",
+      "url": "https://dantri.com.vn/kinh-doanh/cung-du-bao-gia-vang-2027-vi-sao-cac-ngan-hang-lech-nhau-hon-1000-usd-20261205233508097.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-06T00:03:54+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Vàng vừa hồi về sát 3.800 USD/ounce, nhưng các dự báo cho năm 2027 trải từ 4.250 đến 5.400 USD. Lý do nằm ở cách tính và giả định về Fed, không hẳn ở mức độ lạc quan.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-041aa97916eb91599b29",
+      "title": "Không được thừa kế, Paris Hilton đang xây đế chế khách sạn của riêng mình",
+      "url": "https://dantri.com.vn/bat-dong-san/khong-duoc-thua-ke-paris-hilton-dang-xay-de-che-khach-san-cua-rieng-minh-20261205220724481.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-05T23:00:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "supply"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Mang họ của gia tộc khách sạn lừng danh nhưng không nhận đồng thừa kế nào, doanh nhân Paris Hilton đang tự tay gây dựng công ty khách sạn riêng với thương hiệu chủ lực ra mắt năm 2028.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-57e95d87ade7baf3d577",
+      "title": "Nhà ven sông khắc phục nhược điểm nắng hướng tây",
+      "url": "https://vnexpress.net/nha-ven-song-khac-phuc-nhuoc-diem-nang-huong-tay-5152667.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-05T17:02:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Với lợi thế tầm nhìn ra sông hướng tây, công trình ưu tiên các giải pháp che nắng, thông gió đối lưu nhằm giảm nhu cầu làm mát nhân tạo.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-3a7af1e1482b99d9eec8",
       "title": "Novaland tổ chức tham quan thực tế ba dự án tại TP HCM",
