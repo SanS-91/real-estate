@@ -1,9 +1,34 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261206T065153Z",
-  "generated_at": "2026-12-06T06:51:53.683316+00:00",
-  "record_count": 2799,
+  "build_id": "market-news-rss-20261206T075019Z",
+  "generated_at": "2026-12-06T07:50:19.448347+00:00",
+  "record_count": 2800,
   "data": [
+    {
+      "id": "article-market-rss-86b47d626ea26bb02e41",
+      "title": "Nhà xưởng, kho công nghiệp miền Nam kín khách thuê",
+      "url": "https://vnexpress.net/nha-xuong-kho-cong-nghiep-mien-nam-kin-khach-thue-5152894.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-06T06:46:26+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Tỷ lệ lấp đầy nhà xưởng, nhà kho xây sẵn tại miền Nam đạt khoảng 92%, trong bối cảnh dòng vốn sản xuất tăng và doanh nghiệp ngày càng yêu cầu cao về chất lượng mặt bằng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-82acbdf273ac8ca3817f",
       "title": "Chủ tịch tỉnh Ninh Bình ra \"hạn chót\" xử lý nhà đất dôi dư",
