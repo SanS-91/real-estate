@@ -1,33 +1,33 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-06T04:51:37.816864+00:00",
+  "checked_at": "2026-12-06T06:51:53.683316+00:00",
   "feeds_configured": 16,
   "feeds_fetched": 16,
-  "accepted_new": 3,
+  "accepted_new": 4,
   "production_written": true,
-  "article_total": 2795,
+  "article_total": 2799,
   "published_by_module": {
-    "market": 3,
+    "market": 2,
     "legal": 0,
-    "infrastructure": 1,
+    "infrastructure": 2,
     "macro": 0
   },
   "recent_by_module_7d": {
-    "market": 191,
-    "legal": 39,
-    "infrastructure": 111,
+    "market": 188,
+    "legal": 38,
+    "infrastructure": 110,
     "macro": 47
   },
   "recent_by_module_30d": {
-    "market": 798,
+    "market": 797,
     "legal": 170,
     "infrastructure": 399,
     "macro": 234
   },
   "latest_published_by_module": {
-    "market": "2026-12-06T03:56:47+00:00",
+    "market": "2026-12-06T05:41:42+00:00",
     "legal": "2026-12-06T03:36:27+00:00",
-    "infrastructure": "2026-12-06T03:36:27+00:00",
+    "infrastructure": "2026-12-06T05:02:00+00:00",
     "macro": "2026-12-06T01:49:36+00:00"
   },
   "feed_status": [
@@ -53,9 +53,9 @@
       "source_id": "dantri-real-estate",
       "status": "parsed",
       "feed_items": 50,
-      "new": 1,
-      "skipped": 49,
-      "duplicates": 49,
+      "new": 0,
+      "skipped": 50,
+      "duplicates": 50,
       "filtered": 0
     },
     {
@@ -71,9 +71,9 @@
       "source_id": "vnexpress-current-affairs",
       "status": "parsed",
       "feed_items": 50,
-      "new": 0,
-      "skipped": 50,
-      "duplicates": 7,
+      "new": 1,
+      "skipped": 49,
+      "duplicates": 6,
       "filtered": 43
     },
     {
@@ -116,19 +116,19 @@
       "source_id": "dantri-business",
       "status": "parsed",
       "feed_items": 50,
-      "new": 1,
-      "skipped": 49,
-      "duplicates": 8,
+      "new": 0,
+      "skipped": 50,
+      "duplicates": 9,
       "filtered": 41
     },
     {
       "source_id": "dantri-current-affairs",
       "status": "parsed",
       "feed_items": 50,
-      "new": 0,
-      "skipped": 50,
-      "duplicates": 6,
-      "filtered": 44
+      "new": 2,
+      "skipped": 48,
+      "duplicates": 5,
+      "filtered": 43
     },
     {
       "source_id": "dantri-legal",

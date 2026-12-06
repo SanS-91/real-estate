@@ -1,9 +1,115 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261206T045137Z",
-  "generated_at": "2026-12-06T04:51:37.816864+00:00",
-  "record_count": 2795,
+  "build_id": "market-news-rss-20261206T065153Z",
+  "generated_at": "2026-12-06T06:51:53.683316+00:00",
+  "record_count": 2799,
   "data": [
+    {
+      "id": "article-market-rss-82acbdf273ac8ca3817f",
+      "title": "Chủ tịch tỉnh Ninh Bình ra \"hạn chót\" xử lý nhà đất dôi dư",
+      "url": "https://dantri.com.vn/thoi-su/chu-tich-tinh-ninh-binh-ra-han-chot-xu-ly-nha-dat-doi-du-20261206123055651.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-06T05:41:42+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Đơn vị nào không hoàn thành nhiệm vụ xử lý, khai thác cơ sở nhà, đất dôi dư mà không có lý do khách quan, chính đáng, người đứng đầu và tập thể lãnh đạo phải kiểm điểm, làm rõ trách nhiệm.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-f687c14ba7cba751fb22",
+      "title": "Loạt công trình giao thông TP HCM sắp thông xe trong tháng 12",
+      "url": "https://vnexpress.net/loat-cong-trinh-giao-thong-tp-hcm-sap-thong-xe-trong-thang-12-5152934.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-06T05:02:00+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Đoạn Vành đai 3 dài 17 km, quốc lộ 50 mở rộng cùng nhiều cầu vượt ở các cửa ngõ TP HCM dự kiến thông xe trong tháng 12.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-a52f252745bfd5523539",
+      "title": "Chính phủ sửa quy định về điều kiện thu phí cao tốc",
+      "url": "https://dantri.com.vn/thoi-su/chinh-phu-sua-quy-dinh-ve-dieu-kien-thu-phi-cao-toc-20261206112819942.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-06T04:53:28+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Đường bộ cao tốc thuộc sở hữu toàn dân do Nhà nước đại diện chủ sở hữu và trực tiếp quản lý, khai thác được triển khai thu phí khi đáp ứng các điều kiện theo quy định của Chính phủ.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-a64766c075ab2a8430bf",
+      "title": "Dự kiến giao địa phương xác định thời điểm đất bỏ hoang để tính thuế 0,2%",
+      "url": "https://vnexpress.net/du-kien-giao-dia-phuong-xac-dinh-thoi-diem-dat-bo-hoang-de-tinh-thue-0-2-5152925.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-06T04:33:35+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Bộ Tài chính đề xuất giao địa phương xác định thời điểm, diện tích đất bỏ hoang trên thực tế để thu thuế 0,2% từ 1/7/2027.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-2120847b570e441e8529",
       "title": "Selavia Phú Quốc tăng dân số lên tối đa gần 20.000 người, nước thải tăng khoảng 200%",
