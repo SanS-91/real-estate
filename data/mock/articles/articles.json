@@ -1,9 +1,145 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261206T075019Z",
-  "generated_at": "2026-12-06T07:50:19.448347+00:00",
-  "record_count": 2800,
+  "build_id": "market-news-rss-20261206T105144Z",
+  "generated_at": "2026-12-06T10:51:44.691491+00:00",
+  "record_count": 2805,
   "data": [
+    {
+      "id": "article-market-rss-7486f91088c5b693f9e4",
+      "title": "Chính phủ bổ sung điều kiện thu phí cao tốc",
+      "url": "https://vnexpress.net/chinh-phu-bo-sung-dieu-kien-thu-phi-cao-toc-5152992.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-06T10:29:09+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Các cao tốc do Nhà nước quản lý, phải lắp thiết bị tại điểm thu, kết nối liên thông với hệ thống điều hành và trung tâm dữ liệu thanh toán phí sử dụng mới được thu phí.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-c22026e99b73a920ccaa",
+      "title": "Sân bay Cà Mau bay hiệu chuẩn, sắp khai thác trở lại",
+      "url": "https://dantri.com.vn/thoi-su/san-bay-ca-mau-bay-hieu-chuan-sap-khai-thac-tro-lai-20261206160118676.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-06T09:48:49+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc",
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Sân bay Cà Mau vừa tổ chức bay hiệu chuẩn các hệ thống kỹ thuật, chuẩn bị khai thác trở lại từ ngày 18/12 với các đường bay kết nối Hà Nội và TPHCM.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-fd179348bbc75cb7af3e",
+      "title": "Đề xuất lập quy hoạch sân bay quốc tế Ninh Bình, công suất 5 triệu khách",
+      "url": "https://vnexpress.net/de-xuat-lap-quy-hoach-san-bay-quoc-te-ninh-binh-cong-suat-5-trieu-khach-5152997.html",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-06T09:40:55+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal",
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Cục Hàng không Việt Nam vừa trình Bộ Xây dựng thẩm định, phê duyệt đề cương lập Quy hoạch chi tiết cảng hàng không quốc tế Ninh Bình thời kỳ 2021-2030, tầm nhìn đến năm 2050.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-fece81b0fc1d7bc7726d",
+      "title": "MBS: 'Lãi suất tiết kiệm khó giảm sâu'",
+      "url": "https://vnexpress.net/mbs-lai-suat-tiet-kiem-kho-giam-sau-5152970.html",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-06T08:42:07+00:00",
+      "source_id": "vnexpress-economy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Tăng trưởng huy động vốn đã theo sát tín dụng, song MBS dự báo lãi suất tiền gửi vẫn khó giảm sâu trong năm tới.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/kinh-doanh.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-63a6a634f6e5e7a54547",
+      "title": "Đồng USD rời đỉnh 21 tháng, dự báo mới nhất tỷ giá tại Việt Nam",
+      "url": "https://dantri.com.vn/kinh-doanh/dong-usd-roi-dinh-21-thang-du-bao-moi-nhat-ty-gia-tai-viet-nam-20261206151537835.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-06T08:33:42+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Chỉ số đồng đô la Mỹ trên thị trường quốc tế hạ nhiệt trở lại giúp giảm sức ép lên tỷ giá USD/VND cùng nhiều yếu tố hỗ trợ từ xuất siêu, giải ngân vốn FDI, kiều hối…",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-86b47d626ea26bb02e41",
       "title": "Nhà xưởng, kho công nghiệp miền Nam kín khách thuê",
