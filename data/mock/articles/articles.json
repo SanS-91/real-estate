@@ -1,9 +1,90 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261206T025138Z",
-  "generated_at": "2026-12-06T02:51:38.190178+00:00",
-  "record_count": 2792,
+  "build_id": "market-news-rss-20261206T045137Z",
+  "generated_at": "2026-12-06T04:51:37.816864+00:00",
+  "record_count": 2795,
   "data": [
+    {
+      "id": "article-market-rss-2120847b570e441e8529",
+      "title": "Selavia Phú Quốc tăng dân số lên tối đa gần 20.000 người, nước thải tăng khoảng 200%",
+      "url": "https://vnexpress.net/selavia-phu-quoc-tang-dan-so-len-toi-da-gan-20-000-nguoi-nuoc-thai-tang-khoang-200-5152905.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-06T03:56:47+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Khu phức hợp Vịnh Đầm giữ nguyên quy mô gần 290 ha nhưng điều chỉnh dân số tối đa lên 19.900 người, kéo lượng nước thải dự kiến tăng gần ba lần.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-003333c8dcc8ad2dadc8",
+      "title": "Loài cua nhập khẩu giá đắt đỏ nay được nuôi thành công, giá 1 triệu đồng/kg",
+      "url": "https://dantri.com.vn/kinh-doanh/loai-cua-nhap-khau-gia-dat-do-nay-duoc-nuoi-thanh-cong-gia-1-trieu-dongkg-20261206101929272.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-06T03:44:21+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "pricing"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Từng chủ yếu phụ thuộc vào nguồn nhập khẩu từ Trung Quốc, cua lông nay đã được nuôi thành công tại Lai Châu, với giá bán cao nhất đạt 1 triệu đồng/kg.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-b76f391873fb10cb9af7",
+      "title": "Đề xuất lập quy hoạch chi tiết sân bay quốc tế Ninh Bình",
+      "url": "https://dantri.com.vn/bat-dong-san/de-xuat-lap-quy-hoach-chi-tiet-san-bay-quoc-te-ninh-binh-20261206103133151.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-06T03:36:27+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal",
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Cục Hàng không Việt Nam vừa trình Bộ Xây dựng thẩm định, phê duyệt đề cương lập quy hoạch chi tiết Cảng hàng không quốc tế Ninh Bình.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-ebdbe6665f2bf540121f",
       "title": "Vĩnh Long đẩy mạnh hoàn thiện thủ tục dự án cao tốc nối TP HCM - Cần Thơ",
