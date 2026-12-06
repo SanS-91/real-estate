@@ -1,9 +1,203 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261206T005149Z",
-  "generated_at": "2026-12-06T00:51:49.241646+00:00",
-  "record_count": 2783,
+  "build_id": "market-news-rss-20261206T025138Z",
+  "generated_at": "2026-12-06T02:51:38.190178+00:00",
+  "record_count": 2792,
   "data": [
+    {
+      "id": "article-market-rss-ebdbe6665f2bf540121f",
+      "title": "Vĩnh Long đẩy mạnh hoàn thiện thủ tục dự án cao tốc nối TP HCM - Cần Thơ",
+      "url": "https://vnexpress.net/vinh-long-day-manh-hoan-thien-thu-tuc-du-an-cao-toc-noi-tp-hcm-can-tho-5152531.html",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-06T02:00:00+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Lãnh đạo tỉnh Vĩnh Long yêu cầu đến cuối năm phải hoàn thiện thủ tục dự án cao tốc kết nối TPHCM - miền Tây, trình cấp thẩm quyền quyết định chủ trương đầu tư.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-65f1330864598809b531",
+      "title": "7 món đồ quen thuộc trong nhà càng cố cọ rửa càng dễ rước bệnh",
+      "url": "https://dantri.com.vn/bat-dong-san/7-mon-do-quen-thuoc-trong-nha-cang-co-co-rua-cang-de-ruoc-benh-20261204234242852.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-06T01:51:50+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Thói quen tiết kiệm, cố cọ rửa những vật dụng đã xuống cấp vô tình biến gian bếp và phòng tắm thành ổ vi khuẩn, đe dọa trực tiếp đến sức khỏe cả gia đình",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-fa4cd4df2b1fa840f11f",
+      "title": "Dự báo giá vàng sau hai tuần tăng liên tiếp",
+      "url": "https://dantri.com.vn/kinh-doanh/du-bao-gia-vang-sau-hai-tuan-tang-lien-tiep-20261206084432012.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-06T01:49:36+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Giá vàng miếng SJC tăng 2,8 triệu đồng ở chiều mua vào trong tuần qua, trong khi vàng thế giới tăng hơn 3,5%, tiến sát mốc 3.800 USD/ounce. Đa số chuyên gia và nhà đầu tư kỳ vọng giá tiếp tục đi lên.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-b2ca8064092ae1396a58",
+      "title": "Quy định mới về điều kiện thu phí trên cao tốc",
+      "url": "https://dantri.com.vn/bat-dong-san/quy-dinh-moi-ve-dieu-kien-thu-phi-tren-cao-toc-20261206080542322.htm",
+      "category": "market",
+      "module_ids": [
+        "legal",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-06T01:42:52+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Nghị định số 435/2026 của Chính phủ đã sửa đổi điều kiện thực hiện việc thu phí sử dụng đường bộ cao tốc.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-08f11fe568f03289654f",
+      "title": "Tiến độ ấn tượng tại sân vận động lớn nhất thế giới của Vingroup",
+      "url": "https://dantri.com.vn/bat-dong-san/tien-do-an-tuong-tai-san-van-dong-lon-nhat-the-gioi-cua-vingroup-20261206004634163.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-06T01:41:37+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [
+        "vinhomes"
+      ],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Sân vận động lớn nhất thế giới của Vingroup hoàn thành 8 siêu trụ; cập nhật tiến độ 7 cầu vượt sông Hồng ở Hà Nội là những tin bất động sản đáng chú ý tuần qua.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-21879141ae10271eecaa",
+      "title": "Hà Nội đóng lối xuống Vành đai 3 ở nút giao Đỗ Mười - Tam Trinh",
+      "url": "https://dantri.com.vn/thoi-su/ha-noi-dong-loi-xuong-vanh-dai-3-o-nut-giao-do-muoi-tam-trinh-20261206080026116.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-06T01:10:27+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Từ ngày 6/12, Hà Nội đóng nhánh xuống Vành đai 3 trên cao tại nút giao Đỗ Mười - Tam Trinh, đồng thời cấm xe tải trên 10 tấn lưu thông qua một đoạn đường Đỗ Mười vào giờ cao điểm.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-31589b6feee7f0235c67",
+      "title": "Hai tuyến cao tốc qua miền Trung có kịp hoàn thành trong dịp Tết?",
+      "url": "https://dantri.com.vn/thoi-su/hai-tuyen-cao-toc-qua-mien-trung-co-kip-hoan-thanh-trong-dip-tet-20261205120714190.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-06T00:47:39+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Hai tuyến cao tốc Cam Lộ - La Sơn và La Sơn - Hòa Liên đang được nâng cấp, mở rộng lên 4 làn xe. Tuy nhiên, một tuyến có nguy cơ chậm tiến độ, ảnh hưởng đến việc lưu thông dịp Tết.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-8dd42d4f83f27fa3ca7b",
       "title": "Giá vàng hôm nay 6.12.2026: Tăng suốt tuần nhưng người mua vẫn lỗ 2 triệu đồng",
@@ -30,6 +224,33 @@
       }
     },
     {
+      "id": "article-market-rss-f156aebd55f90fe3bbd8",
+      "title": "Nhà ở xã hội tăng giá ra sao so với nhà thương mại?",
+      "url": "https://vnexpress.net/nha-o-xa-hoi-tang-gia-ra-sao-so-voi-nha-thuong-mai-5150364.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-06T00:30:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Sau 8-10 năm, nhiều dự án nhà ở xã hội tại TP HCM tăng giá gấp 2-2,5 lần, tương đương căn hộ thương mại cùng khu vực, dù mặt bằng giá vẫn thấp hơn.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
       "id": "article-market-rss-baf845e13a3424690111",
       "title": "Cùng dự báo giá vàng 2027, vì sao các ngân hàng lệch nhau hơn 1.000 USD?",
       "url": "https://dantri.com.vn/kinh-doanh/cung-du-bao-gia-vang-2027-vi-sao-cac-ngan-hang-lech-nhau-hon-1000-usd-20261205233508097.htm",
@@ -50,6 +271,31 @@
       "source_verification": {
         "method": "official-rss",
         "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-a512ef9b848f825f972e",
+      "title": "Cận cảnh bộ đôi pháo tự hành đồ sộ do Việt Nam chế tạo",
+      "url": "https://dantri.com.vn/thoi-su/can-canh-bo-doi-phao-tu-hanh-do-so-do-viet-nam-che-tao-20261205204443080.htm",
+      "category": "legal",
+      "module_ids": [
+        "legal"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-05T23:01:00+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Hai mẫu pháo tự hành PTH-130 và PTH-01 do Việt Nam nghiên cứu, chế tạo gây ấn tượng với kích thước đồ sộ, thiết kế hiện đại, là những điểm nhấn tại Triển lãm Quốc phòng quốc tế Việt Nam 2026.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
         "publisher_host": "dantri.com.vn",
         "publication_date_from_feed": true
       }
