@@ -1,9 +1,150 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261207T083602Z",
-  "generated_at": "2026-12-07T08:36:02.420015+00:00",
-  "record_count": 2837,
+  "build_id": "market-news-rss-20261207T105135Z",
+  "generated_at": "2026-12-07T10:51:35.248834+00:00",
+  "record_count": 2842,
   "data": [
+    {
+      "id": "article-market-rss-9c93e13c19e966a36814",
+      "title": "Nhu cầu vốn tăng cao đẩy lãi suất nhiều lô trái phiếu tiến sát mốc 15%/năm",
+      "url": "https://dantri.com.vn/kinh-doanh/nhu-cau-von-tang-cao-day-lai-suat-nhieu-lo-trai-phieu-tien-sat-moc-15nam-20261207142843153.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-07T10:16:06+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Mặt bằng lãi suất trái phiếu phát hành mới đã lên vùng 10,5-12,5%/năm, trong khi nhiều lô thả nổi bước vào kỳ điều chỉnh lãi suất tiến sát mốc 15%/năm.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-0c108422e30f3834fb36",
+      "title": "Người dân cần lưu ý 4 trường hợp sẽ bị thu hồi sổ hồng",
+      "url": "https://thanhnien.vn/nguoi-dan-can-luu-y-4-truong-hop-se-bi-thu-hoi-so-hong-185261207165522983.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "legal"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-07T10:02:00+00:00",
+      "source_id": "thanhnien-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "Luật Đất đai (sửa đổi) có hiệu lực thi hành từ ngày 1.7.2027 quy định 4 trường hợp Nhà nước thu hồi giấy chứng nhận về quyền sử dụng đất, giấy chứng nhận quyền sở hữu nhà ở và giấy chứng nhận quyền sở hữu công trình xây dựng đã cấp (gọi chung là sổ hồng).",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-5c062515673a55604ae5",
+      "title": "Doanh nghiệp Nhật muốn hợp tác làm metro, TOD ở Việt Nam",
+      "url": "https://thanhnien.vn/doanh-nghiep-nhat-muon-hop-tac-lam-metro-tod-o-viet-nam-18526120716262598.htm",
+      "category": "market",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-07T09:59:00+00:00",
+      "source_id": "thanhnien-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Ngày 7.12, HoREA phối hợp với Công ty UR Linkage, Bộ Đất đai - hạ tầng - giao thông - du lịch Nhật Bản (MLIT) và Đại sứ quán Nhật Bản tổ chức diễn đàn TOD Việt Nam - Nhật Bản, với sự tham dự của lãnh đạo 47 tập đoàn, doanh nghiệp hiệp hội.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-1e0f29c36b699a67baf2",
+      "title": "Hết ưu đãi lãi suất, nhiều chủ căn hộ TPHCM tính chuyện bán nhà",
+      "url": "https://dantri.com.vn/bat-dong-san/het-uu-dai-lai-suat-nhieu-chu-can-ho-tphcm-tinh-chuyen-ban-nha-20261207145311486.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-07T08:57:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "pricing"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Nhiều người vay mua nhà tại TPHCM tính bán tài sản khi hết thời gian ưu đãi lãi suất, trong bối cảnh giá căn hộ thứ cấp điều chỉnh, thanh khoản suy yếu và áp lực tài chính gia tăng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-eb09c338d352667f0454",
+      "title": "Hà Nội đề xuất ưu tiên xây thêm 4 cầu vượt sông Hồng",
+      "url": "https://dantri.com.vn/thoi-su/ha-noi-de-xuat-uu-tien-xay-them-4-cau-vuot-song-hong-20261207151456592.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-07T08:21:47+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Theo đồ án Quy hoạch giao thông vận tải Thủ đô Hà Nội tầm nhìn 100 năm, ngoài 9 cầu đã xây dựng và 7 cầu đang triển khai, 11 công trình vượt sông Hồng được quy hoạch bổ sung.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-33ca856afac516c72577",
       "title": "Doanh nghiệp địa ốc liên tiếp sang nhượng dự án",
