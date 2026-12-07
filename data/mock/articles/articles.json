@@ -1,9 +1,61 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261207T125135Z",
-  "generated_at": "2026-12-07T12:51:35.145949+00:00",
-  "record_count": 2846,
+  "build_id": "market-news-rss-20261207T145143Z",
+  "generated_at": "2026-12-07T14:51:43.010836+00:00",
+  "record_count": 2848,
   "data": [
+    {
+      "id": "article-market-rss-9e206e2fe4ad03298774",
+      "title": "Đề xuất làm đường nối cao tốc Khánh Hòa - Buôn Ma Thuột với quốc lộ 26",
+      "url": "https://dantri.com.vn/thoi-su/de-xuat-lam-duong-noi-cao-toc-khanh-hoa-buon-ma-thuot-voi-quoc-lo-26-20261207191008498.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-07T14:00:14+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Tỉnh Đắk Lắk dự kiến làm 2 đường nối từ cao tốc Khánh Hòa - Buôn Ma Thuột với quốc lộ 26, tổng mức đầu tư 1.080 tỷ đồng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-dd728a74694934e3f4ee",
+      "title": "34 tỉnh, thành phố sẽ được chấm điểm xây dựng dữ liệu đất đai",
+      "url": "https://dantri.com.vn/bat-dong-san/34-tinh-thanh-pho-se-duoc-cham-diem-xay-dung-du-lieu-dat-dai-20261207201118682.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-07T13:28:14+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Theo Quyết định 2387 của Thủ tướng Chính phủ, 34 tỉnh, thành phố sẽ được đánh giá, xếp hạng mức độ hoàn thiện dữ liệu đất đai theo 4 tiêu chí trong năm 2026 và 6 tiêu chí vào năm 2027.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-2a15f0a0efb249b752e1",
       "title": "TPHCM phát triển đô thị quanh 18 tuyến metro, giữ quỹ nhà ở giá rẻ",
