@@ -1,9 +1,176 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261207T065148Z",
-  "generated_at": "2026-12-07T06:51:48.136788+00:00",
-  "record_count": 2830,
+  "build_id": "market-news-rss-20261207T083602Z",
+  "generated_at": "2026-12-07T08:36:02.420015+00:00",
+  "record_count": 2837,
   "data": [
+    {
+      "id": "article-market-rss-33ca856afac516c72577",
+      "title": "Doanh nghiệp địa ốc liên tiếp sang nhượng dự án",
+      "url": "https://vnexpress.net/doanh-nghiep-dia-oc-lien-tiep-sang-nhuong-du-an-5153297.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-07T07:44:39+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "supply"
+      ],
+      "importance": 2,
+      "summary": "Chi phí vốn cao, áp lực dòng tiền khiến nhiều doanh nghiệp bất động sản phải tìm đối tác để chuyển nhượng hoặc cùng phát triển dự án.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-b1eeda2158155d0edbce",
+      "title": "Làm sổ hồng, vay thế chấp tại TPHCM từ năm 2027 tốn bao nhiêu tiền?",
+      "url": "https://dantri.com.vn/bat-dong-san/lam-so-hong-vay-the-chap-tai-tphcm-tu-nam-2027-ton-bao-nhieu-tien-20261207132849802.htm",
+      "category": "market",
+      "module_ids": [
+        "legal"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-07T07:44:08+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - TPHCM đang dự thảo 4 nghị quyết về phí, lệ phí đất đai áp dụng từ năm 2027, chia thành 4 bậc theo giá trị tài sản, tác động trực tiếp đến người dân khi làm sổ hồng, vay thế chấp.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-43a7ca402266c62fbc4c",
+      "title": "Số phận bến xe Mỹ Đình, Giáp Bát, Nước Ngầm trong quy hoạch Hà Nội 100 năm",
+      "url": "https://dantri.com.vn/thoi-su/so-phan-ben-xe-my-dinh-giap-bat-nuoc-ngam-trong-quy-hoach-ha-noi-100-nam-20261207135601541.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-07T07:05:15+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Theo định hướng quy hoạch, 4 bến xe Mỹ Đình, Giáp Bát, Gia Lâm và Nước Ngầm sẽ được chuyển đổi công năng phục vụ giao thông công cộng nội đô khi hình thành các bến xe dọc Vành đai 4.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-27b0d709097e71dd7356",
+      "title": "One Era khởi công cụm trường học liên cấp hơn 2,2 ha",
+      "url": "https://vnexpress.net/one-era-khoi-cong-cum-truong-hoc-lien-cap-hon-2-2-ha-5153129.html",
+      "category": "market",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-07T07:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Trường mầm non KindUp và trường liên cấp VAS Saigon tổng quy mô hơn 2,2 ha khởi công sáng 5/12, bổ sung tiện ích giáo dục cho đô thị One Era và khu vực Đông Bắc TP HCM.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-ce9175e5f3db3417e286",
+      "title": "TPHCM công bố 40 mỏ đá xây dựng gỡ nút thắt vật liệu cho cao tốc",
+      "url": "https://dantri.com.vn/thoi-su/tphcm-cong-bo-40-mo-da-xay-dung-go-nut-that-vat-lieu-cho-cao-toc-20261207131926058.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-07T06:44:40+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "supply",
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Sở Nông nghiệp và Môi trường TPHCM cung cấp thông tin 40 mỏ đá xây dựng còn hiệu lực, đề nghị chủ đầu tư, nhà thầu dự án cao tốc chủ động liên hệ để khảo sát nguồn cung.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-1cabeab03c3bb530b1a2",
+      "title": "BIM Land đưa nghệ thuật vào đời sống cộng đồng Thanh Xuan Valley",
+      "url": "https://vnexpress.net/bim-land-dua-nghe-thuat-vao-doi-song-cong-dong-thanh-xuan-valley-5152543.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-07T06:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Qua ba mùa tổ chức chương trình nghệ thuật \"Chuyện của Thanh Xuân\", BIM Land hướng đến xây dựng những trải nghiệm riêng cho cộng đồng Thanh Xuan Valley và lan tỏa triết lý kiến tạo điểm đến.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-2c9f495a703177324b07",
       "title": "Sân bay Gia Bình được bổ sung đường lăn",
@@ -25,6 +192,35 @@
       ],
       "importance": 2,
       "summary": "Theo quy hoạch điều chỉnh mới được phê duyệt, số đường lăn thoát nhanh kết nối đường cất hạ cánh ở Gia Bình tăng từ 4 lên 5 đến năm 2030 và lên 6 vào năm 2030.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-d56963a0185bc946810c",
+      "title": "Tổ chức lại giao thông ở nút giao lớn nhất TP HCM",
+      "url": "https://vnexpress.net/to-chuc-lai-giao-thong-o-nut-giao-lon-nhat-tp-hcm-5153212.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-07T04:45:48+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Do thi công cầu, ôtô từ cao tốc đi Lương Định Của phải quay đầu ở chân cầu vượt ngã ba Cát Lái, một số hướng trên đại lộ Mai Chí Thọ đổi lộ trình từ ngày 7/12.",
       "source_verification": {
         "method": "official-rss",
         "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
