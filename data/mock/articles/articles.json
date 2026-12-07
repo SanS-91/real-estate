@@ -1,9 +1,142 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261207T025146Z",
-  "generated_at": "2026-12-07T02:51:46.667806+00:00",
-  "record_count": 2823,
+  "build_id": "market-news-rss-20261207T045144Z",
+  "generated_at": "2026-12-07T04:51:44.409033+00:00",
+  "record_count": 2828,
   "data": [
+    {
+      "id": "article-market-rss-9b4826c0a1c0923b5e7e",
+      "title": "Sun Group đầu tư hơn 1,38 tỷ USD làm hai khu đô thị tại Mũi Né",
+      "url": "https://vnexpress.net/sun-group-dau-tu-hon-1-38-ty-usd-lam-hai-khu-do-thi-tai-mui-ne-5153143.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-07T04:04:55+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Sun Group triển khai hai khu đô thị tổng vốn hơn 36.000 tỷ đồng, quy mô hơn 350 ha, dự kiến cung cấp không gian ở cho gần 28.000 người tại Hàm Tiến - Mũi Né.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-170e79214eebbb8b10e3",
+      "title": "Hà Nội sắp có tháp Trump Tower cao 86 tầng, vốn gần 1 tỷ USD",
+      "url": "https://dantri.com.vn/bat-dong-san/ha-noi-sap-co-thap-trump-tower-cao-86-tang-von-gan-1-ty-usd-20261207103848622.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-07T03:58:40+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Trump Tower dự kiến cao 360m, gồm 86 tầng nổi và 6 tầng hầm, được quy hoạch tại Khu Đoàn ngoại giao, phía tây Hồ Tây, Hà Nội.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-7d8f5028bbda043cea7c",
+      "title": "Chọn bất động sản dòng tiền cuối năm: Góc nhìn từ The Fest của Sun Group",
+      "url": "https://dantri.com.vn/bat-dong-san/chon-bat-dong-san-dong-tien-cuoi-nam-goc-nhin-tu-the-fest-cua-sun-group-20261207101206592.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-07T03:22:08+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "supply"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Với bất động sản du lịch, giá trị sản phẩm được đo bằng khả năng tạo dòng tiền ổn định. Giữa nguồn cung ngày càng đa dạng, nhà đầu tư cần đánh giá kỹ năng lực vận hành thực tế qua ba câu hỏi cốt lõi quyết định hiệu quả khai thác.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-21bbfcfc4d938ed853d4",
+      "title": "8 mẹo biến phòng tắm thành không gian sang trọng như khách sạn 5 sao",
+      "url": "https://dantri.com.vn/bat-dong-san/8-meo-bien-phong-tam-thanh-khong-gian-sang-trong-nhu-khach-san-5-sao-20261206180234653.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-07T03:08:26+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Chỉ với vài thay đổi nhỏ về gương, ánh sáng hay cách sắp xếp phụ kiện đồng bộ, bạn hoàn toàn có thể biến phòng tắm quen thuộc thành không gian thư giãn chuẩn khách sạn 5 sao.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-2b09b8c89757779c49b2",
+      "title": "Hà Nội sẽ có tháp Trump Tower 86 tầng ở tây Hồ Tây",
+      "url": "https://vnexpress.net/ha-noi-se-co-thap-trump-tower-86-tang-o-tay-ho-tay-5153107.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-07T02:55:21+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Dự án tháp Trump Tower dự kiến cao 360 m với 86 tầng nổi, 6 tầng hầm nằm tại khu Đoàn Ngoại Giao, ở phía tây Hồ Tây, Hà Nội.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-054e9b4520edc5cec684",
       "title": "Giá vàng hôm nay 7.12.2026: Vàng trong nước đắt hơn thế giới lên 18 triệu đồng/lượng",
