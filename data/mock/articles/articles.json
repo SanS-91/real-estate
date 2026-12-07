@@ -1,9 +1,118 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261207T145143Z",
-  "generated_at": "2026-12-07T14:51:43.010836+00:00",
-  "record_count": 2848,
+  "build_id": "market-news-rss-20261207T235358Z",
+  "generated_at": "2026-12-07T23:53:58.635104+00:00",
+  "record_count": 2852,
   "data": [
+    {
+      "id": "article-market-rss-e7507c5ea85fb006c140",
+      "title": "Loạt ngân hàng hạ chỉ tiêu lợi nhuận vì giảm lãi suất",
+      "url": "https://vnexpress.net/loat-ngan-hang-ha-chi-tieu-loi-nhuan-vi-giam-lai-suat-5153492.html",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-07T22:59:30+00:00",
+      "source_id": "vnexpress-economy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "VietABank, Vietbank và SeABank hạ mục tiêu lợi nhuận năm nay từ vài trăm đến nghìn tỷ đồng sau gần hai tháng giảm lãi suất theo chỉ đạo của Ngân hàng Nhà nước.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/kinh-doanh.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-b4317526489993818989",
+      "title": "Hà Nội dự kiến có 8 đường vành đai trên cao tổng chiều dài hơn 140km",
+      "url": "https://dantri.com.vn/thoi-su/ha-noi-du-kien-co-8-duong-vanh-dai-tren-cao-tong-chieu-dai-hon-140km-20261207211733212.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-07T22:56:00+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal",
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Theo đồ án Quy hoạch giao thông vận tải Thủ đô Hà Nội tầm nhìn 100 năm, đơn vị tư vấn đề xuất phát triển 8 tuyến đường vành đai trên cao, tổng chiều dài khoảng 141km.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-d03945f73a7e7c2592c3",
+      "title": "Nhà trong ngõ nhỏ lấy sáng từ mái ngói đan xen kính",
+      "url": "https://vnexpress.net/nha-trong-ngo-nho-lay-sang-tu-mai-ngoi-dan-xen-kinh-5153333.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-07T17:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Công trình cải tạo ưu tiên tận dụng kết cấu sẵn có, tối ưu ánh sáng tự nhiên và giữ lại những đặc trưng của kiến trúc truyền thống.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-43aee498d616b300e703",
+      "title": "Sân bay Thổ Chu được quy hoạch một triệu hành khách mỗi năm",
+      "url": "https://vnexpress.net/san-bay-tho-chu-duoc-quy-hoach-mot-trieu-hanh-khach-moi-nam-5153346.html",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-07T17:00:00+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal",
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Bộ Xây dựng phê duyệt Quy hoạch chi tiết cảng hàng không Thổ Chu với định hướng công suất 20.000 khách/năm giai đoạn 2021-2030 và một triệu khách đến năm 2050.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-9e206e2fe4ad03298774",
       "title": "Đề xuất làm đường nối cao tốc Khánh Hòa - Buôn Ma Thuột với quốc lộ 26",
