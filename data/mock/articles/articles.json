@@ -1,9 +1,167 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261206T145139Z",
-  "generated_at": "2026-12-06T14:51:39.828106+00:00",
-  "record_count": 2812,
+  "build_id": "market-news-rss-20261207T005144Z",
+  "generated_at": "2026-12-07T00:51:44.927282+00:00",
+  "record_count": 2818,
   "data": [
+    {
+      "id": "article-market-rss-9305f77bc2829d868eb7",
+      "title": "17km cao tốc Vành đai 3 TPHCM nước rút về đích, ngày thông xe đến gần",
+      "url": "https://dantri.com.vn/thoi-su/17km-cao-toc-vanh-dai-3-tphcm-nuoc-rut-ve-dich-ngay-thong-xe-den-gan-20261206233525086.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-06T23:03:00+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Tuyến cầu cạn Vành đai 3 phía Đông TPHCM đã cơ bản hoàn tất thảm nhựa. Nhà thầu đang lắp đặt hộ lan, sơn kẻ đường để hướng tới mục tiêu thông xe trước ngày 20/12.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-5cff60d172978999897d",
+      "title": "Dữ liệu chưa đồng bộ, phập phồng sổ hồng điện tử",
+      "url": "https://thanhnien.vn/du-lieu-chua-dong-bo-phap-phong-so-hong-dien-tu-18526120619095556.htm",
+      "category": "market",
+      "module_ids": [
+        "legal"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-06T23:00:00+00:00",
+      "source_id": "thanhnien-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "Theo luật Đất đai sửa đổi, từ 1.7.2027, giấy chứng nhận quyền sử dụng đất được thực hiện theo 2 hình thức dạng giấy hoặc điện tử và có giá trị pháp lý như nhau. Tuy nhiên, dữ liệu đến nay vẫn chưa đồng bộ, nên nếu không cẩn thận có thể gây ra nhiều tranh chấp về sau.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-7f01a4e297802ef33293",
+      "title": "Hai cao ốc 38 tầng bên vịnh Nha Trang dang dở nhiều năm",
+      "url": "https://vnexpress.net/hai-cao-oc-38-tang-ben-vinh-nha-trang-dang-do-nhieu-nam-5153025.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-06T22:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Hai tòa cao ốc 38 tầng thuộc dự án gần 5.000 tỷ đồng ở phường Bắc Nha Trang xây dựng dang dở nhiều năm, nay nằm trong nhóm công trình được tỉnh Khánh Hòa tập trung tháo gỡ vướng mắc.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-169b7579b4b0f261cdc8",
+      "title": "Vì sao chứng khoán chưa bùng nổ dù lãi suất tiết kiệm dần hạ nhiệt?",
+      "url": "https://vnexpress.net/vi-sao-chung-khoan-chua-bung-no-du-lai-suat-tiet-kiem-dan-ha-nhiet-5153059.html",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-06T21:00:00+00:00",
+      "source_id": "vnexpress-economy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Lãi suất tiết kiệm đang hạ nhiệt nhưng tốc độ chậm và chưa đồng đều, khiến chứng khoán chỉ hưng phấn vài phiên rồi trở lại trạng thái ảm đạm.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/kinh-doanh.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-b385cbd12d4558f2cf7b",
+      "title": "Chuyên gia nghiêng về kịch bản giá vàng đi lên tuần này",
+      "url": "https://vnexpress.net/chuyen-gia-nghieng-ve-kich-ban-gia-vang-di-len-tuan-nay-5152923.html",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-06T20:26:27+00:00",
+      "source_id": "vnexpress-economy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "pricing"
+      ],
+      "importance": 2,
+      "summary": "Một số chuyên gia nhận định vàng có dấu hiệu tạo đáy, song cũng có ý kiến cho rằng đà phục hồi vẫn mong manh trước cuộc họp của Fed.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/kinh-doanh.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-d24f9f083ef17cf49dbf",
+      "title": "Nhà ống 55 m2 trong hẻm mở nhiều hướng đón sáng",
+      "url": "https://vnexpress.net/nha-ong-55-m2-trong-hem-mo-nhieu-huong-don-sang-5152932.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-06T20:06:18+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Giải pháp bố trí khoảng thông tầng, mảng xanh giúp tối ưu ánh sáng và lưu thông không khí cho không gian sống.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-c6b2e195aa4ffc3a7670",
       "title": "Đồng Nai muốn có cơ chế cùng TPHCM quy hoạch mạng metro liên vùng",
