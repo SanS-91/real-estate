@@ -1,9 +1,124 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261207T105135Z",
-  "generated_at": "2026-12-07T10:51:35.248834+00:00",
-  "record_count": 2842,
+  "build_id": "market-news-rss-20261207T125135Z",
+  "generated_at": "2026-12-07T12:51:35.145949+00:00",
+  "record_count": 2846,
   "data": [
+    {
+      "id": "article-market-rss-2a15f0a0efb249b752e1",
+      "title": "TPHCM phát triển đô thị quanh 18 tuyến metro, giữ quỹ nhà ở giá rẻ",
+      "url": "https://dantri.com.vn/bat-dong-san/tphcm-phat-trien-do-thi-quanh-18-tuyen-metro-giu-quy-nha-o-gia-re-20261207183506416.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-07T12:04:11+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal",
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Với mạng lưới 18 tuyến metro dài 960km đến năm 2050, TPHCM quy hoạch các khu đô thị nén quanh nhà ga nhưng vẫn giữ chỉ tiêu nhà ở xã hội và bố trí nhà giá rẻ vùng lân cận.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-5f67807c835a9e35df7c",
+      "title": "Phố Hiến Heritage Collection ra mắt, thêm lựa chọn đầu tư ở Hưng Yên",
+      "url": "https://dantri.com.vn/bat-dong-san/pho-hien-heritage-collection-ra-mat-them-lua-chon-dau-tu-o-hung-yen-20261207174543591.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-07T11:23:03+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "supply"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Ngày 6/12, Phố Hiến Heritage Collection (Hưng Yên) chính thức ra mắt trong sự kiện “Chạm phồn hoa - Mở vận hội thịnh vượng”, thu hút hơn 500 khách hàng tham dự.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-b0eb11e9a1a6378b5dd8",
+      "title": "TP.HCM đề xuất tăng mạnh diện tích đất ở phục vụ nhu cầu người dân",
+      "url": "https://thanhnien.vn/tphcm-de-xuat-tang-manh-dien-tich-dat-o-phuc-vu-nhu-cau-nguoi-dan-185261207173413559.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-07T11:07:00+00:00",
+      "source_id": "thanhnien-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Theo tờ trình số 1880 của UBND TP.HCM trình HĐND TP.HCM xem xét, quyết định chỉ tiêu sử dụng đất trên địa bàn đến năm 2030 đất ở TP.HCM là 86.123 ha, định hướng tăng 34.499 ha...",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-c4d62249d2810e567260",
+      "title": "Nhà ở vùng lõi Hà Nội và dư địa phát triển",
+      "url": "https://dantri.com.vn/bat-dong-san/nha-o-vung-loi-ha-noi-va-du-dia-phat-trien-20261207172805298.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-07T11:00:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "supply",
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Trong khi khu vực vùng ven Hà Nội đón nhận hàng chục nghìn sản phẩm nhà ở mở bán mới mỗi năm thì quanh Trung tâm Ba Đình khá hạn chế. Các yêu cầu kiểm soát quy hoạch và kiến trúc đang định hình dư địa phát triển nhà ở tại khu vực này.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-9c93e13c19e966a36814",
       "title": "Nhu cầu vốn tăng cao đẩy lãi suất nhiều lô trái phiếu tiến sát mốc 15%/năm",
