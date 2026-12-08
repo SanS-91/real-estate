@@ -1,9 +1,65 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261208T105135Z",
-  "generated_at": "2026-12-08T10:51:35.791413+00:00",
-  "record_count": 2890,
+  "build_id": "market-news-rss-20261208T125142Z",
+  "generated_at": "2026-12-08T12:51:42.044876+00:00",
+  "record_count": 2892,
   "data": [
+    {
+      "id": "article-market-rss-df58b8db4497503e7367",
+      "title": "Kinh Đô, Vinhomes Royal Island: Không gian sống riêng tư giữa thành phố Cảng",
+      "url": "https://dantri.com.vn/bat-dong-san/kinh-do-vinhomes-royal-island-khong-gian-song-rieng-tu-giua-thanh-pho-cang-20261208181335575.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-08T11:51:12+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [
+        "vinhomes"
+      ],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Giữa nhịp sống sôi động của Vinhomes Royal Island, những cụm biệt thự compound (khép kín) tại Kinh Đô mang đến không gian riêng tư cho gia chủ, với cảnh quan ven sông khoáng đạt và khoảng xanh tĩnh tại.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-b53f94ec7af1b96c1085",
+      "title": "Hà Nội bổ sung gần 700.000 tỷ đồng cho 5 tuyến đường sắt đô thị",
+      "url": "https://dantri.com.vn/thoi-su/ha-noi-bo-sung-gan-700000-ty-dong-cho-5-tuyen-duong-sat-do-thi-20261208180944030.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-08T11:47:24+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Hà Nội nâng tổng vốn đầu tư công trung hạn giai đoạn 2026-2030 lên hơn 1,78 triệu tỷ đồng. Trong đó, riêng 5 tuyến đường sắt đô thị được bổ sung khoảng 696.900 tỷ đồng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-75e714e0ccda97f654b1",
       "title": "TPHCM chưa cấp phép mới dự án nhà ở xã hội nào từ đầu năm",
