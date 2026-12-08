@@ -1,9 +1,164 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261208T145140Z",
-  "generated_at": "2026-12-08T14:51:40.216930+00:00",
-  "record_count": 2895,
+  "build_id": "market-news-rss-20261208T233841Z",
+  "generated_at": "2026-12-08T23:38:41.650337+00:00",
+  "record_count": 2901,
   "data": [
+    {
+      "id": "article-market-rss-9bdbf149875eef12e980",
+      "title": "Giá vàng thế giới đối mặt áp lực lớn trong nửa năm tới",
+      "url": "https://dantri.com.vn/kinh-doanh/gia-vang-the-gioi-doi-mat-ap-luc-lon-trong-nua-nam-toi-20261209052508572.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-08T23:12:53+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Dù vừa hồi phục lên vùng 3.759 USD/ounce, kim loại quý vẫn đứng trước nhiều lực cản khi giới đầu tư kỳ vọng Fed tiếp tục tăng lãi suất và đồng USD neo cao.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-4d890e4f13b7ca59b53f",
+      "title": "Fed chốt lãi suất cuối năm: Nín thở chờ tín hiệu từ biểu đồ dot plot",
+      "url": "https://dantri.com.vn/kinh-doanh/fed-chot-lai-suat-cuoi-nam-nin-tho-cho-tin-hieu-tu-bieu-do-dot-plot-20261209045203285.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-08T23:00:00+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Giới đầu tư toàn cầu đang dồn sự chú ý vào cuộc họp chính sách cuối năm 2026 của Fed. Một đợt tăng lãi suất mới gần như chắc chắn, nhưng biểu đồ dot plot (công cụ dự báo lãi suất) mới là tâm điểm.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-ddcd980e26511e624e40",
+      "title": "Dự án Tháp Trump Tower và cuộc đua xây nhà chọc trời ở Việt Nam",
+      "url": "https://dantri.com.vn/bat-dong-san/du-an-thap-trump-tower-va-cuoc-dua-xay-nha-choc-troi-o-viet-nam-20261209000803658.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-08T22:56:18+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Trump Tower cao 86 tầng, vốn đầu tư gần 24.000 tỷ đồng, là một trong nhiều dự án cao tầng quy mô lớn đang được quy hoạch, kỳ vọng góp phần thay đổi diện mạo các đô thị Việt Nam.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-15a5804b1e5c60cc0751",
+      "title": "Căn hộ kiểu Pháp với phòng khách hình tròn 72 m2",
+      "url": "https://vnexpress.net/can-ho-kieu-phap-voi-phong-khach-hinh-tron-72-m2-5153779.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-08T17:05:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Thiết kế căn hộ khai thác những đường cong đặc trưng của kiến trúc Pháp, đồng thời tổ chức lại mặt bằng nhằm tăng tính riêng tư cho từng thành viên.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-1f9d38f2371aebad1273",
+      "title": "Giao dịch đất đai đối mặt rủi ro từ dữ liệu thiếu cập nhật",
+      "url": "https://vnexpress.net/giao-dich-dat-dai-doi-mat-rui-ro-tu-du-lieu-thieu-cap-nhat-5153887.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-08T17:02:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "sales",
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "Dữ liệu thửa đất chưa cập nhật đầy đủ biến động chuyển nhượng, thế chấp có thể khiến thông tin pháp lý không phản ánh đúng thực tế, tiềm ẩn rủi ro cho người tham gia giao dịch.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-2dc4c719df29bba26ff4",
+      "title": "Có 3 tỷ đồng, gửi tiết kiệm hay mua chung cư cho thuê?",
+      "url": "https://vnexpress.net/co-3-ty-dong-gui-tiet-kiem-hay-mua-chung-cu-cho-thue-5152961.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-08T17:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Trong bối cảnh chung cư chưa dứt đà điều chỉnh, tỷ suất cho thuê xuống thấp, người mua nên ưu tiên phương án bảo toàn tài chính, theo chuyên gia.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-036a69499d4c218767e1",
       "title": "Tối 8/12, giá vàng tiến sát mốc 3.800 USD trước thềm Fed họp lãi suất",

@@ -1,43 +1,43 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-08T14:51:40.216930+00:00",
+  "checked_at": "2026-12-08T23:38:41.650337+00:00",
   "feeds_configured": 16,
   "feeds_fetched": 16,
-  "accepted_new": 3,
+  "accepted_new": 6,
   "production_written": true,
-  "article_total": 2895,
+  "article_total": 2901,
   "published_by_module": {
-    "market": 1,
+    "market": 4,
     "legal": 0,
-    "infrastructure": 1,
-    "macro": 1
+    "infrastructure": 0,
+    "macro": 2
   },
   "recent_by_module_7d": {
     "market": 174,
-    "legal": 43,
-    "infrastructure": 97,
-    "macro": 48
+    "legal": 45,
+    "infrastructure": 96,
+    "macro": 50
   },
   "recent_by_module_30d": {
-    "market": 808,
-    "legal": 186,
-    "infrastructure": 404,
-    "macro": 233
+    "market": 807,
+    "legal": 187,
+    "infrastructure": 403,
+    "macro": 234
   },
   "latest_published_by_module": {
-    "market": "2026-12-08T14:03:47+00:00",
-    "legal": "2026-12-08T08:42:22+00:00",
+    "market": "2026-12-08T22:56:18+00:00",
+    "legal": "2026-12-08T22:56:18+00:00",
     "infrastructure": "2026-12-08T14:03:47+00:00",
-    "macro": "2026-12-08T14:29:44+00:00"
+    "macro": "2026-12-08T23:12:53+00:00"
   },
   "feed_status": [
     {
       "source_id": "vnexpress-real-estate",
       "status": "parsed",
       "feed_items": 50,
-      "new": 0,
-      "skipped": 50,
-      "duplicates": 50,
+      "new": 3,
+      "skipped": 47,
+      "duplicates": 47,
       "filtered": 0
     },
     {
@@ -73,8 +73,8 @@
       "feed_items": 50,
       "new": 0,
       "skipped": 50,
-      "duplicates": 7,
-      "filtered": 43
+      "duplicates": 5,
+      "filtered": 45
     },
     {
       "source_id": "vnexpress-legal",
@@ -116,19 +116,19 @@
       "source_id": "dantri-business",
       "status": "parsed",
       "feed_items": 50,
-      "new": 1,
-      "skipped": 49,
+      "new": 2,
+      "skipped": 48,
       "duplicates": 7,
-      "filtered": 42
+      "filtered": 41
     },
     {
       "source_id": "dantri-current-affairs",
       "status": "parsed",
       "feed_items": 50,
-      "new": 1,
-      "skipped": 49,
+      "new": 0,
+      "skipped": 50,
       "duplicates": 5,
-      "filtered": 44
+      "filtered": 45
     },
     {
       "source_id": "dantri-legal",
