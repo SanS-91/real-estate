@@ -1,9 +1,195 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261208T085135Z",
-  "generated_at": "2026-12-08T08:51:35.408900+00:00",
-  "record_count": 2883,
+  "build_id": "market-news-rss-20261208T105135Z",
+  "generated_at": "2026-12-08T10:51:35.791413+00:00",
+  "record_count": 2890,
   "data": [
+    {
+      "id": "article-market-rss-75e714e0ccda97f654b1",
+      "title": "TPHCM chưa cấp phép mới dự án nhà ở xã hội nào từ đầu năm",
+      "url": "https://dantri.com.vn/bat-dong-san/tphcm-chua-cap-phep-moi-du-an-nha-o-xa-hoi-nao-tu-dau-nam-20261208154104173.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-08T10:00:25+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "supply"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Từ đầu năm nay, TPHCM chưa cấp giấy phép xây dựng mới cho dự án nhà ở xã hội nào, trong khi gần 89% căn hộ đang thi công chưa đủ điều kiện mở bán.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-0e52783b8f0043da91a8",
+      "title": "Chính thức khai tử dự án trại bò hơn 4.500 tỷ đồng ở Hà Tĩnh",
+      "url": "https://dantri.com.vn/kinh-doanh/chinh-thuc-khai-tu-du-an-trai-bo-hon-4500-ty-dong-o-ha-tinh-20261208144310984.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-08T09:55:11+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - UBND tỉnh Hà Tĩnh thống nhất chủ trương chấm dứt hoạt động dự án chăn nuôi bò có tổng vốn đầu tư hơn 4.500 tỷ đồng. Nhiều tài sản của dự án trước đó được đấu giá sau nhiều năm hoạt động kém hiệu quả.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-cabc9c8bc69df7d7608e",
+      "title": "'Các đại dự án thúc đẩy tăng trưởng GDP, nhưng không nên ồ ạt'",
+      "url": "https://vnexpress.net/cac-dai-du-an-thuc-day-tang-truong-gdp-nhung-khong-nen-o-at-5153808.html",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-08T09:52:50+00:00",
+      "source_id": "vnexpress-economy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Các đại dự án là động lực quan trọng cho tăng trưởng, song chuyên gia Nguyễn Xuân Thành khuyến nghị cân đối bài toán vốn và dừng những dự án kém hiệu quả.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/kinh-doanh.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-bc90ef4b62203bdc15e5",
+      "title": "Tây Ninh ước tăng trưởng kinh tế 10,62% cả năm, đứng thứ 2 khu vực Nam Bộ",
+      "url": "https://dantri.com.vn/kinh-doanh/tay-ninh-uoc-tang-truong-kinh-te-1062-ca-nam-dung-thu-2-khu-vuc-nam-bo-20261208122112549.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-08T09:50:33+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Năm 2026, GRDP tỉnh Tây Ninh ước tăng 10,62%, vượt kịch bản tăng trưởng cao đề ra, trong đó xuất khẩu, du lịch và thu ngân sách tiếp tục tích cực.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-862bd2671207c000029c",
+      "title": "Giá nhà ở TPHCM: Phân khúc nào vẫn tăng giữa làn sóng giảm giá?",
+      "url": "https://dantri.com.vn/bat-dong-san/gia-nha-o-tphcm-phan-khuc-nao-van-tang-giua-lan-song-giam-gia-20261208145409138.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-08T09:31:44+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "pricing"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Theo chuyên gia, nhu cầu nhà ở không chỉ đến từ nhóm khách hàng tìm kiếm sản phẩm vừa túi tiền mà còn có nhóm khách hàng sẵn sàng trả giá cao cho bất động sản phù hợp.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-5406b035ed5f008dcd79",
+      "title": "Từ vụ lô đất 110 triệu đấu giá lên 6,2 tỷ: Loạt lô khác trúng giá tiền tỷ",
+      "url": "https://dantri.com.vn/bat-dong-san/tu-vu-lo-dat-110-trieu-dau-gia-len-62-ty-loat-lo-khac-trung-gia-tien-ty-20261208143924214.htm",
+      "category": "market",
+      "module_ids": [
+        "legal"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-08T08:42:22+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Không chỉ lô đất tại trụ sở Đội Thuế cũ được trả giá gần 6,2 tỷ đồng, nhiều trụ sở, trạm y tế dôi dư ở xã Ia Krêl (Gia Lai) cũng được đấu giá thành công với mức từ 1 tỷ đồng đến 2,6 tỷ đồng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-e8497967bdb7d79ee020",
+      "title": "TPHCM đề xuất 6 tiêu chí phát triển khu đô thị khoa học, công nghệ",
+      "url": "https://dantri.com.vn/thoi-su/tphcm-de-xuat-6-tieu-chi-phat-trien-khu-do-thi-khoa-hoc-cong-nghe-20261208000337935.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-08T08:16:38+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - TPHCM đề xuất 6 tiêu chí phát triển khu đô thị khoa học, công nghệ, trong đó yêu cầu quy mô tối thiểu 200ha, có ít nhất 4 loại hình chức năng và đáp ứng các tiêu chuẩn về đô thị thông minh.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-04df4e99e9ecb696eff4",
       "title": "Hà Nội đề xuất sáp nhập tổng công ty UDIC và Handico",
