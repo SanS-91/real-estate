@@ -1,9 +1,163 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261208T005153Z",
-  "generated_at": "2026-12-08T00:51:53.417467+00:00",
-  "record_count": 2855,
+  "build_id": "market-news-rss-20261208T025139Z",
+  "generated_at": "2026-12-08T02:51:39.043014+00:00",
+  "record_count": 2861,
   "data": [
+    {
+      "id": "article-market-rss-8fc19b65e0cbcd007787",
+      "title": "Giá vàng hôm nay 8.12.2026: Tăng nhưng người mua vẫn lỗ",
+      "url": "https://thanhnien.vn/gia-vang-hom-nay-8122026-tang-nhung-nguoi-mua-van-lo-185261208084550027.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-08T02:04:00+00:00",
+      "source_id": "thanhnien-banking",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Thị trường vàng trong nước tăng chậm trước biến động không ngừng của kim loại quý thế giới. Chênh lệch giá vàng miếng được rút ngắn còn 1,5 - 5 triệu đồng/lượng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-5de0a42b6660881512a7",
+      "title": "7 điều ít người nói cho bạn khi trang trí nội thất nhà ở",
+      "url": "https://dantri.com.vn/bat-dong-san/7-dieu-it-nguoi-noi-cho-ban-khi-trang-tri-noi-that-nha-o-20261207132157384.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-08T01:30:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Nắm rõ những lưu ý về thiết kế, vật liệu và cách lựa chọn đồ dùng giúp bạn tránh lãng phí, hạn chế bất tiện và tạo không gian sống phù hợp với nhu cầu thực tế.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-3d94d1a0c87a0e73a0f8",
+      "title": "Nobu Danang đưa trải nghiệm ẩm thực vào không gian sống hàng hiệu",
+      "url": "https://vnexpress.net/nobu-danang-dua-trai-nghiem-am-thuc-vao-khong-gian-song-hang-hieu-5152763.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-08T01:30:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Tiếp nối giá trị giải thưởng thương hiệu nhà hàng tốt nhất thế giới 2026 của Nobu, Nobu Danang phát triển không gian sống gắn với trải nghiệm ẩm thực, dịch vụ cá nhân hóa và nghệ thuật hiếu khách Nhật Bản.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-2ffa922e39f16840240c",
+      "title": "Trải nghiệm 17km cao tốc Vành đai 3 TPHCM trước ngày thông xe",
+      "url": "https://dantri.com.vn/dt360/trai-nghiem-17km-cao-toc-vanh-dai-3-tphcm-truoc-ngay-thong-xe-20261207165746773.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-08T01:29:47+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Dự kiến thông xe vào giữa tháng 12, đoạn cao tốc Vành đai 3 dài 17km sẽ kết nối trực tiếp trục đường Mỹ Phước - Tân Vạn với cao tốc TPHCM - Long Thành và cầu Nhơn Trạch.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-33ae8b859f620f8869ef",
+      "title": "The Heritage Tay Ninh: Từ giá trị an cư đến tích lũy tài sản",
+      "url": "https://dantri.com.vn/bat-dong-san/the-heritage-tay-ninh-tu-gia-tri-an-cu-den-tich-luy-tai-san-20261207151124672.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-08T01:00:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Giữa vùng đất giàu giá trị văn hóa, lịch sử cùng cảnh quan thiên nhiên, The Heritage Tay Ninh do AHA Việt Nam phát triển hướng đến không gian sống gắn kết cộng đồng, đáp ứng nhu cầu an cư và tích lũy tài sản lâu dài.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-bafb860cc1a4a28aef6b",
+      "title": "Giá vàng thế giới giảm trước cuộc họp Fed, SJC lùi về 137 triệu đồng/lượng",
+      "url": "https://dantri.com.vn/kinh-doanh/gia-vang-the-gioi-giam-truoc-cuoc-hop-fed-sjc-lui-ve-137-trieu-dongluong-20261208063927631.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-08T00:52:43+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Đầu giờ sáng 8/12 (giờ Việt Nam), giá vàng thế giới giao ngay quanh 3.770–3.780 USD/ounce, giảm khoảng 17 USD/ounce so với sáng hôm trước.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-6d8c59a339265da2010c",
       "title": "Fed sắp tăng lãi suất lần thứ hai trong năm, nội bộ chia rẽ về tốc độ điều chỉnh chính sách",
