@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-08T10:51:35.791413+00:00",
+  "checked_at": "2026-12-08T11:02:26.737550+00:00",
   "feeds_configured": 16,
   "feeds_fetched": 16,
-  "accepted_new": 7,
-  "production_written": true,
+  "accepted_new": 0,
+  "production_written": false,
   "article_total": 2890,
   "published_by_module": {
-    "market": 5,
-    "legal": 1,
+    "market": 0,
+    "legal": 0,
     "infrastructure": 0,
-    "macro": 2
+    "macro": 0
   },
   "recent_by_module_7d": {
     "market": 179,
@@ -53,18 +53,18 @@
       "source_id": "dantri-real-estate",
       "status": "parsed",
       "feed_items": 50,
-      "new": 3,
-      "skipped": 47,
-      "duplicates": 47,
+      "new": 0,
+      "skipped": 50,
+      "duplicates": 50,
       "filtered": 0
     },
     {
       "source_id": "vnexpress-economy",
       "status": "parsed",
       "feed_items": 50,
-      "new": 1,
-      "skipped": 49,
-      "duplicates": 6,
+      "new": 0,
+      "skipped": 50,
+      "duplicates": 7,
       "filtered": 43
     },
     {
@@ -116,18 +116,18 @@
       "source_id": "dantri-business",
       "status": "parsed",
       "feed_items": 50,
-      "new": 2,
-      "skipped": 48,
-      "duplicates": 5,
+      "new": 0,
+      "skipped": 50,
+      "duplicates": 7,
       "filtered": 43
     },
     {
       "source_id": "dantri-current-affairs",
       "status": "parsed",
       "feed_items": 50,
-      "new": 1,
-      "skipped": 49,
-      "duplicates": 7,
+      "new": 0,
+      "skipped": 50,
+      "duplicates": 8,
       "filtered": 42
     },
     {
