@@ -1,9 +1,171 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261208T045246Z",
-  "generated_at": "2026-12-08T04:52:46.784313+00:00",
-  "record_count": 2871,
+  "build_id": "market-news-rss-20261208T065139Z",
+  "generated_at": "2026-12-08T06:51:39.778300+00:00",
+  "record_count": 2877,
   "data": [
+    {
+      "id": "article-market-rss-41e107cf055e50bdf1fe",
+      "title": "Dự án khí Cá Voi Xanh trên 10 tỷ USD có thể tái khởi động từ 2027",
+      "url": "https://vnexpress.net/du-an-khi-ca-voi-xanh-tren-10-ty-usd-co-the-tai-khoi-dong-tu-2027-5153650.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-08T06:36:52+00:00",
+      "source_id": "vnexpress-economy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Bí thư Thành ủy Đà Nẵng Lê Ngọc Quang cho biết các thủ tục đàm phán dự án khí Cá Voi Xanh thuận lợi, dự kiến khởi động lại từ năm sau.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/kinh-doanh.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-25867374ecaac6af47de",
+      "title": "TPHCM cần biết thời điểm mở sân bay Long Thành để chuẩn bị xe buýt kết nối",
+      "url": "https://dantri.com.vn/thoi-su/tphcm-can-biet-thoi-diem-mo-san-bay-long-thanh-de-chuan-bi-xe-buyt-ket-noi-20261208124225628.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-08T06:16:43+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Sở Xây dựng TPHCM đề nghị ACV cung cấp thời điểm dự kiến khai thác thương mại chính thức sân bay Long Thành, làm cơ sở lập kế hoạch mở các tuyến xe buýt kết nối.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-9a91d76b8471dcef1cf0",
+      "title": "Khu TOD ga Thủ Thiêm được quy hoạch thành đô thị 124.000 dân",
+      "url": "https://vnexpress.net/khu-tod-ga-thu-thiem-duoc-quy-hoach-thanh-do-thi-124-000-dan-5153633.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-08T05:06:45+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "Khu vực hơn 246 ha quanh ga Thủ Thiêm được đề xuất phát triển đô thị đa chức năng, quy mô dân số khoảng 124.000 người, kết hợp thương mại, dịch vụ, tài chính và nhà ở.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-f33650b3a3270af8ecae",
+      "title": "Đà Nẵng thúc đẩy mở rộng sân bay, bến cảng trong năm 2027",
+      "url": "https://vnexpress.net/da-nang-thuc-day-mo-rong-san-bay-ben-cang-trong-nam-2027-5153689.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-08T05:06:20+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Thành phố sẽ đẩy nhanh thủ tục khởi công mở rộng nhà ga T1, nâng cấp đường băng sân bay Đà Nẵng, đồng thời thúc đẩy tiến độ cảng Liên Chiểu 1,8 tỷ USD và cảng Chu Lai.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-415c09fa2e53ce425260",
+      "title": "TPHCM đề xuất cơ chế chọn chủ đầu tư cải tạo chung cư cũ tối đa 3 lần",
+      "url": "https://dantri.com.vn/thoi-su/tphcm-de-xuat-co-che-chon-chu-dau-tu-cai-tao-chung-cu-cu-toi-da-3-lan-20261208105530662.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-08T04:45:49+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - TPHCM có 521 chung cư cũ và đề xuất tổ chức hội nghị chọn chủ đầu tư tối đa 3 lần, giảm dần tỷ lệ tham dự và mở cơ chế điều chỉnh quy hoạch.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-47145541cba2ec7d076c",
+      "title": "Lãi suất huy động neo cao cuối năm, chuyên gia dự báo xu hướng 2027",
+      "url": "https://dantri.com.vn/kinh-doanh/lai-suat-huy-dong-neo-cao-cuoi-nam-chuyen-gia-du-bao-xu-huong-2027-20261208103143822.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-08T04:30:45+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Lãi suất huy động cuối năm đi ngang ở vùng cao, một số ngân hàng số cộng thêm đưa lãi suất thực nhận lên 9%/năm. Chuyên gia dự báo lãi suất còn neo cao ít nhất trong nửa đầu năm 2027.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-e9921f0047f577543a8a",
       "title": "Rào chắn nút giao An Phú, tạm đóng hướng từ cao tốc đi Lương Định Của",
