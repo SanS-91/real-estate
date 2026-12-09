@@ -1,9 +1,36 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261209T114235Z",
-  "generated_at": "2026-12-09T11:42:35.046238+00:00",
-  "record_count": 2933,
+  "build_id": "market-news-rss-20261209T145142Z",
+  "generated_at": "2026-12-09T14:51:42.684789+00:00",
+  "record_count": 2934,
   "data": [
+    {
+      "id": "article-market-rss-4cdb842353fc31116cd3",
+      "title": "Công an làm rõ 6 thanh thiếu niên đi xe máy bốc đầu trên quốc lộ 70B",
+      "url": "https://dantri.com.vn/thoi-su/cong-an-lam-ro-6-thanh-thieu-nien-di-xe-may-boc-dau-tren-quoc-lo-70b-20261209203709777.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-09T13:55:15+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Từ phản ánh của người dân, công an làm rõ nhóm 6 thanh thiếu niên điều khiển xe máy bằng một bánh (bốc đầu) trên quốc lộ 70B, đoạn qua địa bàn xã Hương Cần, tỉnh Phú Thọ.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-0282af3806f508ddb73d",
       "title": "Từ chợ phiên cuối tuần tới đêm thắp sáng cây thông: Waterpoint náo nhiệt mùa Giáng sinh",
