@@ -1,9 +1,217 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261208T233841Z",
-  "generated_at": "2026-12-08T23:38:41.650337+00:00",
-  "record_count": 2901,
+  "build_id": "market-news-rss-20261209T025137Z",
+  "generated_at": "2026-12-09T02:51:37.722105+00:00",
+  "record_count": 2910,
   "data": [
+    {
+      "id": "article-market-rss-00101b5fa27b629707c4",
+      "title": "Thêm 4 dự án ở Thủ Thiêm vào danh mục nhà ở bán cho người nước ngoài",
+      "url": "https://dantri.com.vn/bat-dong-san/them-4-du-an-o-thu-thiem-vao-danh-muc-nha-o-ban-cho-nguoi-nuoc-ngoai-20261209082759687.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-09T02:41:45+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Bốn dự án của Đại Quang Minh với tổng diện tích hơn 92,7 ha tại khu đô thị mới Thủ Thiêm vừa được UBND TPHCM bổ sung vào danh mục nhà ở cho phép tổ chức, cá nhân nước ngoài sở hữu.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-73ec265343141638a349",
+      "title": "Sun Glory Residence nâng tầm trải nghiệm sống tại Vinh với 10.650m² không gian xanh nội khu",
+      "url": "https://dantri.com.vn/bat-dong-san/sun-glory-residence-nang-tam-trai-nghiem-song-tai-vinh-voi-10650m-khong-gian-xanh-noi-khu-20261209083425619.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-09T02:17:37+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Nhiều người cho rằng, chung cư thường gắn với những khối cao tầng, hạn chế không gian xanh, thoáng đãng. Tại trung tâm Vinh, Sun Glory Residence với mật độ xây dựng chỉ 24%, 10.650m² mảng xanh hướng đến không gian sống gần gũi thiên nhiên.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-d2a554a4e8cb3f985e81",
+      "title": "Hạ tầng, du lịch tạo dư địa cho thị trường địa ốc Quy Nhơn",
+      "url": "https://vnexpress.net/ha-tang-du-lich-tao-du-dia-cho-thi-truong-dia-oc-quy-nhon-5153833.html",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-09T02:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Việc mở rộng sân bay Phù Cát, triển khai cao tốc Quy Nhơn - Pleiku cùng đà tăng trưởng du lịch tạo thêm dư địa phát triển thị trường nhà ở tại Quy Nhơn.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-18ebf97fa1ee1e29ad1c",
+      "title": "Giá vàng hôm nay 9.12.2026: Thế giới giảm trước khi Mỹ công bố tin lãi suất",
+      "url": "https://thanhnien.vn/gia-vang-hom-nay-9122026-the-gioi-giam-truoc-khi-my-cong-bo-tin-lai-suat-185261209073618209.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-09T01:47:00+00:00",
+      "source_id": "thanhnien-banking",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Giá vàng trong nước biến động khá chậm trước khi Mỹ công bố thông tin về lãi suất.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-9e0a363546415358df10",
+      "title": "Chuyên gia nội thất mách 6 cách giúp phòng ngủ sang trọng hơn",
+      "url": "https://dantri.com.vn/bat-dong-san/chuyen-gia-noi-that-mach-6-cach-giup-phong-ngu-sang-trong-hon-20261209043716374.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-09T01:31:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Không cần sắm đồ nội thất đắt tiền hay cải tạo toàn bộ căn phòng, chỉ cần khéo léo lựa chọn màu sắc, ánh sáng, thảm trải sàn và chăn ga, phòng ngủ đã có thể mang diện mạo cao cấp hơn.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-4618ac72bca6d6ab897b",
+      "title": "Cảnh báo lãi suất thả nổi mua nhà 16-18%/năm, HoREA kiến nghị giảm lãi",
+      "url": "https://dantri.com.vn/bat-dong-san/canh-bao-lai-suat-tha-noi-mua-nha-16-18nam-horea-kien-nghi-giam-lai-20261209080247625.htm",
+      "category": "market",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-09T01:23:27+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - HoREA vừa kiến nghị Thủ tướng Chính phủ và Ngân hàng Nhà nước thúc đẩy giảm lãi suất vay thực chất, khi lãi suất thả nổi mua nhà có nơi lên đến 16-18%/năm.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-a58eda14c74e7ebf5d6e",
+      "title": "VRES 2026 bàn cách thích ứng với thị trường bất động sản phân hóa",
+      "url": "https://vnexpress.net/vres-2026-ban-cach-thich-ung-voi-thi-truong-bat-dong-san-phan-hoa-5152165.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-09T01:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Hội nghị Bất động sản Việt Nam (VRES 2026) chủ đề \"Mở lối\" tập trung phân tích sự dịch chuyển nhu cầu, diễn biến từng phân khúc và hành vi người mua, giúp doanh nghiệp định hướng chiến lược kinh doanh năm 2027.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-448661a6a87c63eecdff",
+      "title": "Luật Nhà ở (sửa đổi) sắp có hiệu lực, mở rộng dư địa khai thác căn hộ",
+      "url": "https://dantri.com.vn/bat-dong-san/luat-nha-o-sua-doi-sap-co-hieu-luc-mo-rong-du-dia-khai-thac-can-ho-20261208185320923.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "legal"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-09T01:00:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Luật Nhà ở (sửa đổi) có hiệu lực từ ngày 1/7/2027, trong đó bổ sung quy định quyền cho thuê căn hộ chung cư để ở hoặc lưu trú, qua đó mở thêm phương thức khai thác tài sản tại các đô thị.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-9bdbf149875eef12e980",
       "title": "Giá vàng thế giới đối mặt áp lực lớn trong nửa năm tới",
@@ -22,6 +230,31 @@
       "tags": [],
       "importance": 2,
       "summary": "(Dân trí) - Dù vừa hồi phục lên vùng 3.759 USD/ounce, kim loại quý vẫn đứng trước nhiều lực cản khi giới đầu tư kỳ vọng Fed tiếp tục tăng lãi suất và đồng USD neo cao.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-b34df5dcb3cd23120a7d",
+      "title": "Fed chốt lãi suất cuối năm: Giới đầu tư \"nín thở\" chờ tín hiệu mới",
+      "url": "https://dantri.com.vn/kinh-doanh/fed-chot-lai-suat-cuoi-nam-gioi-dau-tu-nin-tho-cho-tin-hieu-moi-20261209045203285.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-08T23:00:00+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Giới đầu tư toàn cầu đang dồn sự chú ý vào cuộc họp chính sách cuối năm 2026 của Fed. Một đợt tăng lãi suất mới gần như chắc chắn, nhưng biểu đồ dot plot (công cụ dự báo lãi suất) mới là tâm điểm.",
       "source_verification": {
         "method": "official-rss",
         "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
