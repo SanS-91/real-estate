@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T22:43:15.433308+00:00",
+  "generated_at": "2026-12-09T22:44:59.843237+00:00",
   "scope": "individual-verified-apartment-asking-only",
   "project_registry_count": 18,
   "projects_monitored": 8,
-  "projects_with_current_verified_unit_offers": 2,
-  "projects_with_recent_unpublished_source_candidates": 1,
-  "current_verified_unit_ads": 7,
+  "projects_with_current_verified_unit_offers": 3,
+  "projects_with_recent_unpublished_source_candidates": 0,
+  "current_verified_unit_ads": 9,
   "source_data_health": [
     {
       "source_id": "muaban-vn",
       "report_available": true,
       "report_fresh": true,
-      "checked_at": "2026-12-09T14:44:21.968711+00:00"
+      "checked_at": "2026-12-09T22:44:26.006215+00:00"
     },
     {
       "source_id": "rever-vn",
@@ -144,7 +144,7 @@
           "source_health_recent": true,
           "recent_eligible_ads": 0,
           "discovered_links": 1,
-          "last_checked_at": "2026-12-09T14:44:21.968711+00:00"
+          "last_checked_at": "2026-12-09T22:44:26.006215+00:00"
         },
         {
           "source_id": "rever-vn",
@@ -212,7 +212,7 @@
           "source_health_recent": true,
           "recent_eligible_ads": 0,
           "discovered_links": 0,
-          "last_checked_at": "2026-12-09T14:44:21.968711+00:00"
+          "last_checked_at": "2026-12-09T22:44:26.006215+00:00"
         },
         {
           "source_id": "rever-vn",
@@ -240,7 +240,7 @@
           "source_health_recent": true,
           "recent_eligible_ads": 0,
           "discovered_links": 1,
-          "last_checked_at": "2026-12-09T14:44:21.968711+00:00"
+          "last_checked_at": "2026-12-09T22:44:26.006215+00:00"
         },
         {
           "source_id": "rever-vn",
@@ -259,7 +259,7 @@
     {
       "project_id": "akari-city",
       "project_name": "Akari City",
-      "status": "source-qualified-awaiting-verification",
+      "status": "published-current-unit-offer",
       "sources_monitored": 2,
       "sources": [
         {
@@ -268,7 +268,7 @@
           "source_health_recent": true,
           "recent_eligible_ads": 1,
           "discovered_links": 9,
-          "last_checked_at": "2026-12-09T14:44:21.968711+00:00"
+          "last_checked_at": "2026-12-09T22:44:26.006215+00:00"
         },
         {
           "source_id": "rever-vn",
@@ -280,9 +280,11 @@
         }
       ],
       "recent_eligible_ads": 1,
-      "current_verified_ads": 0,
-      "published_source_ids": [],
-      "latest_source_listed_or_updated": null
+      "current_verified_ads": 1,
+      "published_source_ids": [
+        "muaban-vn"
+      ],
+      "latest_source_listed_or_updated": "2026-12-09"
     },
     {
       "project_id": "mizuki-park",
@@ -296,7 +298,7 @@
           "source_health_recent": true,
           "recent_eligible_ads": 7,
           "discovered_links": 12,
-          "last_checked_at": "2026-12-09T14:44:21.968711+00:00"
+          "last_checked_at": "2026-12-09T22:44:26.006215+00:00"
         },
         {
           "source_id": "rever-vn",
@@ -308,11 +310,11 @@
         }
       ],
       "recent_eligible_ads": 7,
-      "current_verified_ads": 6,
+      "current_verified_ads": 7,
       "published_source_ids": [
         "muaban-vn"
       ],
-      "latest_source_listed_or_updated": "2026-12-04"
+      "latest_source_listed_or_updated": "2026-12-09"
     },
     {
       "project_id": "vinhomes-grand-park",
@@ -326,7 +328,7 @@
           "source_health_recent": true,
           "recent_eligible_ads": 1,
           "discovered_links": 1,
-          "last_checked_at": "2026-12-09T14:44:21.968711+00:00"
+          "last_checked_at": "2026-12-09T22:44:26.006215+00:00"
         },
         {
           "source_id": "rever-vn",
