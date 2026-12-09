@@ -1045,7 +1045,65 @@
         "47510289021"
       ],
       "verified_at": "2026-12-05T10:37:07.304471+00:00"
+    },
+    {
+      "project_id": "akari-city",
+      "project_name": "Akari City",
+      "source_id": "muaban-vn",
+      "source_url": "https://muaban.net/bat-dong-san/ban-can-ho-chung-cu-du-an-akari-city-quan-binh-tan-ho-chi-minh/chinh-chu-ban-can-ho-akari-city-neo-dt-85m2-2pn-2wc-view-ho-boi-da-co-so-hong-gia-4-5-ty-id71428130",
+      "listing_id": "71428130",
+      "listing_title": "Chính chủ bán căn hộ Akari City Neo - DT 85m2/2PN - 2WC, view hồ bơi, đã có sổ hồng, giá 4.5 tỷ",
+      "asset_type": "apartment",
+      "market_layer": "individual-listing-asking",
+      "metric_type": "single-listing-asking-price-per-sqm",
+      "source_date_basis": "publisher-listing-start-not-update",
+      "source_listed_date": "2026-12-09",
+      "source_updated_date": "2026-12-09",
+      "source_expiration_date": "2026-12-23",
+      "listed_area_sqm": 85.0,
+      "listing_price_vnd": 4500000000,
+      "value_vnd_per_m2": 52941176,
+      "unit_price_basis": "derived-from-advertised-total-and-area",
+      "source_publication_date": null,
+      "methodology_note": "Individual Muaban asking advertisement only. The displayed rate is calculated from the listing's advertised total and usable area, not a publisher average, transaction, project ASP or project range. Date displayed is listing START date, NOT its relative update badge. Use only while the publisher's end date is unexpired.",
+      "id": "muaban-71428130-da029d0bfdcc",
+      "review_status": "automated-two-hosted-checks",
+      "review_date": "2026-12-09",
+      "verification_run_ids": [
+        "48327489612",
+        "48423317050"
+      ],
+      "verified_at": "2026-12-09T22:44:26.006215+00:00"
+    },
+    {
+      "project_id": "mizuki-park",
+      "project_name": "Mizuki Park",
+      "source_id": "muaban-vn",
+      "source_url": "https://muaban.net/bat-dong-san/ban-can-ho-chung-cu-du-an-mizuki-park-5598-huyen-binh-chanh-ho-chi-minh/ban-nhanh-can-ho-mizuki-76m2-gia-4-ty-can-goc-2pn-2wc-gia-sieu-tot-id71428860",
+      "listing_id": "71428860",
+      "listing_title": "[BÁN NHANH] CĂN HỘ MIZUKI 76m2 Giá 4 Tỷ CĂN GÓC | 2PN 2WC GIÁ SIÊU TỐT",
+      "asset_type": "apartment",
+      "market_layer": "individual-listing-asking",
+      "metric_type": "single-listing-asking-price-per-sqm",
+      "source_date_basis": "publisher-listing-start-not-update",
+      "source_listed_date": "2026-12-09",
+      "source_updated_date": "2026-12-09",
+      "source_expiration_date": "2026-12-23",
+      "listed_area_sqm": 76.0,
+      "listing_price_vnd": 4000000000,
+      "value_vnd_per_m2": 52631579,
+      "unit_price_basis": "derived-from-advertised-total-and-area",
+      "source_publication_date": null,
+      "methodology_note": "Individual Muaban asking advertisement only. The displayed rate is calculated from the listing's advertised total and usable area, not a publisher average, transaction, project ASP or project range. Date displayed is listing START date, NOT its relative update badge. Use only while the publisher's end date is unexpired.",
+      "id": "muaban-71428860-7f9368bfd5de",
+      "review_status": "automated-two-hosted-checks",
+      "review_date": "2026-12-09",
+      "verification_run_ids": [
+        "48327489612",
+        "48423317050"
+      ],
+      "verified_at": "2026-12-09T22:44:26.006215+00:00"
     }
   ],
-  "record_count": 36
+  "record_count": 38
 }
