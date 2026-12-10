@@ -1,9 +1,34 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261210T025143Z",
-  "generated_at": "2026-12-10T02:51:43.805122+00:00",
-  "record_count": 2948,
+  "build_id": "market-news-rss-20261210T032127Z",
+  "generated_at": "2026-12-10T03:21:27.808692+00:00",
+  "record_count": 2949,
   "data": [
+    {
+      "id": "article-market-rss-806eac2494a8bbcbf0e7",
+      "title": "Fed tăng lãi suất, giá vàng thế giới biến động mạnh, vàng SJC đi ngang",
+      "url": "https://dantri.com.vn/kinh-doanh/fed-tang-lai-suat-gia-vang-the-gioi-bien-dong-manh-vang-sjc-di-ngang-20261210091928686.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-10T02:40:00+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Giá vàng thế giới biến động khá mạnh sau thông điệp thắt chặt tiền tệ kéo dài đến năm 2027 của Fed. Trong nước, giá vàng miếng SJC giữ nguyên mức bán ra 136,5 triệu đồng/lượng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-f77f67f33d59d58a7b91",
       "title": "Giá vàng hôm nay 10.12.2026: Đứng yên trên 136 triệu đồng một lượng",
