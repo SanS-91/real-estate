@@ -1,9 +1,143 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261210T145143Z",
-  "generated_at": "2026-12-10T14:51:43.209967+00:00",
-  "record_count": 2981,
+  "build_id": "market-news-rss-20261210T195418Z",
+  "generated_at": "2026-12-10T19:54:18.514940+00:00",
+  "record_count": 2986,
   "data": [
+    {
+      "id": "article-market-rss-760057a5bc10700e6094",
+      "title": "Biệt thự thiết kế 'phân nhánh' theo địa hình vườn cây",
+      "url": "https://vnexpress.net/biet-thu-thiet-ke-phan-nhanh-theo-dia-hinh-vuon-cay-5154579.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-10T19:46:35+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Từ nơi nghỉ dưỡng cuối tuần, căn biệt thự được cải tạo thành không gian sống lâu dài với hệ mái vòm đa sắc, bể bơi và vườn cây ăn quả.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-ed8eb9de4fb5d7747dab",
+      "title": "Chung cư Sông Cà Ty Phan Thiết có giá bán cao nhất gần 29 triệu đồng một m2",
+      "url": "https://vnexpress.net/chung-cu-song-ca-ty-phan-thiet-co-gia-ban-cao-nhat-gan-29-trieu-dong-mot-m2-5154801.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-10T19:30:27+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "pricing"
+      ],
+      "importance": 2,
+      "summary": "Tỉnh Lâm Đồng phê duyệt giá bán căn hộ tái định cư tại chung cư Sông Cà Ty Phan Thiết, cao nhất gần 28,85 triệu đồng mỗi m2; còn giá thuê từ 42.344 đồng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-ec2d46a5f37f1204a8c5",
+      "title": "Nhiều hạng mục liên quan dự án sân bay Gia Bình chậm tiến độ",
+      "url": "https://vnexpress.net/nhieu-hang-muc-lien-quan-du-an-san-bay-gia-binh-cham-tien-do-5154821.html",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-10T15:55:37+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Một số hạng mục liên quan dự án sân bay Gia Bình như cảng hàng không, đường kết nối và đường song hành vành đai 4 vùng Thủ đô đoạn qua Bắc Ninh đang chậm tiến độ so với yêu cầu.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-ad3f1990aece76bb16aa",
+      "title": "Liên danh Hàn - Việt nghiên cứu đề xuất đầu tư Metro số 5 TPHCM",
+      "url": "https://dantri.com.vn/thoi-su/lien-danh-han-viet-nghien-cuu-de-xuat-dau-tu-metro-so-5-tphcm-20261210214203262.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-10T15:22:39+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Sở Xây dựng TPHCM cấp phép cho liên danh 4 nhà thầu Hàn Quốc, Việt Nam thực hiện tư vấn nghiên cứu, lập đề xuất đầu tư Metro số 5 do Tập đoàn Sovico lựa chọn.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-41932ae3a825305c1945",
+      "title": "Việt Nam - Nga thúc đẩy các dự án chiến lược về năng lượng, dầu khí",
+      "url": "https://dantri.com.vn/thoi-su/viet-nam-nga-thuc-day-cac-du-an-chien-luoc-ve-nang-luong-dau-khi-20261210215858271.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-10T15:10:36+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Tổng Bí thư, Chủ tịch nước Tô Lâm đề nghị Việt Nam và Nga nâng cao hiệu quả hợp tác trong các lĩnh vực, nhất là năng lượng, dầu khí; thúc đẩy các dự án hợp tác mang ý nghĩa chiến lược, lâu dài.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-b797e5e15e2e50090703",
       "title": "Cao tốc Bắc - Nam qua Đắk Lắk phải \"vá\" ổ gà dù mới thông xe vài tháng",
