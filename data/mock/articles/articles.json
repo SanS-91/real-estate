@@ -1,9 +1,172 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261210T045139Z",
-  "generated_at": "2026-12-10T04:51:39.856101+00:00",
-  "record_count": 2952,
+  "build_id": "market-news-rss-20261210T065131Z",
+  "generated_at": "2026-12-10T06:51:31.718111+00:00",
+  "record_count": 2958,
   "data": [
+    {
+      "id": "article-market-rss-2f6c506197d7f571c8d3",
+      "title": "Kỷ lục chưa từng có: TP.HCM dự kiến khởi công 5 tuyến metro trong tháng này",
+      "url": "https://thanhnien.vn/ky-luc-chua-tung-co-tphcm-du-kien-khoi-cong-5-tuyen-metro-trong-thang-nay-185261210121231026.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-10T06:13:00+00:00",
+      "source_id": "thanhnien-policy",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Thành ủy TP.HCM yêu cầu hoàn tất điều kiện khởi công các tuyến đường sắt đô thị trong tháng 12, đồng thời tháo gỡ điểm nghẽn, xử lý dự án tồn đọng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/chinh-sach-phat-trien.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-f19f3c6bba8db35eba9f",
+      "title": "Ngân hàng thứ ba giảm lãi suất trong hai tuần",
+      "url": "https://vnexpress.net/ngan-hang-thu-ba-giam-lai-suat-trong-hai-tuan-5154565.html",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-10T05:40:03+00:00",
+      "source_id": "vnexpress-economy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Sau gần nửa năm duy trì lãi suất niêm yết 7% một năm, VIB lần đầu hạ 0,5 điểm phần trăm tiền gửi trực tuyến với kỳ hạn từ 6 tháng trở lên.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/kinh-doanh.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-d473a9d0265a75c97c39",
+      "title": "Cơn khát thợ xây kéo dài sang 2027: Người dân làm nhà cần tính kỹ điều này",
+      "url": "https://dantri.com.vn/bat-dong-san/con-khat-tho-xay-keo-dai-sang-2027-nguoi-dan-lam-nha-can-tinh-ky-dieu-nay-20261210113533744.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-10T05:27:25+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Tình trạng thiếu thợ xây lành nghề và giá vật liệu neo cao dự báo kéo dài sang năm 2027, buộc nhà thầu xoay xở giữ chân lao động, còn người xây nhà cần tính kỹ khoản dự phòng 10-15%",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-f94b3a1ba62c526ef320",
+      "title": "Dải bê tông lạ giữa quốc lộ ở TPHCM khiến người đi đường gặp nạn",
+      "url": "https://dantri.com.vn/thoi-su/dai-be-tong-la-giua-quoc-lo-o-tphcm-khien-nguoi-di-duong-gap-nan-20261210120036085.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-10T05:25:40+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Một dải bê tông rộng hơn 2m, nằm giữa quốc lộ 13 (TPHCM) khiến nhiều người đi đường bất an. Tại đây đã xảy ra hai vụ tai nạn liên tiếp, làm một người tử vong.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-25454e6784caeaa100e3",
+      "title": "Các công trình vi phạm trật tự xây dựng được tồn tại phải đáp ứng điều kiện gì?",
+      "url": "https://thanhnien.vn/cac-cong-trinh-vi-pham-trat-tu-xay-dung-duoc-ton-tai-phai-dap-ung-dieu-kien-gi-185261210114906591.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-10T04:59:00+00:00",
+      "source_id": "thanhnien-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "HĐND TP.HCM chính thức thông qua Nghị quyết quy định một số chính sách, biện pháp đặc biệt, khác với quy định của pháp luật để tháo gỡ khó khăn, vướng mắc cho các dự án chậm triển khai trên địa bàn TP.HCM, trong đó có việc cho phép các công trình xây dựng sai phép, không phép được tồn tại.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-a174235b127dc2997cf9",
+      "title": "Người mua vẫn khó tiếp cận nhà giá phù hợp vì lãi vay cao",
+      "url": "https://vnexpress.net/nguoi-mua-van-kho-tiep-can-nha-gia-phu-hop-vi-lai-vay-cao-5154348.html",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-10T04:47:12+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Lãi suất vay mua nhà thả nổi có nơi lên gần 16-18% mỗi năm, khiến người thu nhập trung bình khó tiếp cận nhà ở dù là phân khúc vừa túi tiền.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-7684bd3cbe8a9339c3b2",
       "title": "Ngăn ngừa tiêu cực trong bố trí hoán đổi vị trí đất cây xanh",
