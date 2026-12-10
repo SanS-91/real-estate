@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T22:44:26.006215+00:00",
+  "generated_at": "2026-12-10T16:46:25.351136+00:00",
   "source_id": "muaban-vn",
   "targets_checked": 6,
   "listing_urls_discovered": 24,
   "details_checked": 24,
-  "valid_unexpired_project_ads": 9,
-  "newly_published": 2,
-  "published_current_individual_listings": 9,
+  "valid_unexpired_project_ads": 12,
+  "newly_published": 0,
+  "published_current_individual_listings": 7,
   "sources": [
     {
       "project_id": "akari-city",
@@ -59,10 +59,10 @@
       "access": "reachable",
       "discovered": 12,
       "checked": 12,
-      "qualified": 7,
+      "qualified": 10,
       "reasons": {
-        "qualified-unexpired-listing": 7,
-        "publisher-expired": 5
+        "qualified-unexpired-listing": 10,
+        "publisher-expired": 2
       }
     },
     {
