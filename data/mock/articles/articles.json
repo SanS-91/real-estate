@@ -1,9 +1,178 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261210T105247Z",
-  "generated_at": "2026-12-10T10:52:47.171186+00:00",
-  "record_count": 2973,
+  "build_id": "market-news-rss-20261210T125138Z",
+  "generated_at": "2026-12-10T12:51:38.090964+00:00",
+  "record_count": 2979,
   "data": [
+    {
+      "id": "article-market-rss-0fa6f7448cd22f364fc8",
+      "title": "Sân bay Cà Mau dự kiến khai thác trở lại ngày 24/12",
+      "url": "https://dantri.com.vn/thoi-su/san-bay-ca-mau-du-kien-khai-thac-tro-lai-ngay-2412-20261210184359235.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-10T12:20:47+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Sau khi hoàn thành mở rộng, câng cấp, sân bay Cà Mau dự kiến khai thác trở lại ngày 24/12.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-eac88b3f4de66700a886",
+      "title": "Lâm Đồng chốt giá bán, thuê mua căn hộ tái định cư sông Cà Ty",
+      "url": "https://dantri.com.vn/bat-dong-san/lam-dong-chot-gia-ban-thue-mua-can-ho-tai-dinh-cu-song-ca-ty-20261210182213382.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-10T12:01:31+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "pricing"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - UBND tỉnh Lâm Đồng vừa phê duyệt bảng giá bán, thuê mua và cho thuê căn hộ chung cư sông Cà Ty (phường Bình Thuận), trong đó giá bán cao nhất gần 28,85 triệu đồng/m2.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-605b7da3f16498693ad1",
+      "title": "Thấy gì từ loạt dự án bất động sản ở TPHCM cùng giảm giá?",
+      "url": "https://dantri.com.vn/bat-dong-san/thay-gi-tu-loat-du-an-bat-dong-san-o-tphcm-cung-giam-gia-20261210143255039.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-10T11:59:31+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Thị trường bất động sản TPHCM xuất hiện tín hiệu hạ nhiệt khi gần 66% dự án có giá rao bán giảm. Áp lực điều chỉnh sẽ khác nhau giữa các dự án, tùy vào cơ cấu người mua, vị trí, tình trạng pháp lý.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-eaef39b01aa9331d6429",
+      "title": "Sân bay Cà Mau dự kiến khai thác trở lại từ ngày 24.12",
+      "url": "https://thanhnien.vn/san-bay-ca-mau-du-kien-khai-thac-tro-lai-tu-ngay-2412-185261210170004905.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-10T11:25:00+00:00",
+      "source_id": "thanhnien-policy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Sau 2 lần điều chỉnh, sân bay Cà Mau dự kiến khai thác trở lại từ 0 giờ ngày 24.12. Theo giám đốc quản lý dự án, khối lượng thi công đã đạt 94%, các nhà thầu đang làm xuyên đêm để hoàn thiện công trình.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/chinh-sach-phat-trien.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-b11d0877c6b1cfe0fb39",
+      "title": "Nhà tái định cư hơn 12 năm nay đã được cấp sổ hồng",
+      "url": "https://thanhnien.vn/nha-tai-dinh-cu-hon-12-nam-nay-da-duoc-cap-so-hong-185261210172713681.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "legal"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-10T11:17:00+00:00",
+      "source_id": "thanhnien-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "Chiều 10.12, Tổ Công tác 1645 do Giám đốc Sở Nông nghiệp và Môi trường TP.HCM Nguyễn Toàn Thắng làm Tổ trưởng đã làm việc với các chủ đầu tư để tháo gỡ vướng mắc cấp sổ hồng tại 6 dự án, trong đó có khu nhà tái định cư người dân đã vào ở hơn 12 năm.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-d7e8e26204b254c41e83",
+      "title": "Cách Hải Phòng 30 phút lái xe, Vinhomes Global Gate Hạ Long hút khách đất Cảng",
+      "url": "https://dantri.com.vn/bat-dong-san/cach-hai-phong-30-phut-lai-xe-vinhomes-global-gate-ha-long-hut-khach-dat-cang-20261210172342051.htm",
+      "category": "market",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-10T11:00:37+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [
+        "vinhomes"
+      ],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Chỉ khoảng 30 phút di chuyển qua cao tốc Hải Phòng - Hạ Long, Vinhomes Global Gate Hạ Long mở ra lựa chọn ngôi nhà thứ hai cho các gia đình thành đạt đất Cảng, kết hợp nhu cầu nghỉ dưỡng và kết nối giao thương bên vịnh di sản.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-e8181872073611ce8081",
       "title": "Trải nghiệm nhà mẫu Vịnh Ngọc, Cần Giờ: Nhà đầu tư bất ngờ với tiến độ triển khai",
