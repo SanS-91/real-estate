@@ -1,9 +1,65 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261210T125138Z",
-  "generated_at": "2026-12-10T12:51:38.090964+00:00",
-  "record_count": 2979,
+  "build_id": "market-news-rss-20261210T145143Z",
+  "generated_at": "2026-12-10T14:51:43.209967+00:00",
+  "record_count": 2981,
   "data": [
+    {
+      "id": "article-market-rss-b797e5e15e2e50090703",
+      "title": "Cao tốc Bắc - Nam qua Đắk Lắk phải \"vá\" ổ gà dù mới thông xe vài tháng",
+      "url": "https://dantri.com.vn/thoi-su/cao-toc-bac-nam-qua-dak-lak-phai-va-o-ga-du-moi-thong-xe-vai-thang-20261210182153004.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-10T13:09:23+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Cao tốc Bắc - Nam đoạn qua tỉnh Đắk Lắk đã được bàn giao, đưa vào sử dụng được hơn nửa năm đã xuất hiện một số điểm hư hỏng. Công tác khắc phục đang được các nhà thầu khẩn trương triển khai.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-c6f2984b56292ca4ee2a",
+      "title": "Hà Nội đồng ý điều chỉnh siêu dự án hơn 1,2 triệu tỷ đồng của Vingroup",
+      "url": "https://dantri.com.vn/bat-dong-san/ha-noi-dong-y-dieu-chinh-sieu-du-an-hon-12-trieu-ty-dong-cua-vingroup-20261210193955161.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-10T12:53:37+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [
+        "vinhomes"
+      ],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Dự án Vinhomes Global Centre được điều chỉnh tăng quy mô lên hơn 9.139ha, bổ sung tổ hợp công viên bách thảo - bách thú khoảng 419,5ha tại khu vực phía nam Hà Nội.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-0fa6f7448cd22f364fc8",
       "title": "Sân bay Cà Mau dự kiến khai thác trở lại ngày 24/12",
