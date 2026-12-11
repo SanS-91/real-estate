@@ -1,9 +1,86 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261211T045139Z",
-  "generated_at": "2026-12-11T04:51:39.327415+00:00",
-  "record_count": 3005,
+  "build_id": "market-news-rss-20261211T065304Z",
+  "generated_at": "2026-12-11T06:53:04.307083+00:00",
+  "record_count": 3008,
   "data": [
+    {
+      "id": "article-market-rss-5463008bb52f58c898d5",
+      "title": "Sau 4 lần đấu giá bất thành, 3.790 căn tái định cư Thủ Thiêm đã có người mua",
+      "url": "https://dantri.com.vn/bat-dong-san/sau-4-lan-dau-gia-bat-thanh-3790-can-tai-dinh-cu-thu-thiem-da-co-nguoi-mua-20261211120941193.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-11T05:44:32+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Sau 4 lần bất thành từ năm 2017, 5 lô đất cùng 3.790 căn hộ tái định cư Thủ Thiêm đã được đấu giá thành công sáng 11/12 với mức gần 18.314 tỷ đồng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-a03627ac1ce626ea1a4e",
+      "title": "Chấm dứt dự án nhà máy bột giấy hơn 3.400 tỷ đồng bỏ hoang ở Tây Ninh",
+      "url": "https://dantri.com.vn/kinh-doanh/cham-dut-du-an-nha-may-bot-giay-hon-3400-ty-dong-bo-hoang-o-tay-ninh-20261211095948097.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-11T04:45:54+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Dự án Nhà máy bột giấy Phương Nam (Tây Ninh) vốn hơn 3.400 tỷ đồng ngừng chạy từ năm 2014. Tỉnh đang làm thủ tục chấm dứt hoạt động và xử lý đất đai, tài sản tồn đọng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-c0ac596f3ae3e577ea4d",
+      "title": "Cháy tại sân chung cư Linh Đàm ở Hà Nội, vỏ bình chữa cháy văng trúng người",
+      "url": "https://dantri.com.vn/thoi-su/chay-tai-san-chung-cu-linh-dam-o-ha-noi-vo-binh-chua-chay-vang-trung-nguoi-20261211111647921.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-11T04:36:57+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Thời điểm xảy ra cháy, một bình cứu hỏa cỡ lớn nghi bị nổ, vỏ bình văng trúng chân một nam bảo vệ khiến người này bị thương.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-6fd241d212f469cb84ad",
       "title": "Tàu hàng mắc cạn hơn một tháng tại vùng biển Huế đã được giải cứu",
