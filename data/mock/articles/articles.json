@@ -1,9 +1,165 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261211T025420Z",
-  "generated_at": "2026-12-11T02:54:20.185191+00:00",
-  "record_count": 2998,
+  "build_id": "market-news-rss-20261211T045139Z",
+  "generated_at": "2026-12-11T04:51:39.327415+00:00",
+  "record_count": 3005,
   "data": [
+    {
+      "id": "article-market-rss-6fd241d212f469cb84ad",
+      "title": "Tàu hàng mắc cạn hơn một tháng tại vùng biển Huế đã được giải cứu",
+      "url": "https://dantri.com.vn/thoi-su/tau-hang-mac-can-hon-mot-thang-tai-vung-bien-hue-da-duoc-giai-cuu-20261211102931571.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-11T04:04:34+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Sau hơn một tháng mắc cạn tại vịnh Chân Mây, tàu hàng VTA NEPTUNE đã được các phương tiện cứu hộ kéo ra khỏi khu vực nguy hiểm.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-037676fe1598c7f2bf87",
+      "title": "Lãi suất neo cao, người dân chuyển số dư thanh toán sang gửi tiết kiệm",
+      "url": "https://dantri.com.vn/kinh-doanh/lai-suat-neo-cao-nguoi-dan-chuyen-so-du-thanh-toan-sang-gui-tiet-kiem-20261210110139160.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-11T03:39:04+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Trong khi lượng tiền người dân duy trì trong tài khoản thanh toán và không kỳ hạn (CASA) thu hẹp, số tiền gửi có kỳ hạn tăng tiếp phản ánh sự dịch chuyển dòng tiền khi lãi suất neo cao.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-4c3446c7a7e70d63e705",
+      "title": "Lắp thêm cảnh báo tại dải bê tông lạ trên quốc lộ 13 ở TPHCM sau phản ánh của Dân trí",
+      "url": "https://dantri.com.vn/thoi-su/lap-them-canh-bao-tai-dai-be-tong-la-tren-quoc-lo-13-o-tphcm-sau-phan-anh-cua-dan-tri-20261211101642777.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-11T03:37:32+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Sau phản ánh của báo Dân trí về một dải bê tông tiềm ẩn nguy cơ tai nạn nằm giữa quốc lộ 13 (TPHCM), chủ đầu tư đã bổ sung gờ giảm tốc, thùng giảm chấn và hàng loạt cọc phản quang.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-dbe13514087b1666a4e6",
+      "title": "Shop Đại lộ Bốn Mùa Ocean City: Vừa khai thác dòng tiền, vừa tích lũy tài sản",
+      "url": "https://dantri.com.vn/bat-dong-san/shop-dai-lo-bon-mua-ocean-city-vua-khai-thac-dong-tien-vua-tich-luy-tai-san-20261210193507902.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-11T03:00:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Đô thị hiện hữu tạo nền tảng an cư, thiết kế hai mặt tiền cùng quy mô 5 tầng mở ra khả năng khai thác linh hoạt. Cộng đồng cư dân 150.000 người và du khách góp phần mở rộng dư địa thương mại cho Shop Đại lộ Bốn Mùa tại Ocean City.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-af414eb6b4cea99420e0",
+      "title": "Vàng bị bán mạnh cùng chứng khoán Mỹ sau quyết định tăng lãi suất của Fed",
+      "url": "https://dantri.com.vn/kinh-doanh/vang-bi-ban-manh-cung-chung-khoan-my-sau-quyet-dinh-tang-lai-suat-cua-fed-20261210232504813.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-11T02:57:22+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Vàng mất 3,9% và Dow Jones giảm hơn 3% trong phiên 10/12, khi Fed nâng lãi suất lần thứ hai trong năm và phát tín hiệu tiếp tục thắt chặt tiền tệ.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-6e4dcfc7f58b34aa83e6",
+      "title": "Rivera Nagomi: Nhịp sống thảnh thơi giữa dòng sinh khí",
+      "url": "https://thanhnien.vn/rivera-nagomi-nhip-song-thanh-thoi-giua-dong-sinh-khi-185261211100923811.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-11T02:54:00+00:00",
+      "source_id": "thanhnien-real-estate",
+      "region_ids": [],
+      "project_ids": [
+        "waterpoint"
+      ],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Lấy cảm hứng từ triết lý Nagomi của Nhật Bản, Rivera Nagomi - Waterpoint kiến tạo phong cách sống hài hòa cùng thiên nhiên, gia đình và nội tâm. Nơi mỗi lần trở về là một lần than - tâm - trí được tái tạo, sẵn sàng đón ngày mới tràn đầy sinh khí.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-dc80511025aa77566d20",
       "title": "Newtown Diamond đón nhu cầu nhà ở của giới chuyên gia tại Đà Nẵng",
@@ -131,6 +287,31 @@
         "method": "official-rss",
         "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
         "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-4713d8764843c32c4479",
+      "title": "Giá vàng hôm nay 11.12.2026: Bốc hơi 1,2 triệu đồng sau một đêm",
+      "url": "https://thanhnien.vn/gia-vang-hom-nay-11122026-boc-hoi-12-trieu-dong-sau-mot-dem-185261211084155945.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-11T01:51:00+00:00",
+      "source_id": "thanhnien-banking",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Giá vàng trong nước lẫn thế giới cùng quay đầu giảm mạnh sau khi lạm phát Mỹ vẫn ở mức cao.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
+        "publisher_host": "thanhnien.vn",
         "publication_date_from_feed": true
       }
     },
