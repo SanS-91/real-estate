@@ -1,9 +1,89 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261210T195418Z",
-  "generated_at": "2026-12-10T19:54:18.514940+00:00",
-  "record_count": 2986,
+  "build_id": "market-news-rss-20261211T005144Z",
+  "generated_at": "2026-12-11T00:51:44.527796+00:00",
+  "record_count": 2989,
   "data": [
+    {
+      "id": "article-market-rss-d6d96fc42d737c465ab1",
+      "title": "Hàng loạt dự án mở bán tháng cuối năm, giá căn hộ TPHCM từ 45 triệu/m2",
+      "url": "https://dantri.com.vn/bat-dong-san/hang-loat-du-an-mo-ban-thang-cuoi-nam-gia-can-ho-tphcm-tu-45-trieum2-20261211000810172.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-10T23:45:59+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "supply",
+        "pricing"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Nguồn cung căn hộ TPHCM dự báo cải thiện trong tháng 12, tập trung chủ lực ở khu Đông và Đông Bắc với biên độ giá chênh lệch lớn giữa các khu vực.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-7e33c284b2ef8df10174",
+      "title": "Chung cư trước 'giờ G' siết chuẩn sạc xe điện",
+      "url": "https://thanhnien.vn/chung-cu-truoc-gio-g-siet-chuan-sac-xe-dien-185261210214542124.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-10T23:00:00+00:00",
+      "source_id": "thanhnien-policy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Chỉ còn 4 ngày nữa (từ 15.12), Thông tư số 3 của Bộ Xây dựng sẽ chính thức có hiệu lực, đặt ra quy chuẩn kỹ thuật bắt buộc về khu vực đỗ, sạc xe điện tại nhà chung cư. Trước \"giờ G\", nhiều người dùng xe điện khấp khởi mừng vì thoát cảnh bị từ chối gửi xe, trong khi nhiều ban quản trị, ban quản lý ch",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/chinh-sach-phat-trien.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-d168998d30c33c10dbda",
+      "title": "WGC: 'Giá vàng khó giảm mạnh năm tới, trừ khi có cú sốc lớn'",
+      "url": "https://vnexpress.net/wgc-gia-vang-kho-giam-manh-nam-toi-tru-khi-co-cu-soc-lon-5154729.html",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-10T19:56:41+00:00",
+      "source_id": "vnexpress-economy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Hội đồng Vàng thế giới cho rằng giá vàng có thể phục hồi 10-20% nếu kinh tế xấu đi, hoặc cũng có thể giảm trong biên độ 10% nếu lạm phát dai dẳng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/kinh-doanh.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-760057a5bc10700e6094",
       "title": "Biệt thự thiết kế 'phân nhánh' theo địa hình vườn cây",
