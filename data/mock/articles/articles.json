@@ -1,9 +1,138 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261211T065304Z",
-  "generated_at": "2026-12-11T06:53:04.307083+00:00",
-  "record_count": 3008,
+  "build_id": "market-news-rss-20261211T085145Z",
+  "generated_at": "2026-12-11T08:51:45.628437+00:00",
+  "record_count": 3015,
   "data": [
+    {
+      "id": "article-market-rss-7801c51fde190071e949",
+      "title": "Giá vàng, bạc giảm sâu, nhà đầu tư lỗ nặng",
+      "url": "https://thanhnien.vn/gia-vang-bac-giam-sau-nha-dau-tu-lo-nang-185261211145203785.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-11T08:43:00+00:00",
+      "source_id": "thanhnien-banking",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Ngày 11.12, giá vàng và bạc tiếp tục đi xuống. Những người giữ bạc lỗ nặng hơn 65%, còn người giữ vàng lỗ khoảng 30%.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-a2305b8d2e3fe2e7d0ea",
+      "title": "Hàng trăm cây xanh trên tuyến đường đẹp nhất Quảng Ngãi… không chịu lớn",
+      "url": "https://dantri.com.vn/thoi-su/hang-tram-cay-xanh-tren-tuyen-duong-dep-nhat-quang-ngai-khong-chiu-lon-20261211135042217.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-11T07:34:59+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Hàng trăm cây sao đen trên tuyến đường Trường Sa (Quảng Ngãi) được trồng từ hơn 10 năm trước nhưng còi cọc, chậm phát triển, buộc phải thay thế.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-8196e463bc250d50f1d9",
+      "title": "Khởi công khu công nghiệp hơn 5.000 tỷ đồng liền kề cảng quốc tế ở Tây Ninh",
+      "url": "https://dantri.com.vn/thoi-su/khoi-cong-khu-cong-nghiep-hon-5000-ty-dong-lien-ke-cang-quoc-te-o-tay-ninh-20261211132444011.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-11T07:10:25+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Khu công nghiệp Đông Nam Á giai đoạn 2 có quy mô 209ha, tổng vốn đầu tư 5.060 tỷ đồng, được định hướng phát triển công nghiệp gắn với cảng biển, năng lượng và logistics.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-f7e8c292ac40a90a892e",
+      "title": "Sân bay Long Thành là hạt nhân hệ sinh thái logistics hàng không và dịch vụ giá trị cao",
+      "url": "https://dantri.com.vn/thoi-su/san-bay-long-thanh-la-hat-nhan-he-sinh-thai-logistics-hang-khong-va-dich-vu-gia-tri-cao-20261211123314473.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-11T06:53:23+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "dong-nai"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Theo định hướng phát triển TP Đồng Nai, sân bay Long Thành là hạt nhân của hệ sinh thái logistics hàng không và dịch vụ giá trị cao; cùng với xây dựng khu thương mại tự do, cảng biển nước sâu.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-4d0660af296a5386d402",
+      "title": "Huế đặt mục tiêu tăng trưởng kinh tế trên 10% năm 2027",
+      "url": "https://vnexpress.net/hue-dat-muc-tieu-tang-truong-kinh-te-tren-10-nam-2027-5155031.html",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-11T06:19:07+00:00",
+      "source_id": "vnexpress-economy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "TP Huế đặt mục tiêu tăng trưởng GRDP năm 2027 từ 10% trở lên, thu nhập bình quân đầu người đạt 3.900-4.100 USD.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/kinh-doanh.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-5463008bb52f58c898d5",
       "title": "Sau 4 lần đấu giá bất thành, 3.790 căn tái định cư Thủ Thiêm đã có người mua",
@@ -26,6 +155,31 @@
         "method": "official-rss",
         "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
         "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-fc2c669452f49429874b",
+      "title": "Gần 3.800 căn hộ ở Thủ Thiêm được đấu giá thành công hơn 18.300 tỷ đồng",
+      "url": "https://vnexpress.net/gan-3-800-can-ho-o-thu-thiem-duoc-dau-gia-thanh-cong-hon-18-300-ty-dong-5155009.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-11T05:24:22+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Sau nhiều năm bỏ trống và 4 lần đấu giá bất thành, sáng nay, 3.790 căn hộ tái định cư cũ tại Thủ Thiêm được bán với giá hơn 18.300 tỷ đồng khi chuyển đổi công năng sang nhà ở thương mại.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
         "publication_date_from_feed": true
       }
     },
@@ -78,6 +232,33 @@
         "method": "official-rss",
         "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
         "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-12947d18570df3612403",
+      "title": "Nhà ở xã hội của Vinhomes ở Hưng Yên hơn 24 triệu một m2",
+      "url": "https://vnexpress.net/nha-o-xa-hoi-cua-vinhomes-o-hung-yen-hon-24-trieu-mot-m2-5154962.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-11T04:18:01+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [
+        "vinhomes"
+      ],
+      "tags": [],
+      "importance": 2,
+      "summary": "Dự án Happy Home Phố Hiến của Vinhomes có khoảng 4.400 căn hộ, giá tạm tính trung bình 24,4 triệu đồng một m2.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
         "publication_date_from_feed": true
       }
     },
