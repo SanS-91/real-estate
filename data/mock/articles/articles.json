@@ -1,9 +1,88 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261211T125317Z",
-  "generated_at": "2026-12-11T12:53:17.852920+00:00",
-  "record_count": 3021,
+  "build_id": "market-news-rss-20261211T145147Z",
+  "generated_at": "2026-12-11T14:51:47.557677+00:00",
+  "record_count": 3027,
   "data": [
+    {
+      "id": "article-market-rss-ccb08f121cdd18b33e53",
+      "title": "Cách chuyển làn đường an toàn để tránh điểm mù xe tải trên cao tốc",
+      "url": "https://dantri.com.vn/thoi-su/cach-chuyen-lan-duong-an-toan-de-tranh-diem-mu-xe-tai-tren-cao-toc-20261211203758135.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-11T13:55:43+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - CSGT hướng dẫn các tài xế xe con di chuyển, chuyển làn đường để tránh điểm mù của xe tải, xe container trên cao tốc.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-695e89d82f9409efa2b0",
+      "title": "Việt Nam muốn tự sản xuất ray đường sắt tốc độ cao",
+      "url": "https://vnexpress.net/viet-nam-muon-tu-san-xuat-ray-duong-sat-toc-do-cao-5155184.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-11T13:48:18+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Bộ Xây dựng xem xét đặt hàng ba nhiệm vụ nghiên cứu công nghệ đường sắt tốc độ cao và đường sắt đô thị, với mục tiêu nội địa hóa sản phẩm tối thiểu 40%.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-15eee35a29640cb8105d",
+      "title": "Điều phối vật liệu xây dựng giữa các địa phương, phục vụ dự án trọng điểm",
+      "url": "https://dantri.com.vn/bat-dong-san/dieu-phoi-vat-lieu-xay-dung-giua-cac-dia-phuong-phuc-vu-du-an-trong-diem-20261211184452807.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-11T12:51:21+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Phó Thủ tướng Thường trực Phạm Gia Túc yêu cầu các tỉnh, thành điều phối, hỗ trợ nguồn vật liệu xây dựng nhằm bảo đảm tiến độ các công trình, dự án trọng điểm, quan trọng quốc gia.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-54d3dcc532a80667a5c7",
       "title": "TPHCM tăng giám sát tiến độ, dòng vốn hơn 1.300 dự án sau gỡ vướng",
@@ -85,6 +164,31 @@
       }
     },
     {
+      "id": "article-market-rss-4591aad6cc4416154385",
+      "title": "4 tòa tháp Palm River đạt chứng nhận công trình xanh EDGE",
+      "url": "https://vnexpress.net/4-toa-thap-palm-river-dat-chung-nhan-cong-trinh-xanh-edge-5155158.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-11T11:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Phân khu căn hộ ven sông thuộc đô thị Palm City đạt chứng nhận EDGE, đồng thời nhận giải về nhà ở chăm sóc sức khỏe tại Robb Report Best of the Best Awards 2026.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
       "id": "article-market-rss-8c20c7d86ea5e3d0b442",
       "title": "Lấy nhà, đất công dôi dư làm trường học, công viên",
       "url": "https://thanhnien.vn/lay-nha-dat-cong-doi-du-lam-truong-hoc-cong-vien-185261211170823448.htm",
@@ -108,6 +212,35 @@
         "method": "official-rss",
         "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
         "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-2e9392379f640d819f49",
+      "title": "OCB tài trợ vốn ba dự án nhà ở xã hội Kim Oanh Group",
+      "url": "https://vnexpress.net/ocb-tai-tro-von-ba-du-an-nha-o-xa-hoi-kim-oanh-group-5155138.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-11T10:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "dong-nai"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "supply"
+      ],
+      "importance": 2,
+      "summary": "Kim Oanh Group và OCB ký thỏa thuận tài trợ vốn cho ba dự án nhà ở xã hội K-Home, tổng quy mô dự kiến khoảng hơn 3.000 căn, góp phần thêm nguồn cung tại Đồng Nai.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
         "publication_date_from_feed": true
       }
     },
@@ -993,6 +1126,34 @@
       ],
       "importance": 2,
       "summary": "Một số hạng mục liên quan dự án sân bay Gia Bình như cảng hàng không, đường kết nối và đường song hành vành đai 4 vùng Thủ đô đoạn qua Bắc Ninh đang chậm tiến độ so với yêu cầu.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-a7af24bb005a7217df81",
+      "title": "Một số hạng mục liên quan dự án sân bay Gia Bình chậm tiến độ",
+      "url": "https://vnexpress.net/mot-so-hang-muc-lien-quan-du-an-san-bay-gia-binh-cham-tien-do-5154821.html",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-10T15:55:37+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Hạng mục liên quan dự án sân bay Gia Bình như cảng hàng không, đường kết nối và đường song hành vành đai 4 vùng Thủ đô đoạn qua Bắc Ninh đang chậm tiến độ so với yêu cầu.",
       "source_verification": {
         "method": "official-rss",
         "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
