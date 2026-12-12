@@ -1,9 +1,38 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261212T125137Z",
-  "generated_at": "2026-12-12T12:51:37.412367+00:00",
-  "record_count": 3066,
+  "build_id": "market-news-rss-20261212T145601Z",
+  "generated_at": "2026-12-12T14:56:01.057200+00:00",
+  "record_count": 3067,
   "data": [
+    {
+      "id": "article-market-rss-6fb71ce5b96cb92209bd",
+      "title": "TPHCM chấm điểm làm sạch dữ liệu nhà đất 2026, công bố bản đồ quy hoạch",
+      "url": "https://dantri.com.vn/bat-dong-san/tphcm-cham-diem-lam-sach-du-lieu-nha-dat-2026-cong-bo-ban-do-quy-hoach-20261212205542673.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-12T14:20:48+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - TPHCM xây dựng phương án chấm điểm tiến độ làm sạch dữ liệu đất đai đến hết năm 2026, đồng thời công bố danh mục bản đồ quy hoạch, kế hoạch sử dụng đất.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-b776fec7716a3348ac03",
       "title": "Tìm được nữ chủ nhân chiếc Rolex bị bỏ quên ở sân bay Tân Sơn Nhất",

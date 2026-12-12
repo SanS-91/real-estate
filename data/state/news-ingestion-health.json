@@ -1,32 +1,32 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-12T14:51:36.901972+00:00",
+  "checked_at": "2026-12-12T14:56:01.057200+00:00",
   "feeds_configured": 16,
   "feeds_fetched": 16,
-  "accepted_new": 0,
-  "production_written": false,
-  "article_total": 3066,
+  "accepted_new": 1,
+  "production_written": true,
+  "article_total": 3067,
   "published_by_module": {
-    "market": 0,
+    "market": 1,
     "legal": 0,
     "infrastructure": 0,
     "macro": 0
   },
   "recent_by_module_7d": {
-    "market": 179,
-    "legal": 40,
+    "market": 180,
+    "legal": 41,
     "infrastructure": 80,
     "macro": 59
   },
   "recent_by_module_30d": {
-    "market": 806,
-    "legal": 179,
+    "market": 807,
+    "legal": 180,
     "infrastructure": 390,
     "macro": 239
   },
   "latest_published_by_module": {
-    "market": "2026-12-12T09:51:00+00:00",
-    "legal": "2026-12-12T09:49:00+00:00",
+    "market": "2026-12-12T14:20:48+00:00",
+    "legal": "2026-12-12T14:20:48+00:00",
     "infrastructure": "2026-12-12T11:15:32+00:00",
     "macro": "2026-12-12T09:32:37+00:00"
   },
@@ -53,9 +53,9 @@
       "source_id": "dantri-real-estate",
       "status": "parsed",
       "feed_items": 50,
-      "new": 0,
-      "skipped": 50,
-      "duplicates": 50,
+      "new": 1,
+      "skipped": 49,
+      "duplicates": 49,
       "filtered": 0
     },
     {
