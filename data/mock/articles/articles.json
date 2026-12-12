@@ -1,9 +1,219 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261212T005138Z",
-  "generated_at": "2026-12-12T00:51:38.360050+00:00",
-  "record_count": 3040,
+  "build_id": "market-news-rss-20261212T025305Z",
+  "generated_at": "2026-12-12T02:53:05.043229+00:00",
+  "record_count": 3048,
   "data": [
+    {
+      "id": "article-market-rss-1db70ccd46836db241e0",
+      "title": "Đất nông thôn giá khởi điểm hơn 335 triệu, trúng đấu giá gần 3,7 tỷ đồng",
+      "url": "https://dantri.com.vn/bat-dong-san/dat-nong-thon-gia-khoi-diem-hon-335-trieu-trung-dau-gia-gan-37-ty-dong-20261212084319920.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-12T02:31:17+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - 31 thửa đất ở nông thôn tại xã Phong Nha, tỉnh Quảng Trị, thu hút đông đảo người dân và nhà đầu tư tham gia đấu giá. Trong đó, có thửa được trả giá gấp 11 lần so với mức khởi điểm.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-79918de3c6f4ad622061",
+      "title": "Tư dinh hoàn thiện Đảo Ngọc mở lựa chọn an cư giữa thiên nhiên cho tuổi 60",
+      "url": "https://dantri.com.vn/bat-dong-san/tu-dinh-hoan-thien-dao-ngoc-mo-lua-chon-an-cu-giua-thien-nhien-cho-tuoi-60-20261212084411580.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-12T02:21:09+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [
+        "vinhomes"
+      ],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Ở tuổi 60, sau nhiều năm gây dựng sự nghiệp và tích lũy, nhiều người ưu tiên thời gian bên gia đình và chất lượng sống. Tại Vinhomes Hải Vân Bay, tư dinh hoàn thiện tại Đảo Ngọc mang đến lựa chọn an cư, nghỉ dưỡng trong đô thị bên vịnh biển.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-d9a2426fbafca8ef2e91",
+      "title": "Giá vàng hôm nay 12.12.2026: Bật tăng trở lại, cao hơn thế giới trên 17 triệu đồng",
+      "url": "https://thanhnien.vn/gia-vang-hom-nay-12122026-bat-tang-tro-lai-cao-hon-the-gioi-tren-17-trieu-dong-185261212082334421.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-12T01:48:00+00:00",
+      "source_id": "thanhnien-banking",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Giá vàng đồng loạt bật tăng trở lại và trong nước vẫn đắt hơn thế giới trên 17 triệu đồng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-6ea712043dc8a66b5ee3",
+      "title": "8 vật dụng trong nhà tích tụ vi khuẩn nhanh hơn bạn tưởng",
+      "url": "https://dantri.com.vn/bat-dong-san/8-vat-dung-trong-nha-tich-tu-vi-khuan-nhanh-hon-ban-tuong-20261211110551628.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-12T01:47:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Nhiều ngóc ngách trong nhà trông rất sạch nhưng lại tích tụ vi khuẩn từng giờ. Biết sớm 8 vật dụng này sẽ giúp bạn giữ không gian sống luôn tinh tươm và bảo vệ sức khỏe cho cả gia đình.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-293e476090bc6fe19bfa",
+      "title": "Công an sân bay Đà Nẵng tìm lại vòng tay 20.000 USD cho khách nước ngoài",
+      "url": "https://dantri.com.vn/thoi-su/cong-an-san-bay-da-nang-tim-lai-vong-tay-20000-usd-cho-khach-nuoc-ngoai-20261212071647819.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-12T01:27:19+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Một nữ hành khách quốc tịch Malaysia bị thất lạc vòng tay trị giá 20.000 USD tại sân bay Đà Nẵng, đã được lực lượng công an tìm kiếm, trao trả tài sản.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-772a34dc0dfa4712cc90",
+      "title": "Giá vàng tăng trở lại, xuất hiện dự báo có thể tăng thêm 10-20%",
+      "url": "https://dantri.com.vn/kinh-doanh/gia-vang-tang-tro-lai-xuat-hien-du-bao-co-the-tang-them-10-20-20261212075043514.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-12T01:23:00+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Sau nhịp điều chỉnh vì áp lực lãi suất, giá vàng thế giới bật tăng trở lại sáng 12/12; Hội đồng Vàng Thế giới nhận định kim loại quý có thể tăng 10-20% trong năm 2027 nếu đồng USD suy yếu.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-bcb9daaa70b2e549a2d9",
+      "title": "Kim Oanh Group và OCB ký kết tài trợ vốn cho 3 dự án nhà ở xã hội",
+      "url": "https://dantri.com.vn/bat-dong-san/kim-oanh-group-va-ocb-ky-ket-tai-tro-von-cho-3-du-an-nha-o-xa-hoi-20261211165303267.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-12T01:00:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "dong-nai"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "supply"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Tập đoàn Kim Oanh (Kim Oanh Group) và Ngân hàng TMCP Phương Đông (OCB) vừa ký kết thỏa thuận hợp tác tài trợ vốn cho 3 dự án nhà ở xã hội trọng điểm tại Đồng Nai, góp phần thúc đẩy nguồn cung nhà ở chất lượng với mức giá phù hợp cho người dân.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-99ccbb4f915ce258ee97",
+      "title": "Kiến Á chính thức bàn giao căn hộ Citigrand tại Khu đô thị Cát Lái, TP.HCM",
+      "url": "https://thanhnien.vn/kien-a-chinh-thuc-ban-giao-can-ho-citigrand-tai-khu-do-thi-cat-lai-tphcm-185261211172407835.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-12T01:00:00+00:00",
+      "source_id": "thanhnien-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Dự án căn hộ cao cấp Citigrand vừa được Tập đoàn Kiến Á chính thức bàn giao đến khách hàng, hiện thực hóa cam kết về tiến độ và chất lượng xây dựng tại khu đông TP.HCM. Là dòng sản phẩm cao cấp nhất thuộc chuỗi căn hộ Citi, Citigrand mở ra chuẩn mực sống hiện đại, giàu tính kết nối cho cộng đồng cư ",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-cdd250bb70234f266d38",
       "title": "CSGT hướng dẫn giữ khoảng cách an toàn với xe chạy liền trước trên cao tốc",
