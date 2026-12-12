@@ -1,9 +1,306 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261211T152724Z",
-  "generated_at": "2026-12-11T15:27:24.476789+00:00",
-  "record_count": 3028,
+  "build_id": "market-news-rss-20261212T005138Z",
+  "generated_at": "2026-12-12T00:51:38.360050+00:00",
+  "record_count": 3040,
   "data": [
+    {
+      "id": "article-market-rss-cdd250bb70234f266d38",
+      "title": "CSGT hướng dẫn giữ khoảng cách an toàn với xe chạy liền trước trên cao tốc",
+      "url": "https://dantri.com.vn/thoi-su/csgt-huong-dan-giu-khoang-cach-an-toan-voi-xe-chay-lien-truoc-tren-cao-toc-20261211235822194.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-12T00:08:57+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Lực lượng CSGT thông tin về khoảng cách an toàn đối với xe chạy liền trước, liền sau khi di chuyển trên đường cao tốc.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-6ee4a5a545e7ccaa08ab",
+      "title": "Việt Nam tính tự sản xuất ray cho đường sắt tốc độ cao",
+      "url": "https://dantri.com.vn/thoi-su/viet-nam-tinh-tu-san-xuat-ray-cho-duong-sat-toc-do-cao-20261212061958844.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-12T00:04:28+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Trong bối cảnh hàng loạt dự án đường sắt quy mô lớn chuẩn bị triển khai, Bộ Xây dựng đặt hàng nghiên cứu làm chủ chuỗi công nghệ sản xuất ray và phụ kiện đường sắt tốc độ cao.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-9f7fd9a79cf593a41053",
+      "title": "Quốc lộ hư hỏng nặng ở Tây Ninh dự kiến khởi công trong quý I/2027",
+      "url": "https://dantri.com.vn/thoi-su/quoc-lo-hu-hong-nang-o-tay-ninh-du-kien-khoi-cong-trong-quy-i2027-20261211174628108.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-11T23:56:00+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Bộ Xây dựng cho biết dự án nâng cấp, cải tạo quốc lộ 62 dự kiến khởi công trong quý I/2027, sau khi hoàn tất thủ tục ký hiệp định vay vốn Ngân hàng Thế giới (WB).",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-ac71965286699a695c1c",
+      "title": "Sân bay Gia Bình, Long Thành cùng loạt dự án lớn vào diện kiểm toán",
+      "url": "https://dantri.com.vn/kinh-doanh/san-bay-gia-binh-long-thanh-cung-loat-du-an-lon-vao-dien-kiem-toan-20261211235208809.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-11T23:36:52+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Kiểm toán Nhà nước đưa 26 nhiệm vụ kiểm toán trong lĩnh vực đầu tư xây dựng và dự án, trong đó có sân bay Gia Bình, Long Thành giai đoạn 1 và đường Vành đai 3 TPHCM.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-6622d3bd45e559bfdfee",
+      "title": "'Lướt sóng' chung cư, nhiều nhà đầu tư lỗ tiền tỷ",
+      "url": "https://vnexpress.net/luot-song-chung-cu-nhieu-nha-dau-tu-lo-tien-ty-5154712.html",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-11T23:15:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Giá chung cư đảo chiều, thanh khoản suy yếu và lãi vay tăng khiến nhiều nhà đầu tư lướt sóng phải cắt lỗ cả tỷ đồng để thoát hàng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-83afd6adbf1f5805f083",
+      "title": "7 gói thầu sân bay Long Thành không thể xong toàn bộ trong năm nay",
+      "url": "https://dantri.com.vn/thoi-su/7-goi-thau-san-bay-long-thanh-khong-the-xong-toan-bo-trong-nam-nay-20261211164912055.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-11T23:13:00+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Đến cuối năm, sân bay Long Thành dự kiến xong các hạng mục phục vụ khai thác ban đầu, đáp ứng khoảng 15 triệu khách/năm. Tuy nhiên, nhà để xe, nhà ga hàng hóa chỉ có thể xong trong năm 2027.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-148a0f96d31cd526e975",
+      "title": "Khu để xe điện ở chung cư phải có báo cháy và tách biệt với khu để xe xăng",
+      "url": "https://dantri.com.vn/thoi-su/khu-de-xe-dien-o-chung-cu-phai-co-bao-chay-va-tach-biet-voi-khu-de-xe-xang-20261211141227773.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-11T23:12:00+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Theo Thứ trưởng Bộ Xây dựng, quy chuẩn mới đưa ra yêu cầu ở chung cư, xe điện phải để ở khu vực riêng, tách biệt với khu vực để xe xăng và phải có hệ thống báo cháy cùng camera theo dõi.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-701ad7b4329d8ac4d707",
+      "title": "Lãi suất vẫn hút dòng tiền vào ngân hàng",
+      "url": "https://thanhnien.vn/lai-suat-van-hut-dong-tien-vao-ngan-hang-185261211210114455.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-11T23:01:00+00:00",
+      "source_id": "thanhnien-banking",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Dòng tiền nhàn rỗi từ người dân tiếp tục chảy vào ngân hàng để hưởng lãi cao.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-16f40600d0b6e46eb959",
+      "title": "Vốn ưu đãi nhà ở xã hội vì sao giải ngân thấp?",
+      "url": "https://thanhnien.vn/von-uu-dai-nha-o-xa-hoi-vi-sao-giai-ngan-thap-185261211202016829.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-11T23:00:00+00:00",
+      "source_id": "thanhnien-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "Doanh nghiệp vướng pháp lý, người mua thiếu sản phẩm, trong khi lãi suất không còn hấp dẫn…, tỷ lệ giải ngân vốn ưu đãi mua nhà ở xã hội vì thế vẫn hết sức khiêm tốn.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-82819db7a72cf23f6476",
+      "title": "TP HCM dự kiến khởi công 7 dự án hơn 246.000 tỷ đồng cuối tháng 12",
+      "url": "https://vnexpress.net/tp-hcm-du-kien-khoi-cong-7-du-an-hon-246-000-ty-dong-cuoi-thang-12-5155177.html",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-11T17:00:00+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Đường liên cảng Cát Lái, mở rộng quốc lộ 22, trục Bắc - Nam… thuộc nhóm 7 dự án có tổng vốn hơn 246.000 tỷ đồng dự kiến được TP HCM khởi công cuối tháng 12.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-02fc429c742688e03aa5",
+      "title": "Vợ chồng thuê nhà vườn 20 năm để cải tạo thành nơi an cư",
+      "url": "https://vnexpress.net/vo-chong-thue-nha-vuon-20-nam-de-cai-tao-thanh-noi-an-cu-5155124.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-11T17:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Ưu tiên của chủ nhà khi cải tạo là cân đối chi phí đầu tư, đảm bảo tiện nghi sinh hoạt và thuận tiện sử dụng khi về già.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-e1f0746ed406783e6072",
       "title": "Tối 11/12, giá vàng, bạc tăng trở lại",
@@ -26,6 +323,35 @@
         "method": "official-rss",
         "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
         "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-82969fb1aad9963cb715",
+      "title": "Gamuda Land ra mắt tòa căn hộ Brighton thuộc khu công viên Yên Sở",
+      "url": "https://vnexpress.net/gamuda-land-ra-mat-toa-can-ho-brighton-thuoc-khu-cong-vien-yen-so-5155208.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-11T14:30:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [
+        "gamuda-land"
+      ],
+      "tags": [
+        "supply"
+      ],
+      "importance": 2,
+      "summary": "Brighton, tòa tháp đầu tiên trong bộ sưu tập căn hộ Parktopia của Gamuda Land, cao 40 tầng, khai thác lợi thế cảnh quan công viên Yên Sở và thiết kế kiến trúc chú trọng ánh sáng tự nhiên.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
         "publication_date_from_feed": true
       }
     },
