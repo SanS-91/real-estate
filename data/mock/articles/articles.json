@@ -1,9 +1,93 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261212T025305Z",
-  "generated_at": "2026-12-12T02:53:05.043229+00:00",
-  "record_count": 3048,
+  "build_id": "market-news-rss-20261212T045147Z",
+  "generated_at": "2026-12-12T04:51:47.577922+00:00",
+  "record_count": 3051,
   "data": [
+    {
+      "id": "article-market-rss-7739ea1f55ffb1465bf9",
+      "title": "Tây Ninh kiến nghị làm rõ tiến độ thông xe dự án Vành đai 3",
+      "url": "https://dantri.com.vn/thoi-su/tay-ninh-kien-nghi-lam-ro-tien-do-thong-xe-du-an-vanh-dai-3-20261212105806752.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-12T04:18:43+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Ban Quản lý dự án đầu tư xây dựng công trình giao thông tỉnh Tây Ninh kiến nghị làm rõ mốc hoàn thành gói XL10 và trung tâm ITS phía TPHCM để đảm bảo đồng bộ kế hoạch thông xe toàn tuyến.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-71ac0eb533d2b66ed48e",
+      "title": "The Vista Van La bước vào giai đoạn ký hợp đồng mua bán",
+      "url": "https://dantri.com.vn/bat-dong-san/the-vista-van-la-buoc-vao-giai-doan-ky-hop-dong-mua-ban-20261212092217085.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-12T03:00:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Sau quá trình hoàn thiện thủ tục và đầu tư hạ tầng, 832 căn hộ thuộc hai tòa V1 và V2 của The Vista Van La vừa được Sở Xây dựng Hà Nội xác nhận đủ điều kiện đưa vào kinh doanh, tạo cơ sở để chủ đầu tư triển khai ký hợp đồng mua bán.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-48006e117896c94f1066",
+      "title": "Vingroup tăng vốn dự án Hạ Long Xanh lên hơn nửa triệu tỷ đồng",
+      "url": "https://vnexpress.net/vingroup-tang-von-du-an-ha-long-xanh-len-hon-nua-trieu-ty-dong-5155293.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-12T02:42:40+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [
+        "vinhomes"
+      ],
+      "tags": [],
+      "importance": 2,
+      "summary": "Tập đoàn của tỷ phú Phạm Nhật Vượng đã điều chỉnh tổng mức đầu tư cho dự án Hạ Long Xanh lên 528.480 tỷ đồng, tăng hơn 71.800 tỷ.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-1db70ccd46836db241e0",
       "title": "Đất nông thôn giá khởi điểm hơn 335 triệu, trúng đấu giá gần 3,7 tỷ đồng",
