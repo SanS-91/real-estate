@@ -7,15 +7,6 @@
       "source_url": "https://onehousing.vn/phan-tich/du-an/can-ho-chung-cu-du-an-Vinhomes-Grand-Park.1012",
       "checks": [
         {
-          "run_id": "47541786504",
-          "checked_at": "2026-12-05T16:24:16.063785+00:00",
-          "status": "source-revised-published-month",
-          "period": "2026-12",
-          "signature": "74f63585ebddaa70c80714636e60669804bcd0b492e7263d3405fb9f73e29a53",
-          "http_status": 200,
-          "source_host": "onehousing.vn"
-        },
-        {
           "run_id": "47641160229",
           "checked_at": "2026-12-06T10:57:20.745151+00:00",
           "status": "source-revised-published-month",
@@ -111,6 +102,15 @@
           "status": "source-revised-published-month",
           "period": "2026-12",
           "signature": "943b176b0aa0582946d8684d8f583a5d3a5c8913381f247e87a4d867e2b0c633",
+          "http_status": 200,
+          "source_host": "onehousing.vn"
+        },
+        {
+          "run_id": "48906557159",
+          "checked_at": "2026-12-12T00:33:09.984001+00:00",
+          "status": "source-revised-published-month",
+          "period": "2026-12",
+          "signature": "422c49cef20d45961993fa8385445eef4b63e7219fee5839acae267a9c2ea904",
           "http_status": 200,
           "source_host": "onehousing.vn"
         }
@@ -123,15 +123,6 @@
       "source_url": "https://onehousing.vn/phan-tich/du-an/can-ho-chung-cu-du-an-Lumiere-Riverside.625",
       "checks": [
         {
-          "run_id": "47541786504",
-          "checked_at": "2026-12-05T16:24:16.063785+00:00",
-          "status": "existing-month-unchanged",
-          "period": "2026-12",
-          "signature": "44bd22a46875e2d3b846c02041000b1c0c06ae85ce1b67123e4423283cd8ce5f",
-          "http_status": 200,
-          "source_host": "onehousing.vn"
-        },
-        {
           "run_id": "47641160229",
           "checked_at": "2026-12-06T10:57:20.745151+00:00",
           "status": "existing-month-unchanged",
@@ -224,6 +215,15 @@
         {
           "run_id": "48850333527",
           "checked_at": "2026-12-11T18:43:10.691858+00:00",
+          "status": "existing-month-unchanged",
+          "period": "2026-12",
+          "signature": "44bd22a46875e2d3b846c02041000b1c0c06ae85ce1b67123e4423283cd8ce5f",
+          "http_status": 200,
+          "source_host": "onehousing.vn"
+        },
+        {
+          "run_id": "48906557159",
+          "checked_at": "2026-12-12T00:33:09.984001+00:00",
           "status": "existing-month-unchanged",
           "period": "2026-12",
           "signature": "44bd22a46875e2d3b846c02041000b1c0c06ae85ce1b67123e4423283cd8ce5f",
