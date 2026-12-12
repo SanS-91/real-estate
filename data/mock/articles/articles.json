@@ -1,9 +1,88 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261212T065143Z",
-  "generated_at": "2026-12-12T06:51:43.468755+00:00",
-  "record_count": 3055,
+  "build_id": "market-news-rss-20261212T085407Z",
+  "generated_at": "2026-12-12T08:54:07.044679+00:00",
+  "record_count": 3058,
   "data": [
+    {
+      "id": "article-market-rss-3b265fa6e02390982135",
+      "title": "Vingroup điều chỉnh tăng vốn dự án Hạ Long Xanh",
+      "url": "https://dantri.com.vn/bat-dong-san/vingroup-dieu-chinh-tang-von-du-an-ha-long-xanh-20261212145207907.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-12T07:56:19+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [
+        "vinhomes"
+      ],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Dự án Hạ Long Xanh tại Quảng Ninh được Vingroup điều chỉnh tổng mức đầu tư lên 528.480 tỷ đồng, tăng hơn 71.800 tỷ đồng so với mức công bố hồi tháng 10/2025.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-588eac3ca07f37becf37",
+      "title": "Giá vàng miếng SJC lên 136 triệu đồng/lượng, vẫn giảm 2 triệu đồng so với đỉnh tuần",
+      "url": "https://dantri.com.vn/kinh-doanh/gia-vang-mieng-sjc-len-136-trieu-dongluong-van-giam-2-trieu-dong-so-voi-dinh-tuan-20261212131410116.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-12T07:25:53+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Sáng 12/12, Công ty TNHH MTV Vàng bạc đá quý Sài Gòn (SJC) niêm yết giá vàng miếng ở mức 132-136 triệu đồng/lượng (mua vào - bán ra), tăng 700.000 đồng/lượng ở cả hai chiều so với chốt phiên liền trước.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-d27cf8a5e3b6dbe3562c",
+      "title": "Phó Thủ tướng Thường trực Phạm Gia Túc dự khởi công KCN Minh Hưng",
+      "url": "https://dantri.com.vn/thoi-su/pho-thu-tuong-thuong-truc-pham-gia-tuc-du-khoi-cong-kcn-minh-hung-20261212125308109.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-12T06:51:12+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Khu công nghiệp Minh Hưng có diện tích 484,6ha với tổng vốn đầu tư gần 2.000 tỷ đồng với định hướng phát triển theo mô hình đa ngành, tập trung thu hút các nhà đầu tư trong và ngoài nước.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-0043fd11839e87cbe24b",
       "title": "Khách ồ ạt trả mặt bằng lớn ở TPHCM, chủ nhà tung loạt ưu đãi",
