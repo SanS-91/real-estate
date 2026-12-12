@@ -1,9 +1,63 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261212T105325Z",
-  "generated_at": "2026-12-12T10:53:25.067292+00:00",
-  "record_count": 3061,
+  "build_id": "market-news-rss-20261212T125137Z",
+  "generated_at": "2026-12-12T12:51:37.412367+00:00",
+  "record_count": 3066,
   "data": [
+    {
+      "id": "article-market-rss-b776fec7716a3348ac03",
+      "title": "Tìm được nữ chủ nhân chiếc Rolex bị bỏ quên ở sân bay Tân Sơn Nhất",
+      "url": "https://dantri.com.vn/thoi-su/tim-duoc-nu-chu-nhan-chiec-rolex-bi-bo-quen-o-san-bay-tan-son-nhat-20261212180150263.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-12T11:15:32+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Phát hiện chiếc Rolex bị bỏ quên ở khu vực máy soi hành lý ở sân bay Tân Sơn Nhất, các cán bộ thuộc Đội Kiểm soát an ninh quốc nội 2 đã nhanh chóng tìm được chủ nhân và trao trả lại tài sản.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-4120b6ae48946b6a84c8",
+      "title": "Khách đi sân bay Đà Nẵng sẽ biết số phút chờ thủ tục",
+      "url": "https://vnexpress.net/khach-di-san-bay-da-nang-se-biet-so-phut-cho-thu-tuc-5155453.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-12T10:39:52+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Hành khách làm thủ tục tại nhà ga quốc tế T2 sẽ biết chính xác thời gian chờ xuất nhập cảnh qua màn hình AI và đánh giá chất lượng phục vụ của 14 đơn vị tại sân bay.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-95ec8acfda62c3990c46",
       "title": "Cà Mau cho thuê hơn 53,6 ha đất từng là dự án đóng tàu nghìn tỉ",
@@ -80,6 +134,81 @@
         "method": "official-rss",
         "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
         "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-75a6e0af110417c1c011",
+      "title": "Quảng Ngãi tính làm khu nghỉ dưỡng hơn 1.800 ha bên suối khoáng Thạch Bích",
+      "url": "https://vnexpress.net/quang-ngai-tinh-lam-khu-nghi-duong-hon-1-800-ha-ben-suoi-khoang-thach-bich-5155393.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-12T09:20:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Quảng Ngãi dự kiến kêu gọi doanh nghiệp đầu tư các dự án chăm sóc sức khỏe, nghỉ dưỡng, rộng gần 1.847 ha bên nguồn suối nước nóng Thạch Bích.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-643b483188026c1ad5fd",
+      "title": "VCRE nhận giải thưởng bất động sản Đông Nam Á",
+      "url": "https://vnexpress.net/vcre-nhan-giai-thuong-bat-dong-san-dong-nam-a-5154655.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-12T09:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "VCRE được Dot Property Southeast Asia Awards 2026 vinh danh “Nhà phát triển bất động sản botique hạng sang tốt nhất Đông Nam Á”, tối 11/12.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-1a3a8ece8e6d72952d26",
+      "title": "VCRE được vinh danh về phát triển bất động sản hàng hiệu",
+      "url": "https://vnexpress.net/vcre-duoc-vinh-danh-ve-phat-trien-bat-dong-san-hang-hieu-5154879.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-12T08:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Robb Report vinh danh VCRE trong lĩnh vực phát triển bất động sản hàng hiệu, ghi nhận năng lực hợp tác với các thương hiệu quốc tế qua những dự án như Nobu Danang và Hyatt Regency Phu Quoc.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
         "publication_date_from_feed": true
       }
     },
