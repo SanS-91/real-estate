@@ -1,9 +1,94 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261213T125135Z",
-  "generated_at": "2026-12-13T12:51:35.678950+00:00",
-  "record_count": 3093,
+  "build_id": "market-news-rss-20261213T133803Z",
+  "generated_at": "2026-12-13T13:38:03.571514+00:00",
+  "record_count": 3096,
   "data": [
+    {
+      "id": "article-market-rss-05da36bb857e0f8d3a77",
+      "title": "Nhiều cổ phiếu bất động sản 50-70% từ đỉnh, vẫn chịu sức ép lãi suất cao",
+      "url": "https://dantri.com.vn/kinh-doanh/nhieu-co-phieu-bat-dong-san-50-70-tu-dinh-van-chiu-suc-ep-lai-suat-cao-20261213194830451.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-13T13:20:05+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "supply"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Bất chấp nguồn cung bất động sản cải thiện và định giá cổ phiếu đã lùi về vùng hấp dẫn, thị trường vẫn đối mặt với áp lực lãi suất thả nổi neo cao. Lợi nhuận toàn ngành cũng lệch pha rõ rệt.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-054b11367bde6d342fc7",
+      "title": "Dàn xe tăng rời sân bay Gia Lâm sau khi Triển lãm Quốc phòng kết thúc",
+      "url": "https://dantri.com.vn/dt360/dan-xe-tang-roi-san-bay-gia-lam-sau-khi-trien-lam-quoc-phong-ket-thuc-20261213194000594.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-13T13:07:05+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Sau khi Triển lãm Quốc phòng quốc tế Việt Nam 2026 khép lại vào chiều 13/12, hàng loạt xe tăng, khí tài quân sự được các đơn vị thu hồi, vận chuyển về nơi đóng quân.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-6b61dbdb56272e4bb8fe",
+      "title": "Cầm 2 tỷ đồng, người trẻ TPHCM vẫn hoãn mua nhà vì lo lãi suất thả nổi",
+      "url": "https://dantri.com.vn/bat-dong-san/cam-2-ty-dong-nguoi-tre-tphcm-van-hoan-mua-nha-vi-lo-lai-suat-tha-noi-20261213181241128.htm",
+      "category": "market",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-13T12:35:17+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc",
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Lo ngại lãi suất thả nổi tiếp tục tăng, không ít người trẻ dù có sẵn tiền đối ứng vẫn gác kế hoạch vay mua nhà dịp cuối năm, chuyển sang thuê để chờ tín hiệu thị trường rõ ràng hơn.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-615b6e47ea90cf01509b",
       "title": "Những sức ép khiến lãi suất chưa thể giảm đồng loạt",
