@@ -1,9 +1,36 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261213T005344Z",
-  "generated_at": "2026-12-13T00:53:44.258511+00:00",
-  "record_count": 3072,
+  "build_id": "market-news-rss-20261213T025139Z",
+  "generated_at": "2026-12-13T02:51:39.931904+00:00",
+  "record_count": 3076,
   "data": [
+    {
+      "id": "article-market-rss-34dd756da38f9fe745ff",
+      "title": "Tìm được chủ mới cho 3.790 căn hộ tái định cư ở Thủ Thiêm",
+      "url": "https://dantri.com.vn/bat-dong-san/tim-duoc-chu-moi-cho-3790-can-ho-tai-dinh-cu-o-thu-thiem-20261212231556141.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-13T01:06:31+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Sau 4 lần đấu giá bất thành, 3.790 căn hộ tái định cư tại Thủ Thiêm (TPHCM) đã có người trúng đấu giá với mức giá hơn 18.313 tỷ đồng, khép lại hành trình kéo dài từ năm 2017.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-9a265a48e0984b4af46d",
       "title": "Giá vàng hôm nay 13.12.2026: Đi xuống khiến người mua lỗ đến 7 triệu sau một tuần",
@@ -26,6 +53,36 @@
         "method": "official-rss",
         "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
         "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-46a7e25fa0d770ede0ec",
+      "title": "Đồng Nai sắp có thêm 2 khu đô thị hiện đại gần sân bay Long Thành",
+      "url": "https://dantri.com.vn/thoi-su/dong-nai-sap-co-them-2-khu-do-thi-hien-dai-gan-san-bay-long-thanh-20261212170240901.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-13T00:37:23+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "dong-nai"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Hai dự án đô thị với hơn 476.200 tỷ đồng được kỳ vọng góp phần hiện thực hóa định hướng phát triển Đồng Nai theo mô hình đô thị sân bay kết hợp với đô thị ven sông.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
         "publication_date_from_feed": true
       }
     },
@@ -85,6 +142,33 @@
       }
     },
     {
+      "id": "article-market-rss-6229893c88694d6da2cd",
+      "title": "Cuộc đua xây tháp trăm tầng tại Hà Nội",
+      "url": "https://vnexpress.net/cuoc-dua-xay-thap-tram-tang-tai-ha-noi-5155402.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-12T23:05:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Sau hơn một thập kỷ kể từ khi Landmark 72 hoàn thành, Hà Nội tiếp tục cuộc đua phát triển siêu tháp, với loạt dự án cao hơn trăm tầng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
       "id": "article-market-rss-d5b587a0732ba43a47c4",
       "title": "Lương thợ xây tới 39 triệu đồng/tháng, công nhân dư dả mua xe, sắm Tết",
       "url": "https://dantri.com.vn/bat-dong-san/luong-tho-xay-toi-39-trieu-dongthang-cong-nhan-du-da-mua-xe-sam-tet-20261212200044915.htm",
@@ -108,6 +192,31 @@
         "method": "official-rss",
         "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
         "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-8c50ac61db8c761f52dd",
+      "title": "Biệt thự nghỉ dưỡng có mái nhà mô phỏng hình dãy núi",
+      "url": "https://vnexpress.net/biet-thu-nghi-duong-co-mai-nha-mo-phong-hinh-day-nui-5155466.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-12T17:06:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Lấy cảm hứng từ những dãy núi bao quanh, kiến trúc sư thiết kế mái nhà có đường viền gấp khúc, tạo bóng đổ hình bậc thang thay đổi theo thời điểm trong ngày.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
         "publication_date_from_feed": true
       }
     },
