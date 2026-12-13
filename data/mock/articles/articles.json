@@ -1,9 +1,143 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261212T145601Z",
-  "generated_at": "2026-12-12T14:56:01.057200+00:00",
-  "record_count": 3067,
+  "build_id": "market-news-rss-20261213T005344Z",
+  "generated_at": "2026-12-13T00:53:44.258511+00:00",
+  "record_count": 3072,
   "data": [
+    {
+      "id": "article-market-rss-9a265a48e0984b4af46d",
+      "title": "Giá vàng hôm nay 13.12.2026: Đi xuống khiến người mua lỗ đến 7 triệu sau một tuần",
+      "url": "https://thanhnien.vn/gia-vang-hom-nay-13122026-di-xuong-khien-nguoi-mua-lo-den-7-trieu-sau-mot-tuan-185261213065354912.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-13T00:39:00+00:00",
+      "source_id": "thanhnien-banking",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Giá vàng trong nước ghi nhận một tuần sụt giảm và cộng thêm chênh lệch mua - bán khiến người mua lỗ nặng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-b77315020868e0c5b6cb",
+      "title": "Yếu tố phía sau khiến giá vàng không tăng như kỳ vọng",
+      "url": "https://dantri.com.vn/kinh-doanh/yeu-to-phia-sau-khien-gia-vang-khong-tang-nhu-ky-vong-20261213064706693.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-13T00:07:35+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Dù bất ổn địa chính trị và giá dầu leo thang, giá vàng lại không tăng vọt như số đông kỳ vọng. Giới chuyên môn chỉ ra những biến số then chốt đang âm thầm quyết định đường đi của kim loại quý.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-5123819bad9a3ea43225",
+      "title": "TPHCM dự kiến khởi công 7 dự án hơn 246.000 tỷ đồng vào ngày 31/12",
+      "url": "https://dantri.com.vn/thoi-su/tphcm-du-kien-khoi-cong-7-du-an-hon-246000-ty-dong-vao-ngay-3112-20261212171010800.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-12T23:33:00+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - UBND TPHCM giao các đơn vị khẩn trương hoàn thiện thủ tục để khởi công 7 dự án trọng điểm vào cuối năm, trong đó có 2 tuyến metro với tổng mức đầu tư 220.000 tỷ đồng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-d5b587a0732ba43a47c4",
+      "title": "Lương thợ xây tới 39 triệu đồng/tháng, công nhân dư dả mua xe, sắm Tết",
+      "url": "https://dantri.com.vn/bat-dong-san/luong-tho-xay-toi-39-trieu-dongthang-cong-nhan-du-da-mua-xe-sam-tet-20261212200044915.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-12T23:00:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Thu nhập 14-39 triệu đồng/tháng kèm bao ăn ở, đóng bảo hiểm đang giúp nhiều thợ xây tại các công trường ở TPHCM đón Tết đủ đầy nhờ tay nghề và kỷ luật.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-248cc47a765438d4da05",
+      "title": "Lộ diện thiết kế cầu vượt “Hành trình vươn tầm” ở cửa ngõ Quy Nhơn",
+      "url": "https://dantri.com.vn/thoi-su/lo-dien-thiet-ke-cau-vuot-hanh-trinh-vuon-tam-o-cua-ngo-quy-nhon-20261212203544964.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-12T15:02:45+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Phương án kiến trúc “Hành trình vươn tầm” với cầu vượt một chiều, rộng 9m, vừa đoạt giải Nhất cuộc thi tuyển thiết kế nút giao ngã 5 Đống Đa - Hoa Lư (Gia Lai), tổng vốn đầu tư 900 tỷ đồng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-6fb71ce5b96cb92209bd",
       "title": "TPHCM chấm điểm làm sạch dữ liệu nhà đất 2026, công bố bản đồ quy hoạch",
