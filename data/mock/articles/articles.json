@@ -1,9 +1,165 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261213T025139Z",
-  "generated_at": "2026-12-13T02:51:39.931904+00:00",
-  "record_count": 3076,
+  "build_id": "market-news-rss-20261213T045325Z",
+  "generated_at": "2026-12-13T04:53:25.752503+00:00",
+  "record_count": 3082,
   "data": [
+    {
+      "id": "article-market-rss-fbf64e30333715c56e7c",
+      "title": "Cuối năm, gửi tiết kiệm 1 tỷ đồng ở ngân hàng nào lãi suất cao nhất?",
+      "url": "https://dantri.com.vn/kinh-doanh/cuoi-nam-gui-tiet-kiem-1-ty-dong-o-ngan-hang-nao-lai-suat-cao-nhat-20261213110017467.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-13T04:18:18+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Giai đoạn cuối năm, đi kèm với các chương trình ưu đãi, một vài ngân hàng vẫn chi trả lãi tiền gửi thực tế trên 9%/năm. Ở nhóm tiền gửi đặc biệt, lãi suất huy động có thể lên tới 10%/năm.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-ddd0ffd05f0d4ed631c9",
+      "title": "Bất ngờ với giá vàng nhẫn PNJ, rẻ hơn 5 triệu đồng so với thị trường chung",
+      "url": "https://dantri.com.vn/kinh-doanh/bat-ngo-voi-gia-vang-nhan-pnj-re-hon-5-trieu-dong-so-voi-thi-truong-chung-20261213103213177.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-13T03:52:50+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Giá vàng tại thương hiệu PNJ gần đây có sự chênh lệch khá lớn với mặt bằng chung. Có thời điểm, chênh lệch giá vàng nhẫn PNJ rẻ hơn 6,5 triệu đồng/lượng so với thương hiệu khác.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-2f231b9555757768274e",
+      "title": "Bên trong 3 cao ốc “nằm im lìm” nhiều năm ở Nha Trang",
+      "url": "https://dantri.com.vn/bat-dong-san/ben-trong-3-cao-oc-nam-im-lim-nhieu-nam-o-nha-trang-20261212174154065.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-13T03:39:31+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Ven biển Nha Trang (tỉnh Khánh Hòa) có 3 tòa cao ốc 38 tầng đã xây xong phần thô nhưng dừng thi công nhiều năm, xung quanh cỏ cây mọc um tùm, cảnh quan hoang hóa.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-59849af251578e971826",
+      "title": "Xử phạt 2 tài xế ô tô chạy kiểu \"rùa bò\" trên cao tốc Nội Bài - Lào Cai",
+      "url": "https://dantri.com.vn/thoi-su/xu-phat-2-tai-xe-o-to-chay-kieu-rua-bo-tren-cao-toc-noi-bai-lao-cai-20261213103148150.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-13T03:33:59+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Hai tài xế ô tô có hành vi chạy kiểu \"rùa bò\" trên cao tốc Nội Bài - Lào Cai vừa bị lực lượng CSGT xác minh, xử phạt.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-998ae1fe2560e0d398ae",
+      "title": "Chuyển động mới tại siêu dự án hơn 1,2 triệu tỷ đồng của Vingroup",
+      "url": "https://dantri.com.vn/bat-dong-san/chuyen-dong-moi-tai-sieu-du-an-hon-12-trieu-ty-dong-cua-vingroup-20261213080919945.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-13T01:46:39+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [
+        "vinhomes"
+      ],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Điều chỉnh tại siêu dự án hơn 1,2 triệu tỷ đồng của Vingroup, Hà Nội sắp có tháp Trump Tower cao 86 tầng, vốn gần 1 tỷ USD là những tin nóng bất động sản tuần qua.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-a29389b300ccf1994cb2",
+      "title": "Xu hướng thảm trải sàn phòng ngủ năm 2027 thay thế sàn gỗ",
+      "url": "https://dantri.com.vn/bat-dong-san/xu-huong-tham-trai-san-phong-ngu-nam-2027-thay-the-san-go-20261212164627366.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-13T01:38:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Thay vì sàn gỗ hay sàn nhựa quen thuộc, thảm trải sàn đang trở lại phòng ngủ với diện mạo mới mẻ, mang đến sự ấm áp tuyệt đối và nâng tầm thẩm mỹ cho tổ ấm của bạn.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-34dd756da38f9fe745ff",
       "title": "Tìm được chủ mới cho 3.790 căn hộ tái định cư ở Thủ Thiêm",
