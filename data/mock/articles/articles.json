@@ -1,13 +1,99 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261213T133803Z",
-  "generated_at": "2026-12-13T13:38:03.571514+00:00",
-  "record_count": 3096,
+  "build_id": "market-news-rss-20261213T145138Z",
+  "generated_at": "2026-12-13T14:51:38.041636+00:00",
+  "record_count": 3100,
   "data": [
+    {
+      "id": "article-market-rss-48e73f49f85eec1c83d5",
+      "title": "Hoàn thành 2,4km Vành đai 3 TPHCM qua nút giao Tân Vạn",
+      "url": "https://dantri.com.vn/thoi-su/hoan-thanh-24km-vanh-dai-3-tphcm-qua-nut-giao-tan-van-20261213212515836.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-13T14:35:15+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Đoạn cao tốc Vành đai 3 qua nút giao Tân Vạn (phường Đông Hòa, TPHCM) đã cơ bản thi công xong. Chủ đầu tư đề nghị Hội đồng Kiểm tra Nhà nước kiểm tra nghiệm thu công trình.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-58f5e32b24fc32de692d",
+      "title": "Động thái mới của Vietnam Airlines, Vietjet về tiến độ sân bay Long Thành",
+      "url": "https://dantri.com.vn/thoi-su/dong-thai-moi-cua-vietnam-airlines-vietjet-ve-tien-do-san-bay-long-thanh-20261213201933890.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-13T14:31:08+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Vietnam Airlines, Vietjet đề nghị lùi tiến độ loạt công trình tại sân bay Long Thành, đồng thời nêu khả năng khai thác thương mại sân bay này trong năm 2027.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-05da36bb857e0f8d3a77",
       "title": "Nhiều cổ phiếu bất động sản 50-70% từ đỉnh, vẫn chịu sức ép lãi suất cao",
       "url": "https://dantri.com.vn/kinh-doanh/nhieu-co-phieu-bat-dong-san-50-70-tu-dinh-van-chiu-suc-ep-lai-suat-cao-20261213194830451.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-13T13:20:05+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "supply"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Bất chấp nguồn cung bất động sản cải thiện và định giá cổ phiếu đã lùi về vùng hấp dẫn, thị trường vẫn đối mặt với áp lực lãi suất thả nổi neo cao. Lợi nhuận toàn ngành cũng lệch pha rõ rệt.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-00e51c0ba05250058c97",
+      "title": "Nhiều cổ phiếu bất động sản giảm 50-70% từ đỉnh, vẫn chịu sức ép lãi suất cao",
+      "url": "https://dantri.com.vn/kinh-doanh/nhieu-co-phieu-bat-dong-san-giam-50-70-tu-dinh-van-chiu-suc-ep-lai-suat-cao-20261213194830451.htm",
       "category": "market",
       "module_ids": [
         "market",
@@ -58,6 +144,31 @@
         "method": "official-rss",
         "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
         "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-166b2c0c18290bb01cb2",
+      "title": "Ngân hàng của bầu Hiển xây trụ sở trên đất vàng gần Hồ Gươm",
+      "url": "https://vnexpress.net/ngan-hang-cua-bau-hien-xay-tru-so-tren-dat-vang-gan-ho-guom-5155674.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-13T13:00:56+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Ngày 13/12, Ngân hàng SHB đã bắt đầu xây dựng trụ sở chính tại 31-33-35 Lý Thường Kiệt, cách Hồ Gươm chưa đến 500 m.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
         "publication_date_from_feed": true
       }
     },
