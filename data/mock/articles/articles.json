@@ -1,9 +1,36 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261213T045325Z",
-  "generated_at": "2026-12-13T04:53:25.752503+00:00",
-  "record_count": 3082,
+  "build_id": "market-news-rss-20261213T065320Z",
+  "generated_at": "2026-12-13T06:53:20.554903+00:00",
+  "record_count": 3083,
   "data": [
+    {
+      "id": "article-market-rss-14836233824176498dfe",
+      "title": "Xác minh tài xế điều khiển ô tô vượt qua barie đường sắt",
+      "url": "https://dantri.com.vn/thoi-su/xac-minh-tai-xe-dieu-khien-o-to-vuot-qua-barie-duong-sat-20261213121824626.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-13T06:03:19+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Dù barie đường sắt đã hạ xuống để tàu đi qua nhưng tài xế ô tô biển vàng vẫn điều khiển phương tiện vượt qua. Lực lượng Cảnh sát giao thông Công an thành phố Đà Nẵng đang xác minh sự việc.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-fbf64e30333715c56e7c",
       "title": "Cuối năm, gửi tiết kiệm 1 tỷ đồng ở ngân hàng nào lãi suất cao nhất?",
