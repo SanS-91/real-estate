@@ -1,9 +1,88 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261213T105142Z",
-  "generated_at": "2026-12-13T10:51:42.453241+00:00",
-  "record_count": 3090,
+  "build_id": "market-news-rss-20261213T125135Z",
+  "generated_at": "2026-12-13T12:51:35.678950+00:00",
+  "record_count": 3093,
   "data": [
+    {
+      "id": "article-market-rss-615b6e47ea90cf01509b",
+      "title": "Những sức ép khiến lãi suất chưa thể giảm đồng loạt",
+      "url": "https://dantri.com.vn/kinh-doanh/nhung-suc-ep-khien-lai-suat-chua-the-giam-dong-loat-20261213150054273.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-13T11:58:30+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Sau khi Fed tăng lãi suất, việc hạ nhiệt mặt bằng lãi suất huy động trong nước lúc này phụ thuộc vào sự cải thiện của thanh khoản, thông qua tăng giải ngân đầu tư công, huy động vốn quốc tế...",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-eef160730e4c71159418",
+      "title": "Sân bay Liên Khương tăng 72 chuyến trong tháng Festival Hoa Đà Lạt",
+      "url": "https://dantri.com.vn/thoi-su/san-bay-lien-khuong-tang-72-chuyen-trong-thang-festival-hoa-da-lat-20261213184435097.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-13T11:50:07+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Trong tháng diễn ra Festival Hoa Đà Lạt, Cảng hàng không quốc tế Liên Khương tăng 72 chuyến, phục vụ người dân, du khách.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-0f05a23ff564af5aad1a",
+      "title": "Xe đầu kéo bốc cháy trên cao tốc Đà Nẵng - Quảng Ngãi",
+      "url": "https://dantri.com.vn/thoi-su/xe-dau-keo-boc-chay-tren-cao-toc-da-nang-quang-ngai-20261213170846395.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-13T10:38:17+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Xe đầu kéo lưu thông trên cao tốc Đà Nẵng - Quảng Ngãi, đoạn qua xã Bình Sơn (Quảng Ngãi) bốc cháy ngùn ngụt. Tài xế và phụ xe may mắn thoát nạn, chiếc xe hư hỏng hoàn toàn.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-35bc639822fb4544e124",
       "title": "Giấc ngủ - nền tảng của sức khỏe và chất lượng sống",
