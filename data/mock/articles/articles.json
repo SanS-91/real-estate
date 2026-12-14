@@ -1,9 +1,177 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261214T065141Z",
-  "generated_at": "2026-12-14T06:51:41.832759+00:00",
-  "record_count": 3131,
+  "build_id": "market-news-rss-20261214T085139Z",
+  "generated_at": "2026-12-14T08:51:39.963780+00:00",
+  "record_count": 3137,
   "data": [
+    {
+      "id": "article-market-rss-767a4a0e5e59215d064c",
+      "title": "Hiện trạng đường dưới nút giao nghìn tỷ ở Nha Trang sau nhiều lần lỡ hẹn",
+      "url": "https://dantri.com.vn/thoi-su/hien-trang-duong-duoi-nut-giao-nghin-ty-o-nha-trang-sau-nhieu-lan-lo-hen-20261214143221295.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-14T08:12:19+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Sau nhiều lần hứa hẹn, Tập đoàn Phúc Sơn đã triển khai thi công đường gom dưới cầu vượt Ngọc Hội (Khánh Hòa). Tuy nhiên, nhiều hạng mục tại công trình vẫn chưa hoàn thành theo cam kết.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-043843f3c1fd75b4e653",
+      "title": "VIB iDepo Pace: Tiết kiệm gửi góp từ 1 triệu đồng, lãi suất đến 8,5%/năm",
+      "url": "https://thanhnien.vn/vib-idepo-pace-tiet-kiem-gui-gop-tu-1-trieu-dong-lai-suat-den-85-nam-18526121415142819.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-14T08:05:00+00:00",
+      "source_id": "thanhnien-banking",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Với số tiền mở sổ từ 1 triệu đồng, góp thêm từ 100.000 đồng mỗi lần, lãi suất lên tới 8,5%/năm - sản phẩm tiền gửi iDepo Pace trên ứng dụng ngân hàng số MyVIB mang đến cho người trẻ giải pháp tích lũy theo nhịp cá nhân, biến những khoản tiền nhỏ thành kế hoạch tích lũy dài hạn, đồng thời duy trì sự ",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-c2bc0dd2d61dbfd2bf0f",
+      "title": "SGI Capital: Một bộ phận nhà đầu tư phải bán cổ phiếu để trả nợ vay mua nhà",
+      "url": "https://dantri.com.vn/kinh-doanh/sgi-capital-mot-bo-phan-nha-dau-tu-phai-ban-co-phieu-de-tra-no-vay-mua-nha-20261214140101278.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "legal",
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-14T08:02:15+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "pricing",
+        "sales"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Giá nhà giảm, giao dịch chậm và lãi suất vay thả nổi neo ở mức 13-15%/năm khiến nhiều người vay mua nhà không bán được tài sản để trả nợ. Theo SGI Capital, một phần trong số đó đã phải bán cổ phiếu để có tiền mặt.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-33e5e19180ba0f3137de",
+      "title": "Đồng Nai bổ sung hệ thống biển báo chỉ hướng đến sân bay Long Thành",
+      "url": "https://dantri.com.vn/thoi-su/dong-nai-bo-sung-he-thong-bien-bao-chi-huong-den-san-bay-long-thanh-20261214142029072.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-14T08:01:21+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "dong-nai"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Sở Xây dựng TP Đồng nai vừa yêu cầu chủ đầu tư các tuyến đường trục chính triển khai lắp đặt bổ sung hệ thống biển báo chỉ hướng sân bay Long Thành.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-f16b227b6f9d090994ef",
+      "title": "Quảng Ngãi quy hoạch hai phân khu du lịch hơn 2.750 ha tại Măng Đen",
+      "url": "https://vnexpress.net/quang-ngai-quy-hoach-hai-phan-khu-du-lich-hon-2-750-ha-tai-mang-den-5155952.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-14T07:35:04+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "Hai phân khu MC1 và H2+PE1 được tỉnh Quảng Ngãi định hướng phát triển trung tâm du lịch, nghỉ dưỡng và đô thị sinh thái, với tổng phạm vi nghiên cứu hơn 2.753 ha.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-e4f6f4e42149768e5d58",
+      "title": "Rita Võ sắp khởi công 205 căn hộ cao cấp tại TP HCM",
+      "url": "https://vnexpress.net/rita-vo-sap-khoi-cong-205-can-ho-cao-cap-tai-tp-hcm-5155967.html",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-14T07:15:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Rita Võ Plaza tọa lạc trên đường Nguyễn Văn Cừ, phường Chợ Quán, có quy mô hơn 3.600 m2, gồm 26 tầng nổi, 4 tầng hầm và 205 căn hộ cao cấp.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-9b6a6eec11ce24bd067f",
       "title": "Vành đai 4 TPHCM qua Tây Ninh sau 2 tháng khởi động vẫn chưa thi công",
