@@ -1,9 +1,145 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261214T125144Z",
-  "generated_at": "2026-12-14T12:51:44.349214+00:00",
-  "record_count": 3149,
+  "build_id": "market-news-rss-20261214T145151Z",
+  "generated_at": "2026-12-14T14:51:51.713508+00:00",
+  "record_count": 3154,
   "data": [
+    {
+      "id": "article-market-rss-074dce3f9fde91f6df5d",
+      "title": "Vành đai 1 đoạn Hoàng Cầu - Voi Phục lại trượt tiến độ",
+      "url": "https://dantri.com.vn/thoi-su/vanh-dai-1-doan-hoang-cau-voi-phuc-lai-truot-tien-do-20261214210248393.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-14T14:21:52+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Sở Xây dựng Hà Nội đề xuất UBND thành phố điều chỉnh thời gian thực hiện dự án Vành đai 1, đoạn Hoàng Cầu - Voi Phục đến hết quý I/2027. Trước đó, dự án này đã nhiều lần điều chỉnh tiến độ.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-c5d6744542a9b324302a",
+      "title": "Chủ đầu tư dự án du lịch 1.500 tỷ đồng ở Phú Quốc xin dừng hoạt động",
+      "url": "https://dantri.com.vn/thoi-su/chu-dau-tu-du-an-du-lich-1500-ty-dong-o-phu-quoc-xin-dung-hoat-dong-20261214195303910.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-14T13:11:27+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Theo đánh giá của Ban Quản lý Khu kinh tế Phú Quốc, việc doanh nghiệp tự quyết định chấm dứt hoạt động dự án là phù hợp với quy định của Luật Đầu tư năm 2025.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-fd31035e7beba5ca7d1e",
+      "title": "Xác minh vụ ôtô vượt chắn đường sắt ở Đà Nẵng",
+      "url": "https://vnexpress.net/xac-minh-vu-oto-vuot-chan-duong-sat-o-da-nang-5156118.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-14T13:01:57+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Cảnh sát xác định hệ thống cảnh báo tại đường ngang nơi tài xế ôtô vượt chắn ở xã Núi Thành gặp sự cố, cần chắn hạ suốt 8 phút dù không có tàu chạy qua.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-dde61e35c0e4c1864b5d",
+      "title": "Rào chắn ngã sáu Dân Chủ từ 19/12 để xây ga Metro số 2 TPHCM",
+      "url": "https://dantri.com.vn/thoi-su/rao-chan-nga-sau-dan-chu-tu-1912-de-xay-ga-metro-so-2-tphcm-20261214194205075.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-14T12:59:31+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Từ ngày 19/12, nút giao ngã sáu Dân Chủ (TPHCM) được rào chắn để thi công ga ngầm thuộc tuyến Metro số 2. Bốn đoạn đường xung quanh được chuyển sang lưu thông một chiều.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-2092ca20904b7ed9c19d",
+      "title": "Tối 14/12, giá vàng thế giới giảm, chuyên gia nhận định đang tạo đáy quanh 3.500 USD",
+      "url": "https://dantri.com.vn/kinh-doanh/toi-1412-gia-vang-the-gioi-giam-chuyen-gia-nhan-dinh-dang-tao-day-quanh-3500-usd-20261214192608893.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-14T12:46:38+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "pricing"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Trước áp lực tăng lãi suất từ Fed và đà phục hồi của đồng USD, giá vàng thế giới liên tục suy yếu nhưng được dự báo sắp tìm thấy điểm tựa vững chắc tại vùng 3.500 USD/ounce.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-b4c153b24ce7812aea2f",
       "title": "Hưng Lộc Phát cất nóc dự án The Peak Garden",
