@@ -1,9 +1,140 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261214T005144Z",
-  "generated_at": "2026-12-14T00:51:44.822466+00:00",
-  "record_count": 3109,
+  "build_id": "market-news-rss-20261214T025142Z",
+  "generated_at": "2026-12-14T02:51:42.910511+00:00",
+  "record_count": 3114,
   "data": [
+    {
+      "id": "article-market-rss-367a8bdb70a674ce6d88",
+      "title": "Hai cao tốc tăng kết nối trung tâm TP HCM cho The Gió Riverside",
+      "url": "https://vnexpress.net/hai-cao-toc-tang-ket-noi-trung-tam-tp-hcm-cho-the-gio-riverside-5155679.html",
+      "category": "market",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-14T02:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Đoạn Vành Đai 3 trên cao cùng nút giao Tân Vạn (phường Đông Hòa, Dĩ An cũ) chuẩn bị thông xe, mở lộ trình di chuyển mới từ The Gió Riverside đến Thủ Thiêm trong khoảng 20 phút.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-823aad8991a53e9d64c0",
+      "title": "Giá vàng hôm nay 14.12.2026: Thị trường ảm đạm ngay mùa cao điểm",
+      "url": "https://thanhnien.vn/gia-vang-hom-nay-14122026-thi-truong-am-dam-ngay-mua-cao-diem-185261214084400376.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-14T01:55:00+00:00",
+      "source_id": "thanhnien-banking",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Chênh lệch giữa giá mua và bán vàng miếng SJC rút ngắn còn 2,5 - 4 triệu đồng mỗi lượng thay vì trên 5 triệu đồng trước đó. Thị trường vàng trong nước khá trầm lắng vào dịp cao điểm cuối năm, thời điểm lẽ ra nhu cầu vàng cưới, tích trữ... tăng cao.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-c9cfcbfeb062e107de26",
+      "title": "Giá USD hôm nay 14.12.2026: Tỷ giá trung tâm lần đầu vượt 25.700 đồng",
+      "url": "https://thanhnien.vn/gia-usd-hom-nay-14122026-ty-gia-trung-tam-lan-dau-vuot-25700-dong-185261214083559742.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-14T01:45:00+00:00",
+      "source_id": "thanhnien-banking",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Giá USD trong các ngân hàng thương mại đi xuống hoặc đứng yên dù tỷ giá trung tâm tăng vọt.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-fc0be03d043a33e6aa9c",
+      "title": "Loạt tòa nhà văn phòng ven trung tâm TPHCM bỏ trống, chủ hạ giá tìm khách",
+      "url": "https://dantri.com.vn/bat-dong-san/loat-toa-nha-van-phong-ven-trung-tam-tphcm-bo-trong-chu-ha-gia-tim-khach-20261214081715598.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-14T01:29:41+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Cuối năm 2026, nhiều tòa nhà văn phòng tư nhân tại khu vực ven trung tâm TPHCM bỏ trống nguyên căn dù chủ nhà hạ giá hàng chục triệu đồng và miễn phí giữ xe.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-992151e854c146788509",
+      "title": "3 loại cây cảnh mini giá mềm hút khách trang trí mùa Giáng sinh",
+      "url": "https://dantri.com.vn/bat-dong-san/3-loai-cay-canh-mini-gia-mem-hut-khach-trang-tri-mua-giang-sinh-20261212230745413.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-14T01:25:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Thay vì chỉ chọn cây thông Noel truyền thống, nhiều sản phẩm cây xanh nhỏ gọn, giá mềm trở thành lựa chọn phù hợp cho căn hộ, bàn làm việc và cửa hàng kinh doanh mùa Giáng Sinh.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-39c37889c4acf5abaae0",
       "title": "Vàng SJC về 136 triệu đồng/lượng, thị trường chờ nhịp tăng sau cú bán tháo",
