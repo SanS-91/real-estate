@@ -1,9 +1,219 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261213T145138Z",
-  "generated_at": "2026-12-13T14:51:38.041636+00:00",
-  "record_count": 3100,
+  "build_id": "market-news-rss-20261214T005144Z",
+  "generated_at": "2026-12-14T00:51:44.822466+00:00",
+  "record_count": 3109,
   "data": [
+    {
+      "id": "article-market-rss-39c37889c4acf5abaae0",
+      "title": "Vàng SJC về 136 triệu đồng/lượng, thị trường chờ nhịp tăng sau cú bán tháo",
+      "url": "https://dantri.com.vn/kinh-doanh/vang-sjc-ve-136-trieu-dongluong-thi-truong-cho-nhip-tang-sau-cu-ban-thao-20261213231623116.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-13T23:20:33+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Sau một tuần biến động mạnh theo đà lao dốc của giá vàng thế giới trước sức ép lãi suất từ Fed, vàng miếng SJC lùi về mốc 136 triệu đồng/lượng nhưng được kỳ vọng sớm hồi phục.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-cbed5b621bca2e94f08f",
+      "title": "Hiện trạng 3 trạm dừng nghỉ trên 2 dự án cao tốc sắp tăng phí",
+      "url": "https://dantri.com.vn/thoi-su/hien-trang-3-tram-dung-nghi-tren-2-du-an-cao-toc-sap-tang-phi-20261212112855118.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-13T23:02:00+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal",
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Trên 2 dự án cao tốc Nha Trang - Cam Lâm và Cam Lâm - Vĩnh Hảo (tỉnh Khánh Hòa) có 3 trạm dừng nghỉ, trong đó một trạm cơ bản sắp hoàn thiện, 2 trạm theo quy hoạch đang được xây dựng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-28d3b6e0cd4609a6b4f0",
+      "title": "Làn sóng xây tháp trăm tầng có làm nóng bất động sản Hà Nội?",
+      "url": "https://vnexpress.net/lan-song-xay-thap-tram-tang-co-lam-nong-bat-dong-san-ha-noi-5155639.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-13T22:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Làn sóng xây siêu tháp có thể tạo ra hiệu ứng tăng nhiệt cục bộ, nhưng không đồng nghĩa thị trường địa ốc Hà Nội bước vào một chu kỳ tăng giá mới, theo chuyên gia.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-bc332c063db37e721c93",
+      "title": "Chuyên gia dự báo giá vàng có thể tăng tuần này",
+      "url": "https://vnexpress.net/chuyen-gia-du-bao-gia-vang-co-the-tang-tuan-nay-5155630.html",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-13T21:02:21+00:00",
+      "source_id": "vnexpress-economy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Sau đà bán tháo tuần trước, giá vàng dự kiến phục hồi tuần này nhờ việc lợi suất trái phiếu giảm, giá dầu đi xuống và tốc độ tăng lãi suất sẽ chậm lại, theo chuyên gia.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/kinh-doanh.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-c4e80678bd5f22db43d2",
+      "title": "Căn penthouse dung hòa hai gu thẩm mỹ đối lập của vợ chồng",
+      "url": "https://vnexpress.net/can-penthouse-dung-hoa-hai-gu-tham-my-doi-lap-cua-vo-chong-5155672.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-13T19:50:42+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Chồng thích màu đen, vợ chuộng tông sáng, nhóm thiết kế sử dụng sắc gỗ ấm và ánh sáng gián tiếp để kết nối các mảng màu tương phản trong căn penthouse.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-24e35a6b9d7ed380bc52",
+      "title": "Triển vọng giá vàng năm 2027: Hé lộ kịch bản phục hồi sau đợt giảm sâu",
+      "url": "https://dantri.com.vn/kinh-doanh/trien-vong-gia-vang-nam-2027-he-lo-kich-ban-phuc-hoi-sau-dot-giam-sau-20261213221039650.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-13T15:57:02+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Sau cú lao dốc hơn 36% từ đỉnh lịch sử, giá vàng đang đứng trước ngã rẽ lớn bước vào năm 2027, với nhiều kịch bản trái chiều giữa rủi ro ghìm giá và kỳ vọng phục hồi.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-92d3159194c5ce529007",
+      "title": "Làm gãy cần chắn đường sắt, tài xế xe tải bị phạt 22,5 triệu đồng",
+      "url": "https://dantri.com.vn/thoi-su/lam-gay-can-chan-duong-sat-tai-xe-xe-tai-bi-phat-225-trieu-dong-20261213223832269.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-13T15:50:14+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Nam tài xế điều khiển xe tải vượt đường ngang và đâm gãy cần chắn đường sắt. CSGT Hà Nội đã xác minh, xử phạt tài xế vi phạm.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-f75a5f26747fc06b392d",
+      "title": "Nợ vay của 14 doanh nghiệp bất động sản đầu ngành tăng nhanh",
+      "url": "https://dantri.com.vn/kinh-doanh/no-vay-cua-14-doanh-nghiep-bat-dong-san-dau-nganh-tang-nhanh-20261213221625845.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-13T15:46:04+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Dư nợ vay của 14 doanh nghiệp bất động sản nhà ở niêm yết tăng 37,1% sau 9 tháng, trong đó một \"ông lớn\" chiếm 84% mức tăng. Trong khi đó, lãi suất trái phiếu phát hành mới lên 11-12,5%/năm.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-48e73f49f85eec1c83d5",
       "title": "Hoàn thành 2,4km Vành đai 3 TPHCM qua nút giao Tân Vạn",
@@ -56,6 +266,33 @@
       "source_verification": {
         "method": "official-rss",
         "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-bd1d493c3bf83abe23c9",
+      "title": "Điểm tên xã có nhiều dự án chậm triển khai bị thu hồi ở Hà Nội",
+      "url": "https://dantri.com.vn/bat-dong-san/diem-ten-xa-co-nhieu-du-an-cham-trien-khai-bi-thu-hoi-o-ha-noi-20261213204958787.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-13T14:23:05+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Danh sách 32 dự án chậm triển khai tại Hà Nội phần lớn thuộc lĩnh vực đô thị, nhà ở, du lịch sinh thái và thương mại.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
         "publisher_host": "dantri.com.vn",
         "publication_date_from_feed": true
       }
