@@ -1,9 +1,195 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261214T085139Z",
-  "generated_at": "2026-12-14T08:51:39.963780+00:00",
-  "record_count": 3137,
+  "build_id": "market-news-rss-20261214T105140Z",
+  "generated_at": "2026-12-14T10:51:40.106524+00:00",
+  "record_count": 3144,
   "data": [
+    {
+      "id": "article-market-rss-912f14c3d4013a217c6c",
+      "title": "Tập đoàn Trump muốn thúc đẩy dự án Tháp Trump tại Hà Nội",
+      "url": "https://vnexpress.net/tap-doan-trump-muon-thuc-day-du-an-thap-trump-tai-ha-noi-5156057.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-14T09:40:22+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Ông Eric Trump cho biết tập đoàn sẽ phối hợp với các đối tác Việt Nam thúc đẩy dự án Trump International Hưng Yên và Tháp Trump tại Hà Nội.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-910f273f7ee947c9de89",
+      "title": "Đề xuất hơn 20.500 tỷ đồng giải quyết thiếu đất, nước vùng dân tộc thiểu số",
+      "url": "https://dantri.com.vn/bat-dong-san/de-xuat-hon-20500-ty-dong-giai-quyet-thieu-dat-nuoc-vung-dan-toc-thieu-so-20261214154525912.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-14T09:15:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Các địa phương đề xuất hơn 20.500 tỷ đồng hỗ trợ đất ở, đất sản xuất và nước sinh hoạt cho đồng bào dân tộc thiểu số trong 5 năm tới.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-31d7eafce91745e0640a",
+      "title": "TPHCM dự kiến chi hơn 12.100 tỷ đồng hỗ trợ doanh nghiệp di dời khỏi KCN",
+      "url": "https://dantri.com.vn/bat-dong-san/tphcm-du-kien-chi-hon-12100-ty-dong-ho-tro-doanh-nghiep-di-doi-khoi-kcn-20261214160114590.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-14T09:06:42+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Nhằm thúc đẩy chuyển đổi khu chế xuất, khu công nghiệp sang khu chức năng mới, TPHCM dự kiến chi 12.149 tỷ đồng trong 10 năm (2027-2037) hỗ trợ doanh nghiệp di dời.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-e0c64b08703ce9d4881d",
+      "title": "Ngân hàng dẫn đầu phát hành trái phiếu tháng 11, lãi suất bình quân 9,2%/năm",
+      "url": "https://dantri.com.vn/kinh-doanh/ngan-hang-dan-dau-phat-hanh-trai-phieu-thang-11-lai-suat-binh-quan-92nam-20261214153415660.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-14T09:03:37+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Ngân hàng tiếp tục là nhóm phát hành trái phiếu lớn nhất tháng 11, chiếm 59% tổng giá trị phát hành mới, với lãi suất bình quân 9,2%/năm.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-23285fadff3f4ecfbc8f",
+      "title": "SetiaBecamex trao sổ hồng dự án Valley of Dreams và EcoHome 2",
+      "url": "https://vnexpress.net/setiabecamex-trao-so-hong-du-an-valley-of-dreams-va-ecohome-2-5154656.html",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "legal"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-14T09:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "SetiaBecamex trao chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất cho khách hàng tại Valley of Dreams và EcoHome 2 thuộc đô thị EcoLakes Mỹ Phước, ngày 13/12.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-f311d4e8ef7e6b704882",
+      "title": "Giá vàng trong nước, quốc tế cùng giảm",
+      "url": "https://dantri.com.vn/kinh-doanh/gia-vang-trong-nuoc-quoc-te-cung-giam-20261214153503016.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-14T08:50:18+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Sau khi đi ngang vào đầu ngày, giá vàng miếng SJC giảm 500.000 đồng/lượng trong phiên chiều 14/12. Cùng thời điểm, giá vàng thế giới giảm 40 USD/ounce.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-23d9fae5f982e64eb367",
+      "title": "Sức mua căn hộ, nhà phố phía Nam vẫn yếu",
+      "url": "https://vnexpress.net/suc-mua-can-ho-nha-pho-phia-nam-van-yeu-5155913.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-14T08:16:49+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "sales"
+      ],
+      "importance": 2,
+      "summary": "Thị trường TP HCM và vùng phụ cận có gần 12.000 căn hộ sơ cấp nhưng chỉ tiêu thụ 766 căn, tương đương 6% trong tháng 11, còn nhà phố, biệt thự ghi nhận 3% giao dịch.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-767a4a0e5e59215d064c",
       "title": "Hiện trạng đường dưới nút giao nghìn tỷ ở Nha Trang sau nhiều lần lỡ hẹn",
