@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T17:36:19.837475+00:00",
-  "record_count": 174,
+  "generated_at": "2026-12-14T19:10:06.432288+00:00",
+  "record_count": 176,
   "production_write": true,
   "repository_publish": true,
   "frontend_publish": false,
-  "source_run_id": "20261213T173612Z",
+  "source_run_id": "20261214T190957Z",
   "data": [
     {
       "indicator_id": "bank-funding-growth-ytd",
@@ -2240,6 +2240,35 @@
       "promotion_run_id": "20261213T173612Z"
     },
     {
+      "period": "2026-12-15",
+      "period_type": "day",
+      "data_date": "2026-12-15",
+      "unit": "vnd-per-tael",
+      "source_id": "baonghean-gold",
+      "source_url": "https://baonghean.vn/gia-vang-hom-nay/gia-vang-sjc",
+      "published_at": "2026-12-15T01:52:00+07:00",
+      "fetched_at": "2026-12-14T19:10:01.469920+00:00",
+      "evidence_status": "corroborated",
+      "methodology_note": "Báo Nghệ An live SJC tracker aggregating public dealer quotes. Trusted-media fallback evidence; not a substitute for direct SJC verification.",
+      "indicator_id": "sjc-gold-buy",
+      "value": 131500000.0,
+      "id": "653eb7a55113d91cbf78",
+      "source_indicator_id": "sjc-gold-bar-buy",
+      "source_record_id": "653eb7a55113d91cbf78",
+      "corroboration_source_ids": [
+        "baonghean-gold",
+        "vietnamnet-gold"
+      ],
+      "corroboration_observation_ids": [
+        "653eb7a55113d91cbf78",
+        "5642852f6880c33cd0ac"
+      ],
+      "corroboration_reason": "2 independent fallback sources agree for latest period 2026-12-15 within tolerance 500000.0.",
+      "observation_status": "final",
+      "promoted_at": "2026-12-14T19:10:06.432288+00:00",
+      "promotion_run_id": "20261214T190957Z"
+    },
+    {
       "period": "2026-10-05",
       "period_type": "day",
       "data_date": "2026-10-05",
@@ -4185,6 +4214,35 @@
       "promotion_run_id": "20261213T173612Z"
     },
     {
+      "period": "2026-12-15",
+      "period_type": "day",
+      "data_date": "2026-12-15",
+      "unit": "vnd-per-tael",
+      "source_id": "baonghean-gold",
+      "source_url": "https://baonghean.vn/gia-vang-hom-nay/gia-vang-sjc",
+      "published_at": "2026-12-15T01:52:00+07:00",
+      "fetched_at": "2026-12-14T19:10:01.469920+00:00",
+      "evidence_status": "corroborated",
+      "methodology_note": "Báo Nghệ An live SJC tracker aggregating public dealer quotes. Trusted-media fallback evidence; not a substitute for direct SJC verification.",
+      "indicator_id": "sjc-gold-sell",
+      "value": 135500000.0,
+      "id": "a0c851468e11aa7ed556",
+      "source_indicator_id": "sjc-gold-bar-sell",
+      "source_record_id": "a0c851468e11aa7ed556",
+      "corroboration_source_ids": [
+        "baonghean-gold",
+        "vietnamnet-gold"
+      ],
+      "corroboration_observation_ids": [
+        "a0c851468e11aa7ed556",
+        "d4defecfe3022f43824e"
+      ],
+      "corroboration_reason": "2 independent fallback sources agree for latest period 2026-12-15 within tolerance 500000.0.",
+      "observation_status": "final",
+      "promoted_at": "2026-12-14T19:10:06.432288+00:00",
+      "promotion_run_id": "20261214T190957Z"
+    },
+    {
       "indicator_id": "usd-vnd-central-rate",
       "period": "2026-10-05",
       "period_type": "day",
@@ -4969,8 +5027,8 @@
       "promotion_run_id": "20261203T034526Z"
     }
   ],
-  "repository_published_at": "2026-12-13T17:36:47.936668+00:00",
-  "repository_source_run_number": 395,
-  "repository_source_run_database_id": "49141432742",
+  "repository_published_at": "2026-12-14T19:10:27.690262+00:00",
+  "repository_source_run_number": 400,
+  "repository_source_run_database_id": "49369021928",
   "repository_persistence_mode": "controlled-daily-auto-persistence-v1"
 }
