@@ -1,9 +1,257 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261214T025142Z",
-  "generated_at": "2026-12-14T02:51:42.910511+00:00",
-  "record_count": 3114,
+  "build_id": "market-news-rss-20261214T045141Z",
+  "generated_at": "2026-12-14T04:51:41.209572+00:00",
+  "record_count": 3123,
   "data": [
+    {
+      "id": "article-market-rss-10b39097853946ef55cc",
+      "title": "Quy hoạch loạt tuyến đường sắt kết nối sân bay Gia Bình",
+      "url": "https://dantri.com.vn/bat-dong-san/quy-hoach-loat-tuyen-duong-sat-ket-noi-san-bay-gia-binh-20261214103632749.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-14T04:04:17+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal",
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Mạng lưới đường sắt kết nối sân bay Gia Bình được đề xuất gồm các tuyến đô thị, đường sắt tốc độ cao và vận tải hàng hóa, trải rộng qua Hà Nội, Bắc Ninh, Hưng Yên và Hải Phòng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-5b3c3ec2641b1d109586",
+      "title": "CSGT hướng dẫn tài xế cách ra, vào đường cao tốc an toàn",
+      "url": "https://dantri.com.vn/thoi-su/csgt-huong-dan-tai-xe-cach-ra-vao-duong-cao-toc-an-toan-20261213220453273.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-14T04:00:00+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Theo Cục CSGT, khi chuẩn bị nhập làn vào đường cao tốc, các tài xế cần quan sát hướng đi, các phương tiện đi phía trước, phía sau, xác định khoảng trống đủ an toàn rồi mới nhập làn.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-fd60577b88ff9aed1f66",
+      "title": "Công nghệ mapping biến cung đường Palm City thành 'dòng sông ánh sáng'",
+      "url": "https://vnexpress.net/cong-nghe-mapping-bien-cung-duong-palm-city-thanh-dong-song-anh-sang-5155625.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-14T03:30:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Công nghệ trình chiếu biến lối đi 500 m2 tại Palm City thành \"dòng sông ánh sáng\", hình ảnh cá chép, sóng nước, hoa sen như chuyển động theo từng bước chân, tối 12/12.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-43620adab6d05696ad05",
+      "title": "TPHCM dự kiến khánh thành dự án chống ngập 10.000 tỷ đồng ngày 26/12",
+      "url": "https://dantri.com.vn/thoi-su/tphcm-du-kien-khanh-thanh-du-an-chong-ngap-10000-ty-dong-ngay-2612-20261214095200389.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-14T03:06:26+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - TPHCM dự kiến tổ chức lễ khánh thành dự án chống ngập 10.000 tỷ đồng vào ngày 26/12. Thành phố yêu cầu đẩy nhanh công tác nghiệm thu, bàn giao và hoàn tất các thủ tục để đưa công trình vào sử dụng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-87827e1442e059834c6c",
+      "title": "Kangaroo đẩy mạnh đầu tư công nghệ cùng chuyên gia Nhật Bản",
+      "url": "https://vnexpress.net/kangaroo-day-manh-dau-tu-cong-nghe-cung-chuyen-gia-nhat-ban-5155828.html",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-14T03:00:00+00:00",
+      "source_id": "vnexpress-economy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "pricing"
+      ],
+      "importance": 2,
+      "summary": "Kangaroo tăng cường hợp tác các chuyên gia Nhật Bản, phát triển hệ sinh thái sản phẩm chăm sóc sức khỏe thông minh, mở rộng cơ hội kinh doanh cho hệ thống nhà phân phối.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/kinh-doanh.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-402e55d046ef7a3c659c",
+      "title": "Không gian 'sống chậm, kết nối nhanh' tại đô thị đảo Elyse Island",
+      "url": "https://vnexpress.net/khong-gian-song-cham-ket-noi-nhanh-tai-do-thi-dao-elyse-island-5155678.html",
+      "category": "market",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-14T03:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [
+        "elyse-island"
+      ],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Đô thị đảo 45 ha mang đến trải nghiệm \"sống chậm\" nhờ vị trí tách biệt, chú trọng mảng xanh, tiện ích nghỉ dưỡng, đồng thời kết nối nhanh với TP HCM, sân bay Long Thành.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-6cc8239fe821a5001aff",
+      "title": "Thực hư cảnh ô tô, xe máy bất chấp barie đường sắt ở Đà Nẵng",
+      "url": "https://dantri.com.vn/dt360/thuc-hu-canh-o-to-xe-may-bat-chap-barie-duong-sat-o-da-nang-20261214094859909.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-14T02:58:42+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Clip ô tô và nhiều xe máy lách barie đường sắt ở Đà Nẵng gây chú ý. Đáng nói, thời điểm này không có tàu chạy qua do hệ thống gác chắn bị kích hoạt nhầm.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-26e004fad2cd83b4aef4",
+      "title": "“Tái thiết cuộc sống cho người dân khi Nhà nước thu hồi đất”",
+      "url": "https://dantri.com.vn/thoi-su/tai-thiet-cuoc-song-cho-nguoi-dan-khi-nha-nuoc-thu-hoi-dat-20261214091152085.htm",
+      "category": "legal",
+      "module_ids": [
+        "legal"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-14T02:42:19+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Bộ Nông nghiệp và Môi trường cho biết Luật Đất đai mới thể hiện rõ chủ trương chuyển mạnh từ tư duy “bồi thường tài sản bị thu hồi” sang “tái thiết cuộc sống cho người dân khi Nhà nước thu hồi đất”.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-1af0917254c9ddabd486",
+      "title": "Khó cho vay vì lãi suất cao, nhân viên ngân hàng chạy chỉ tiêu bán chéo sản phẩm",
+      "url": "https://vnexpress.net/kho-cho-vay-vi-lai-suat-cao-nhan-vien-ngan-hang-chay-chi-tieu-ban-cheo-san-pham-5154790.html",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-14T02:03:38+00:00",
+      "source_id": "vnexpress-economy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Vay mua nhà, xe ảm đạm vì lãi suất cao, nhân viên tín dụng cá nhân tìm cách xoay xở chạy KPI bằng mở tài khoản hộ kinh doanh, thẻ tín dụng và bảo hiểm.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/kinh-doanh.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-367a8bdb70a674ce6d88",
       "title": "Hai cao tốc tăng kết nối trung tâm TP HCM cho The Gió Riverside",
