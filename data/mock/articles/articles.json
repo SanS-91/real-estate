@@ -1,9 +1,89 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261215T021306Z",
-  "generated_at": "2026-12-15T02:13:06.496020+00:00",
-  "record_count": 3165,
+  "build_id": "market-news-rss-20261215T025135Z",
+  "generated_at": "2026-12-15T02:51:35.749794+00:00",
+  "record_count": 3168,
   "data": [
+    {
+      "id": "article-market-rss-dd5fde6f4efe679aa9c6",
+      "title": "Masterise Group tiếp nối năng lực thực thi với dấu ấn mới tại miền Trung",
+      "url": "https://thanhnien.vn/masterise-group-tiep-noi-nang-luc-thuc-thi-voi-dau-an-moi-tai-mien-trung-185261215092152947.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-15T02:05:00+00:00",
+      "source_id": "thanhnien-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [
+        "masterise"
+      ],
+      "tags": [],
+      "importance": 2,
+      "summary": "Trong bối cảnh người mua ngày càng quan tâm đến chiều sâu trải nghiệm và chuẩn mực an cư, mỗi dự án được bàn giao trở thành một phép thử thực tế đối với năng lực hiện thực hóa cam kết của nhà phát triển.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-3ac3cf858125fb8ac3e7",
+      "title": "Meygroup ra mắt Căn nhà mơ ước tại Phú Quốc",
+      "url": "https://dantri.com.vn/bat-dong-san/meygroup-ra-mat-can-nha-mo-uoc-tai-phu-quoc-20261215085316666.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-15T02:01:40+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "supply",
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Với hơn 186.000 tỷ đồng đầu tư vào hạ tầng, Phú Quốc đang đón vận hội mới trước thềm APEC 2027. Cùng các dự án tỷ USD đang triển khai, Meygroup ra mắt Căn nhà mơ ước tại Meyhomes Capital Phú Quốc, hướng đến nhu cầu an cư lâu dài trên đảo Ngọc.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-1cac03a804a04a07b8bf",
+      "title": "IFC Hanoi: Từ tiêu chuẩn ESG đến không gian làm việc lấy con người làm trung tâm",
+      "url": "https://dantri.com.vn/bat-dong-san/ifc-hanoi-tu-tieu-chuan-esg-den-khong-gian-lam-viec-lay-con-nguoi-lam-trung-tam-20261215084402718.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-15T02:00:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Giữa bối cảnh sức khỏe và trải nghiệm làm việc của nhân sự ngày càng được quan tâm, IFC Hanoi phát triển theo mô hình lấy con người làm trung tâm.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-2fd06022107527231625",
       "title": "Giá vàng hôm nay 15.12.2026: PNJ mua vào với giá thấp",
