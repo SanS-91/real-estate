@@ -1,9 +1,141 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261215T025135Z",
-  "generated_at": "2026-12-15T02:51:35.749794+00:00",
-  "record_count": 3168,
+  "build_id": "market-news-rss-20261215T045148Z",
+  "generated_at": "2026-12-15T04:51:48.436764+00:00",
+  "record_count": 3173,
   "data": [
+    {
+      "id": "article-market-rss-c26b1a625cb537fe1930",
+      "title": "Loạt cao tốc kết nối sân bay quốc tế Gia Bình",
+      "url": "https://dantri.com.vn/thoi-su/loat-cao-toc-ket-noi-san-bay-quoc-te-gia-binh-20261215111003545.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-15T04:22:27+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal",
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Cùng với tuyến đường kết nối sân bay Gia Bình với trung tâm Hà Nội, hàng loạt tuyến cao tốc đi Bắc Ninh, Hưng Yên, Hải Phòng và Quảng Ninh đang được quy hoạch, chuẩn bị đầu tư.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-0e474c95a018c91b42f5",
+      "title": "UOA Parc Tower nhận giải thiết kế nội thất văn phòng châu Á",
+      "url": "https://vnexpress.net/uoa-parc-tower-nhan-giai-thiet-ke-noi-that-van-phong-chau-a-5156288.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-15T04:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Dự án văn phòng hạng A UOA Parc Tower của United Overseas Australia (UOA) tại TP HCM thắng giải Thiết kế nội thất văn phòng xuất sắc châu Á tại PropertyGuru Asia Property Awards 2026.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-d5f3b0db9d7cd0e0c532",
+      "title": "Sơn tường hay dán giấy giúp bạn tân trang nhà nhanh hơn?",
+      "url": "https://dantri.com.vn/bat-dong-san/son-tuong-hay-dan-giay-giup-ban-tan-trang-nha-nhanh-hon-20261214082925091.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-15T03:35:53+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Nhiều gia đình băn khoăn nên sơn lại tường hay dán giấy để tiết kiệm thời gian dọn nhà. Câu trả lời từ các chuyên gia nội thất sẽ khiến bạn bất ngờ.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-dc05dff4d644cc08f845",
+      "title": "Đảo Hoàng Gia Vũ Yên mở phố ẩm thực mới, tặng voucher 1,8 triệu đồng/tháng",
+      "url": "https://dantri.com.vn/bat-dong-san/dao-hoang-gia-vu-yen-mo-pho-am-thuc-moi-tang-voucher-18-trieu-dongthang-20261215095242871.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-15T03:01:48+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Vui phố ẩm thực 365 tại Đảo Hoàng Gia với hơn 100 cửa hàng, chuỗi sự kiện mùa lễ hội và voucher miễn phí trị giá 1,8 triệu đồng/tháng, mang đến thêm lựa chọn khám phá ẩm thực cuối tuần cho các gia đình, nhóm bạn tại Hải Phòng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-cbc5f5f3edae14c1d5ce",
+      "title": "Giá vàng giảm 35% từ đỉnh, người mua vàng SJC lỗ hơn 60 triệu đồng",
+      "url": "https://dantri.com.vn/kinh-doanh/gia-vang-giam-35-tu-dinh-nguoi-mua-vang-sjc-lo-hon-60-trieu-dong-20261215081455350.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-15T02:55:22+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Tính từ đỉnh tháng 1 đến nay, giá vàng thế giới đã bốc hơi gần 35%, khiến người mua vàng trong nước từ đỉnh đang tạm lỗ gần 60 triệu đồng/lượng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-dd5fde6f4efe679aa9c6",
       "title": "Masterise Group tiếp nối năng lực thực thi với dấu ấn mới tại miền Trung",
