@@ -1,9 +1,145 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261215T045148Z",
-  "generated_at": "2026-12-15T04:51:48.436764+00:00",
-  "record_count": 3173,
+  "build_id": "market-news-rss-20261215T065140Z",
+  "generated_at": "2026-12-15T06:51:40.636160+00:00",
+  "record_count": 3178,
   "data": [
+    {
+      "id": "article-market-rss-0b99ef46b002fc99e88a",
+      "title": "Đồng Nai tăng cường quản lý chọn thầu, thực hiện hợp đồng dự án",
+      "url": "https://dantri.com.vn/thoi-su/dong-nai-tang-cuong-quan-ly-chon-thau-thuc-hien-hop-dong-du-an-20261215105459349.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-15T06:06:53+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "dong-nai"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Chủ tịch UBND TP Đồng Nai yêu cầu các chủ đầu tư thực hiện nghiêm các quy định về đấu thầu; chủ động nhận diện, phòng ngừa các hành vi thông thầu, gian lận, dàn xếp kết quả lựa chọn nhà thầu.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-6d0943e1de65312f3ecd",
+      "title": "Những điểm nghẽn cần gỡ của thị trường địa ốc",
+      "url": "https://vnexpress.net/nhung-diem-nghen-can-go-cua-thi-truong-dia-oc-5155930.html",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-15T05:46:10+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "supply"
+      ],
+      "importance": 2,
+      "summary": "Nguồn cung nhà ở tiếp tục tăng, nhưng mặt bằng giá, cùng lãi suất neo cao ảnh hưởng đến khả năng mua nhà, kìm đà phục hồi của thị trường địa ốc năm nay.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-ff1595d5312893444de8",
+      "title": "8 tuyến đường sắt kết nối sân bay Gia Bình",
+      "url": "https://vnexpress.net/8-tuyen-duong-sat-ket-noi-san-bay-gia-binh-5156282.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-15T05:40:16+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Sân bay quốc tế Gia Bình dự kiến được kết nối với Hà Nội, Hưng Yên, Hải Phòng, Quảng Ninh và mạng lưới đường sắt quốc gia thông qua 8 tuyến.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-153607a53cfcada12f65",
+      "title": "Giá vàng giảm sâu khi USD lên cao nhất 20 tháng, chờ dữ liệu mới",
+      "url": "https://dantri.com.vn/kinh-doanh/gia-vang-giam-sau-khi-usd-len-cao-nhat-20-thang-cho-du-lieu-moi-20261215104902703.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-15T04:55:44+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Đồng USD vọt lên mức cao nhất hơn 20 tháng cùng kỳ vọng Mỹ tăng lãi suất đã đẩy giá vàng giảm gần 2% ngay trước giờ công bố chỉ số giá sản xuất (PPI).",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-74bcec28c2278cd7fa7a",
+      "title": "Hệ sinh thái xây dựng của tỷ phú Phạm Nhật Vượng có 250.000 công nhân",
+      "url": "https://dantri.com.vn/bat-dong-san/he-sinh-thai-xay-dung-cua-ty-phu-pham-nhat-vuong-co-250000-cong-nhan-20261215103019895.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-15T04:27:06+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [
+        "vinhomes"
+      ],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Hệ sinh thái Vingroup của tỷ phú Phạm Nhật Vượng có khoảng 460.000 nhân sự tính đến tháng 11, tăng gấp đôi so với cuối năm 2025. Riêng lĩnh vực xây dựng có khoảng 250.000 công nhân lành nghề.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-c26b1a625cb537fe1930",
       "title": "Loạt cao tốc kết nối sân bay quốc tế Gia Bình",
