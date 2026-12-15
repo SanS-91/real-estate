@@ -1,9 +1,88 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261215T005140Z",
-  "generated_at": "2026-12-15T00:51:40.276180+00:00",
-  "record_count": 3162,
+  "build_id": "market-news-rss-20261215T021306Z",
+  "generated_at": "2026-12-15T02:13:06.496020+00:00",
+  "record_count": 3165,
   "data": [
+    {
+      "id": "article-market-rss-2fd06022107527231625",
+      "title": "Giá vàng hôm nay 15.12.2026: PNJ mua vào với giá thấp",
+      "url": "https://thanhnien.vn/gia-vang-hom-nay-15122026-pnj-mua-vao-voi-gia-thap-185261215084605384.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-15T01:57:00+00:00",
+      "source_id": "thanhnien-banking",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Giá vàng trong nước giảm, riêng giá Công ty PNJ mua vào vàng nhẫn ở mức thấp hơn các công ty khác khoảng 4 triệu đồng/lượng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-c339bdc6bbbbcfdb7c7a",
+      "title": "Từ chờ tăng giá đến tạo dòng tiền: Góc nhìn mới trong đầu tư bất động sản",
+      "url": "https://dantri.com.vn/bat-dong-san/tu-cho-tang-gia-den-tao-dong-tien-goc-nhin-moi-trong-dau-tu-bat-dong-san-20261215074556361.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-15T01:00:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Trong bối cảnh các kênh tài chính có nhiều biến động, bên cạnh kỳ vọng tăng giá trong ngắn hạn, giới đầu tư ngày càng quan tâm tới những tài sản vừa đáp ứng nhu cầu sử dụng, tạo dòng tiền và duy trì khả năng khai thác qua nhiều chu kỳ.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-821b301872aa4935e2dd",
+      "title": "Tập đoàn Sovico đề xuất thiết kế ga Metro số 4 TPHCM theo hình cánh chim, áo dài",
+      "url": "https://dantri.com.vn/thoi-su/tap-doan-sovico-de-xuat-thiet-ke-ga-metro-so-4-tphcm-theo-hinh-canh-chim-ao-dai-20261214201948318.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-15T01:00:00+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Phương án kiến trúc 31 nhà ga Metro số 4 (Đông Thạnh - Hiệp Phước) do Tập đoàn Sovico đề xuất dùng một ngôn ngữ thống nhất, phân hóa theo 3 khu vực Bắc - trung tâm - Nam của TPHCM.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-6801e57e90342e55489f",
       "title": "\"Đất vàng\" ven biển Đà Nẵng cỏ mọc um tùm, phường cắm 5 bảng thông báo",
