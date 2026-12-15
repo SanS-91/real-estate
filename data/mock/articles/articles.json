@@ -1,9 +1,172 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261215T105146Z",
-  "generated_at": "2026-12-15T10:51:46.538922+00:00",
-  "record_count": 3194,
+  "build_id": "market-news-rss-20261215T125139Z",
+  "generated_at": "2026-12-15T12:51:39.979238+00:00",
+  "record_count": 3200,
   "data": [
+    {
+      "id": "article-market-rss-1dc5b32e3ad0a2096006",
+      "title": "Cà Mau cho thuê 31 khu đất công, giá thấp nhất từ 1.529 đồng/m2",
+      "url": "https://dantri.com.vn/bat-dong-san/ca-mau-cho-thue-31-khu-dat-cong-gia-thap-nhat-tu-1529-dongm2-20261215155525548.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-15T11:30:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Cà Mau thông tin cho thuê 31 khu đất do Trung tâm Phát triển quỹ đất tỉnh quản lý, với giá thuê từ hơn 1.500 đồng đến trên 680.000 đồng/m2/năm.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-e7c230cbaf0fe3544e5e",
+      "title": "Lùi thời điểm tăng phí trên ba tuyến cao tốc",
+      "url": "https://vnexpress.net/lui-thoi-diem-tang-phi-tren-ba-tuyen-cao-toc-5156438.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-15T11:05:05+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Ba tuyến cao tốc Hà Nội - Hải Phòng, Pháp Vân - Cầu Giẽ và Cam Lâm - Vĩnh Hảo sẽ chưa tăng phí nhằm giảm áp lực chi phí đi lại và vận chuyển hàng hóa cho người dân và doanh nghiệp.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-6870e1a30b9d786ae2f8",
+      "title": "Áp chuẩn sạc xe điện từ 15/12: Chung cư TPHCM mỗi nơi xoay xở mỗi kiểu",
+      "url": "https://dantri.com.vn/kinh-doanh/ap-chuan-sac-xe-dien-tu-1512-chung-cu-tphcm-moi-noi-xoay-xo-moi-kieu-20261215150453906.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-15T11:03:28+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Quy chuẩn kỹ thuật về khu vực đỗ, sạc xe điện tại chung cư có hiệu lực từ ngày 15/12. Một số tòa nhà đã đầu tư trạm sạc bài bản, nhiều nơi vẫn loay hoay với mặt bằng, nguồn điện và yêu cầu PCCC.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-93767b6a91c76c0e5102",
+      "title": "Chi phí đất làm giảm lợi thế thu hút dự án công nghệ của TP HCM",
+      "url": "https://vnexpress.net/chi-phi-dat-lam-giam-loi-the-thu-hut-du-an-cong-nghe-cua-tp-hcm-5156456.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-15T10:52:17+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Chi phí đất đai tăng, quỹ đất sạch hạn chế và giá thuê khó dự báo được đánh giá đang tạo thêm áp lực cho TP HCM trong cuộc cạnh tranh thu hút dự án công nghệ cao.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-7a5077d3a2181ffca810",
+      "title": "Đề nghị khẩn trương ban hành các nghị định hướng dẫn luật Đất đai",
+      "url": "https://thanhnien.vn/de-nghi-khan-truong-ban-hanh-cac-nghi-dinh-huong-dan-luat-dat-dai-185261215171206199.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "legal"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-15T10:52:00+00:00",
+      "source_id": "thanhnien-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "Hiệp hội Bất động sản TP.HCM (HoREA) vừa có văn bản gửi Ủy ban Thường vụ Quốc hội, Thủ tướng Chính phủ, Bộ Nông nghiệp và Môi trường, Bộ Tài chính kiến nghị khẩn trương xây dựng, ban hành các nghị định quy định chi tiết và hướng dẫn thi hành luật Đất đai sửa đổi, nhằm sớm đưa các chính sách mới vào ",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-ef2f78ec29cd8bbe0457",
+      "title": "Đà Nẵng đón 13 dự án hơn 136.000 tỷ đồng, Thaco tính làm tổ hợp 4,8 tỷ USD",
+      "url": "https://dantri.com.vn/kinh-doanh/da-nang-don-13-du-an-hon-136000-ty-dong-thaco-tinh-lam-to-hop-48-ty-usd-20261215133738453.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-15T10:36:00+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Thành phố Đà Nẵng đồng thời trao biên bản ghi nhớ hợp tác cho 7 dự án khác, với tổng vốn đầu tư dự kiến gần 265.000 tỷ đồng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-6f9c0a559c2120b93474",
       "title": "Đồng Nai phát triển logistics gắn với khai thác lợi thế sân bay Long Thành",
