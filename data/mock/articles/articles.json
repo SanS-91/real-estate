@@ -1,9 +1,88 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261215T145141Z",
-  "generated_at": "2026-12-15T14:51:41.493982+00:00",
-  "record_count": 3202,
+  "build_id": "market-news-rss-20261215T215207Z",
+  "generated_at": "2026-12-15T21:52:07.776655+00:00",
+  "record_count": 3205,
   "data": [
+    {
+      "id": "article-market-rss-1486b56e0408947a3e06",
+      "title": "Làn sóng tăng lãi suất trên toàn cầu",
+      "url": "https://vnexpress.net/lan-song-tang-lai-suat-tren-toan-cau-5156350.html",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-15T17:10:00+00:00",
+      "source_id": "vnexpress-economy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "4 năm sau đợt thắt chặt hậu Covid-19, hàng loạt quốc gia năm nay lại bước vào chu kỳ nâng lãi mới để ghìm lạm phát.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/kinh-doanh.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-db9a80c59a360a4366ba",
+      "title": "Chính phủ xem xét, ban hành nghị định về kinh doanh xăng dầu trong tháng 12",
+      "url": "https://dantri.com.vn/kinh-doanh/chinh-phu-xem-xet-ban-hanh-nghi-dinh-ve-kinh-doanh-xang-dau-trong-thang-12-20261215221514548.htm",
+      "category": "legal",
+      "module_ids": [
+        "legal"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-15T16:02:40+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "supply"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Phó Thủ tướng Thường trực Phạm Gia Túc yêu cầu việc sửa đổi cơ chế kinh doanh xăng dầu không được dẫn đến thiếu hụt, đứt gãy nguồn cung, đồng thời phải có công cụ điều tiết giá khi cần thiết.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-ff83f33b527c2097657e",
+      "title": "Không bằng vẫn lái xe trên cao tốc, tài xế và chủ bị phạt 113 triệu đồng",
+      "url": "https://dantri.com.vn/thoi-su/khong-bang-van-lai-xe-tren-cao-toc-tai-xe-va-chu-bi-phat-113-trieu-dong-20261215210819231.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-15T14:44:30+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Kiểm tra xe khách trên cao tốc Nha Trang - Cam Lâm (Khánh Hòa) cảnh sát giao thông phát hiện phương tiện mắc nhiều lỗi. Sau đó, lực lượng chức năng đã xử phạt tài xế và doanh nghiệp 113 triệu đồng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-84e817989c52ffc85209",
       "title": "Người TPHCM trải nghiệm sớm không gian sống bên rừng, kế biển với chuỗi sự kiện “Feel the Beach”",
