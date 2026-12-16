@@ -1,9 +1,117 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261216T085145Z",
-  "generated_at": "2026-12-16T08:51:45.054427+00:00",
-  "record_count": 3236,
+  "build_id": "market-news-rss-20261216T105139Z",
+  "generated_at": "2026-12-16T10:51:39.436451+00:00",
+  "record_count": 3240,
   "data": [
+    {
+      "id": "article-market-rss-645fb5086fb85188e7f6",
+      "title": "Thu nội địa vượt dự toán hơn 1.600 tỉ đồng, Cà Mau tuyên dương người nộp thuế",
+      "url": "https://thanhnien.vn/thu-noi-dia-vuot-du-toan-hon-1600-ti-dong-ca-mau-tuyen-duong-nguoi-nop-thue-185261216164609685.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-16T10:51:00+00:00",
+      "source_id": "thanhnien-policy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Cà Mau trao 135 lượt bằng khen, giấy khen cho các tập thể, cá nhân chấp hành tốt pháp luật thuế năm 2025. Tổng thu nội địa của tỉnh trong năm đạt hơn 11.689 tỉ đồng, vượt 16% dự toán.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/chinh-sach-phat-trien.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-749e50ab90ac4e84d04d",
+      "title": "Một xã tại Lâm Đồng phê duyệt sai chi phí đầu tư công gần 1 tỷ đồng",
+      "url": "https://dantri.com.vn/thoi-su/mot-xa-tai-lam-dong-phe-duyet-sai-chi-phi-dau-tu-cong-gan-1-ty-dong-20261216164631693.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-16T10:05:06+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Thanh tra tỉnh Lâm Đồng phát hiện hàng loạt tồn tại, sai phạm trong quản lý đất đai, trật tự xây dựng và đầu tư công tại xã Hòa Thắng, trong đó có việc phê duyệt sai chi phí gần 1 tỷ đồng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-0476a7c5ed26818bf785",
+      "title": "Kiểm tra tại chợ Bình Điền, công an phát hiện 7 người dương tính ma túy",
+      "url": "https://dantri.com.vn/thoi-su/kiem-tra-tai-cho-binh-dien-cong-an-phat-hien-7-nguoi-duong-tinh-ma-tuy-20261216153041997.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-16T08:43:29+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Công an phường Bình Đông (TPHCM) phối hợp với các đơn vị liên quan kiểm tra, xét nghiệm ma túy đối với 699 người tại chợ đầu mối Bình Điền, qua đó phát hiện 7 trường hợp có kết quả dương tính.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-01a54e2f2386254f357d",
+      "title": "Nam Long bàn giao phân khu Izumi Canaria",
+      "url": "https://vnexpress.net/nam-long-ban-giao-phan-khu-izumi-canaria-5156816.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-16T08:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "dong-nai"
+      ],
+      "project_ids": [
+        "izumi-city"
+      ],
+      "developer_ids": [
+        "nam-long"
+      ],
+      "tags": [],
+      "importance": 2,
+      "summary": "Phân khu Izumi Canaria tại đô thị tích hợp Izumi City (TP Đồng Nai) bắt đầu bàn giao nhà cho cư dân từ đầu tháng 12/2026 theo đúng tiến độ cam kết.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-80e44793a7069e907495",
       "title": "Tài xế điều khiển xe tải vượt đường sắt, tông gãy cần chắn tự động",
