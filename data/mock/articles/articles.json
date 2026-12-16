@@ -1,9 +1,323 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261216T004836Z",
-  "generated_at": "2026-12-16T00:48:36.334002+00:00",
-  "record_count": 3211,
+  "build_id": "market-news-rss-20261216T025142Z",
+  "generated_at": "2026-12-16T02:51:42.282306+00:00",
+  "record_count": 3225,
   "data": [
+    {
+      "id": "article-market-rss-cf174d4e95ece9894fa2",
+      "title": "Hải Phòng: Thêm 1.423 căn hộ nhà ở xã hội cho công nhân, người thu nhập thấp",
+      "url": "https://thanhnien.vn/hai-phong-them-1423-can-ho-nha-o-xa-hoi-cho-cong-nhan-nguoi-thu-nhap-thap-185261216083809014.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-16T02:36:00+00:00",
+      "source_id": "thanhnien-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "supply"
+      ],
+      "importance": 2,
+      "summary": "Thêm 1.423 căn hộ nhà ở xã hội tại khu đô thị Cầu Rào 2 (P.An Biên, Hải Phòng) đủ điều kiện mở bán, mở ra cơ hội an cư cho hàng nghìn công nhân, người lao động thu nhập thấp.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-0465d66f8db9d44ec91e",
+      "title": "Giá vàng dẫn đầu xu hướng tin tức trên Google 2026, UBS dự báo đạt 5.000 USD cuối 2027",
+      "url": "https://dantri.com.vn/kinh-doanh/gia-vang-dan-dau-xu-huong-tin-tuc-tren-google-2026-ubs-du-bao-dat-5000-usd-cuoi-2027-20261216081632338.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-16T02:26:30+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Lập kỷ lục gần 5.600 USD/ounce rồi có lúc thủng mốc 3.500 USD, vàng trở thành từ khóa tin tức tăng vọt số một trên Google toàn cầu năm 2026. UBS dự báo giá sẽ lên 5.000 USD/ounce vào cuối năm 2027.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-5f210dbe703a18362a25",
+      "title": "TP HCM đề xuất hệ số bồi thường căn hộ Ngô Gia Tự tối đa 2 lần",
+      "url": "https://vnexpress.net/tp-hcm-de-xuat-he-so-boi-thuong-can-ho-ngo-gia-tu-toi-da-2-lan-5156593.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-16T02:19:36+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Phương án cải tạo chung cư Ngô Gia Tự đề xuất hệ số bồi thường căn hộ bằng 1-2 lần diện tích cũ, xây mới các tòa cao tối đa 35 tầng để tái định cư tại chỗ cho cư dân.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-51658d96623b947d9c31",
+      "title": "Đường trên cao đầu tiên ở TP HCM trước ngày thông xe",
+      "url": "https://vnexpress.net/duong-tren-cao-dau-tien-o-tp-hcm-truoc-ngay-thong-xe-5156549.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-16T02:10:48+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Tuyến đường dài 17 km qua khu vực Thủ Đức cơ bản hoàn thành, sẽ thông xe trong tháng 12 giúp mở thêm hướng đến sân bay Long Thành.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-b031d7a2af9573e17352",
+      "title": "Nỗ lực hoàn thiện ống bên trái của hầm dài nhất cao tốc Bắc - Nam",
+      "url": "https://dantri.com.vn/thoi-su/no-luc-hoan-thien-ong-ben-trai-cua-ham-dai-nhat-cao-toc-bac-nam-20261216082025709.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-16T02:05:39+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Hàng trăm lao động cùng thiết bị hiện đại được huy động hoàn thiện ống bên trái của 3 hầm xuyên núi trên cao tốc Quảng Ngãi - Hoài Nhơn. Trong đó có hầm Bình Đê là hầm dài nhất cao tốc Bắc - Nam.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-45ce4481e026ad057ba8",
+      "title": "Giá vàng hôm nay 16.12.2026: Thế giới giảm khi ngân hàng bán mạnh",
+      "url": "https://thanhnien.vn/gia-vang-hom-nay-16122026-the-gioi-giam-khi-ngan-hang-ban-manh-185261216085341758.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-16T02:03:00+00:00",
+      "source_id": "thanhnien-banking",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Giá vàng trong nước đắt hơn gần 18 triệu đồng/lượng khi đứng yên trước sự đi xuống của thế giới. Ngân hàng Úc bán lượng vàng dự trữ lớn nhất trong vòng 30 năm trở lại đây.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-fb1a6e0c8b92482a6233",
+      "title": "Bất động sản nghỉ dưỡng tìm động lực tăng trưởng từ du lịch",
+      "url": "https://vnexpress.net/bat-dong-san-nghi-duong-tim-dong-luc-tang-truong-tu-du-lich-5156488.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-16T02:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Mục tiêu đón 45-50 triệu lượt khách quốc tế vào năm 2030 cùng định hướng phát triển du lịch theo chiều sâu và những điều chỉnh về tín dụng mở thêm dư địa cho bất động sản nghỉ dưỡng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-202cb4ec687965f97221",
+      "title": "8 loại sàn nhà bạn nên tránh nếu muốn dọn dẹp nhẹ nhàng",
+      "url": "https://dantri.com.vn/bat-dong-san/8-loai-san-nha-ban-nen-tranh-neu-muon-don-dep-nhe-nhang-20261215155023640.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-16T01:55:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Lựa chọn sai vật liệu lát sàn dễ biến công việc lau dọn thành gánh nặng. Dưới đây là 8 kiểu sàn bạn nên cân nhắc kỹ trước khi hoàn thiện nhà để việc dọn dẹp luôn nhẹ nhàng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-5fa8b884d905e0bbbbd3",
+      "title": "Giá USD hôm nay 16.12.2026: Tăng mạnh khi tỷ giá trung tâm lập đỉnh mới",
+      "url": "https://thanhnien.vn/gia-usd-hom-nay-16122026-tang-manh-khi-ty-gia-trung-tam-lap-dinh-moi-185261216065244432.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-16T01:52:00+00:00",
+      "source_id": "thanhnien-banking",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Giá USD trong nước bật tăng cao khi tỷ giá trung tâm lên mức cao mới.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-fae49bd37cb4526cb24f",
+      "title": "Các nước làm gì để gỡ khó cho bất động sản?",
+      "url": "https://vnexpress.net/cac-nuoc-lam-gi-de-go-kho-cho-bat-dong-san-5153936.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-16T01:05:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "supply"
+      ],
+      "importance": 2,
+      "summary": "Pháp, Mỹ tăng nguồn cung nhà giá phải chăng, Anh giảm thuế trước bạ, còn Hàn Quốc hỗ trợ tài chính cho cả người mua và dự án nhằm vực dậy thị trường.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-be4bebb9a6755b1eb32d",
+      "title": "M Riverside Danang khai thác lợi thế bất động sản ven sông Hàn",
+      "url": "https://vnexpress.net/m-riverside-danang-khai-thac-loi-the-bat-dong-san-ven-song-han-5155002.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-16T01:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Với vị trí bên sông Hàn, M Riverside Danang hướng đến nhu cầu khai thác cho thuê, lưu trú cá nhân và tích lũy tài sản dài hạn của nhà đầu tư.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-562d392c4204bdd80e5f",
+      "title": "“Khu phố lễ hội” The Heritage Tay Ninh: Thêm sức sống cho kinh tế đêm Tây Sài Gòn",
+      "url": "https://dantri.com.vn/bat-dong-san/khu-pho-le-hoi-the-heritage-tay-ninh-them-suc-song-cho-kinh-te-dem-tay-sai-gon-20261215170932763.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-16T01:00:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Tây Ninh sắp có thêm một điểm vui chơi, giải trí phục vụ người dân, du khách dịp cuối năm. Ngày 25-31/12, chuỗi sự kiện chào đón năm mới 2027 sẽ diễn ra tại khu đô thị The Heritage Tay Ninh với không gian nghệ thuật và nhiều trải nghiệm hấp dẫn.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-da2bb34fd07ba3682528",
       "title": "Giá nhà tại các thành phố hạng nhất Trung Quốc đảo chiều tăng trở lại",
@@ -78,6 +392,33 @@
       "tags": [],
       "importance": 2,
       "summary": "(Dân trí) - Theo kế hoạch dự kiến, cụm chung cư Ngô Gia Tự, phường Vườn Lài (TPHCM) sẽ được tái thiết với các tòa nhà cao tối đa 35 tầng, cùng hệ thống trường học, cây xanh và công trình dịch vụ.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-b67668b639ae305a460f",
+      "title": "Thua trong \"cuộc đua tốc độ\", nhiều tàu cao tốc hàng chục tỷ đồng nằm im",
+      "url": "https://dantri.com.vn/thoi-su/thua-trong-cuoc-dua-toc-do-nhieu-tau-cao-toc-hang-chuc-ty-dong-nam-im-20261215181245969.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-15T23:30:45+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Nhiều con tàu thua trong “cuộc đua tốc độ” trên tuyến đường biển Sa Kỳ - Lý Sơn nên vắng khách và dừng hoạt động. Những con tàu trị giá hàng chục tỷ đồng nay hoen gỉ, có chiếc chìm đắm.",
       "source_verification": {
         "method": "official-rss",
         "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
@@ -5903,6 +6244,31 @@
         "method": "official-rss",
         "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
         "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-1de817889c42d252899e",
+      "title": "Chuyển dịch dòng người tạo dư địa cho Meyhomes Capital Phú Quốc",
+      "url": "https://vnexpress.net/chuyen-dich-dong-nguoi-tao-du-dia-cho-meyhomes-capital-phu-quoc-5154784.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-11T01:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Dòng chuyên gia, doanh nhân, người lao động dự báo đến Phú Quốc sinh sống, làm việc từ sức bật APEC mở ra nhu cầu nhà ở lâu dài, tạo dư địa cho Meyhomes Capital Phú Quốc.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
         "publication_date_from_feed": true
       }
     },
