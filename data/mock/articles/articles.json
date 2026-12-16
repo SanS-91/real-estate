@@ -1,9 +1,63 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261216T065143Z",
-  "generated_at": "2026-12-16T06:51:43.608251+00:00",
-  "record_count": 3234,
+  "build_id": "market-news-rss-20261216T085145Z",
+  "generated_at": "2026-12-16T08:51:45.054427+00:00",
+  "record_count": 3236,
   "data": [
+    {
+      "id": "article-market-rss-80e44793a7069e907495",
+      "title": "Tài xế điều khiển xe tải vượt đường sắt, tông gãy cần chắn tự động",
+      "url": "https://dantri.com.vn/thoi-su/tai-xe-dieu-khien-xe-tai-vuot-duong-sat-tong-gay-can-chan-tu-dong-20261216123621074.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-16T07:01:55+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Vượt đường ngang khi tín hiệu cảnh báo đã bật sáng, tông gãy cần chắn tự động đường sắt, tài xế xe tải ở Gia Lai bị xử phạt 22,5 triệu đồng, tước giấy phép lái xe 2 tháng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-b4c931032232551fa2a7",
+      "title": "Đại lộ Vòng Cung và loạt tuyến đường sắp về đích ở Thủ Thiêm",
+      "url": "https://dantri.com.vn/thoi-su/dai-lo-vong-cung-va-loat-tuyen-duong-sap-ve-dich-o-thu-thiem-20261216110448428.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-16T06:29:00+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Sau đoạn đại lộ Vòng Cung (R1) được thông xe hôm 3/12, tuyến đường D1 và R2 tại Khu đô thị mới Thủ Thiêm (TPHCM) cũng đang được đẩy nhanh thi công, phấn đấu khai thác cuối năm nay.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-d27eb2aa397860ecf380",
       "title": "Vợ chồng thu nhập 54 triệu đồng/tháng có thể được mua nhà ở xã hội TPHCM",
