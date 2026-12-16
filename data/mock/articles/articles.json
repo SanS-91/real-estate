@@ -1,9 +1,38 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261216T105139Z",
-  "generated_at": "2026-12-16T10:51:39.436451+00:00",
-  "record_count": 3240,
+  "build_id": "market-news-rss-20261216T114855Z",
+  "generated_at": "2026-12-16T11:48:55.468089+00:00",
+  "record_count": 3241,
   "data": [
+    {
+      "id": "article-market-rss-5aa2f0f8e47d2360f112",
+      "title": "Chủ tịch Lê Quốc Phong: TPHCM quyết tâm khởi công 5 tuyến metro năm 2027",
+      "url": "https://dantri.com.vn/thoi-su/chu-tich-le-quoc-phong-tphcm-quyet-tam-khoi-cong-5-tuyen-metro-nam-2027-20261216171726303.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-16T10:53:01+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Chủ tịch UBND TPHCM Lê Quốc Phong cho biết, trong số các nhiệm vụ trọng tâm năm 2027, thành phố đặt mục tiêu tăng trưởng kinh tế đạt ít nhất 10,4%. TPHCM cũng quyết tâm khởi công 5 tuyến metro trong năm tới.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-645fb5086fb85188e7f6",
       "title": "Thu nội địa vượt dự toán hơn 1.600 tỉ đồng, Cà Mau tuyên dương người nộp thuế",
