@@ -1,9 +1,90 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261216T025142Z",
-  "generated_at": "2026-12-16T02:51:42.282306+00:00",
-  "record_count": 3225,
+  "build_id": "market-news-rss-20261216T045138Z",
+  "generated_at": "2026-12-16T04:51:38.089366+00:00",
+  "record_count": 3229,
   "data": [
+    {
+      "id": "article-market-rss-1f3b05efe74d8ff74357",
+      "title": "Đà Nẵng khánh thành cầu vượt đường sắt, xóa điểm nghẽn giao thông",
+      "url": "https://vnexpress.net/da-nang-khanh-thanh-cau-vuot-duong-sat-xoa-diem-nghen-giao-thong-5156717.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-16T04:27:26+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Cầu vượt đường sắt dài 165 m được khánh thành ngày 16/12 giúp phương tiện trên quốc lộ 14E không còn phải dừng chờ tàu, giảm ùn tắc và nguy cơ tai nạn.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-cd829481c89005c27789",
+      "title": "Bất động sản nghỉ dưỡng gắn với du lịch địa phương: Cách tiếp cận của Phát Đạt",
+      "url": "https://thanhnien.vn/bat-dong-san-nghi-duong-gan-voi-du-lich-dia-phuong-cach-tiep-can-cua-phat-dat-185261216105951473.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-16T03:50:00+00:00",
+      "source_id": "thanhnien-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Khi du lịch ngày càng chú trọng chất lượng trải nghiệm, sản phẩm nghỉ dưỡng cần được đặt trong mối liên kết với dịch vụ, cảnh quan và bản sắc của điểm đến. Tại Qtopia (Phước Hải, TP.HCM) và Q'Terra (Quy Nhơn, tỉnh Gia Lai), hai dự án đang được Phát Đạt triển khai với vai trò nhà phát triển.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-6e4dde529f33d5702bad",
+      "title": "Vị trí dự kiến xây tháp Trump Tower 86 tầng ở Hà Nội",
+      "url": "https://dantri.com.vn/bat-dong-san/vi-tri-du-kien-xay-thap-trump-tower-86-tang-o-ha-noi-20261215234959680.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-16T02:45:40+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Khu đất 3,4ha nằm ở vị trí đắc địa phía Tây Thủ đô là nơi dự kiến xây dự án tháp Trump Tower cao 86 tầng, với tổng vốn đầu tư khoảng 23.866 tỷ đồng, triển khai từ quý III/2027.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-cf174d4e95ece9894fa2",
       "title": "Hải Phòng: Thêm 1.423 căn hộ nhà ở xã hội cho công nhân, người thu nhập thấp",
@@ -52,6 +133,31 @@
       "source_verification": {
         "method": "official-rss",
         "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-a2616509fc437930e5b5",
+      "title": "Thuế đất bỏ hoang 0,2%: Đề xuất ân hạn 3-5 năm cho người có một nền nhà",
+      "url": "https://dantri.com.vn/bat-dong-san/thue-dat-bo-hoang-02-de-xuat-an-han-3-5-nam-cho-nguoi-co-mot-nen-nha-20261215215327209.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-16T02:20:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Từ 1/7/2027, đất bỏ hoang chịu thuế suất 0,2% không phân biệt hạn mức. Giới đầu tư tính xả hàng, trong khi người mua ở thực lo bị đánh đồng nếu chưa kịp xây nhà.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
         "publisher_host": "dantri.com.vn",
         "publication_date_from_feed": true
       }
