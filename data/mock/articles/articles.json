@@ -1,9 +1,36 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261216T125301Z",
-  "generated_at": "2026-12-16T12:53:01.074327+00:00",
-  "record_count": 3244,
+  "build_id": "market-news-rss-20261216T145252Z",
+  "generated_at": "2026-12-16T14:52:52.759585+00:00",
+  "record_count": 3245,
   "data": [
+    {
+      "id": "article-market-rss-55af6cbacb0b7fa5d0de",
+      "title": "Sân bay Nội Bài tăng lượt cất, hạ cánh dịp Tết Nguyên đán 2027",
+      "url": "https://dantri.com.vn/thoi-su/san-bay-noi-bai-tang-luot-cat-ha-canh-dip-tet-nguyen-dan-2027-20261216200803374.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-16T13:18:07+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Nhằm đáp ứng nhu cầu đi lại của người dân dịp cao điểm Tết Nguyên đán 2027, sân bay Nội Bài được điều chỉnh tăng lượt cất, hạ cánh từ 37 lên 40 chuyến/giờ vào khung giờ đêm.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-2beff2df1ef846cb2a35",
       "title": "Căn hộ hàng hiệu khu tây: Vốn tự có 30%, nhận ưu đãi đặc quyền mở bán",
