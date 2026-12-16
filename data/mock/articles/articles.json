@@ -1,9 +1,90 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261216T114855Z",
-  "generated_at": "2026-12-16T11:48:55.468089+00:00",
-  "record_count": 3241,
+  "build_id": "market-news-rss-20261216T125301Z",
+  "generated_at": "2026-12-16T12:53:01.074327+00:00",
+  "record_count": 3244,
   "data": [
+    {
+      "id": "article-market-rss-2beff2df1ef846cb2a35",
+      "title": "Căn hộ hàng hiệu khu tây: Vốn tự có 30%, nhận ưu đãi đặc quyền mở bán",
+      "url": "https://thanhnien.vn/can-ho-hang-hieu-khu-tay-von-tu-co-30-nhan-uu-dai-dac-quyen-mo-ban-185261216180548413.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-16T12:30:00+00:00",
+      "source_id": "thanhnien-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "supply"
+      ],
+      "importance": 2,
+      "summary": "Chính thức mở bán trong tháng 12.2026 cùng loạt đặc quyền ưu đãi đặc quyền, căn hộ boutique giới hạn The Westique Residences mang đến lời giải tài chính tối ưu, đáp ứng trọn vẹn bài toán an cư đẳng cấp lẫn tiềm năng đầu tư sinh lời bền vững tại cửa ngõ phía tây TP.HCM.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-119b4ea75d7575b5a88b",
+      "title": "Phấn đấu đưa cao tốc Khánh Hòa - Buôn Ma Thuột vào khai thác dịp 30/4/2027",
+      "url": "https://dantri.com.vn/thoi-su/phan-dau-dua-cao-toc-khanh-hoa-buon-ma-thuot-vao-khai-thac-dip-3042027-20261216184951989.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-16T11:58:44+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Bộ trưởng Bộ Xây dựng Trần Hồng Minh yêu cầu các chủ đầu tư, nhà thầu tập trung đẩy nhanh tiến độ những hạng mục còn lại, phấn đấu đưa toàn tuyến vào khai thác dịp 30/4/2027.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-2557056e85c2eb038d45",
+      "title": "Loạt ngân hàng trung ương lớn cùng tăng lãi suất",
+      "url": "https://dantri.com.vn/kinh-doanh/loat-ngan-hang-trung-uong-lon-cung-tang-lai-suat-20261216184021220.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-16T11:55:04+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Thị trường tài chính toàn cầu đang chứng kiến làn sóng tăng lãi suất lan rộng trong tháng 12, dự báo mặt bằng lãi suất sẽ tiếp tục đi lên tại nhiều quốc gia trong năm 2027.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-5aa2f0f8e47d2360f112",
       "title": "Chủ tịch Lê Quốc Phong: TPHCM quyết tâm khởi công 5 tuyến metro năm 2027",
