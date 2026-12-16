@@ -1,9 +1,143 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261216T045138Z",
-  "generated_at": "2026-12-16T04:51:38.089366+00:00",
-  "record_count": 3229,
+  "build_id": "market-news-rss-20261216T065143Z",
+  "generated_at": "2026-12-16T06:51:43.608251+00:00",
+  "record_count": 3234,
   "data": [
+    {
+      "id": "article-market-rss-d27eb2aa397860ecf380",
+      "title": "Vợ chồng thu nhập 54 triệu đồng/tháng có thể được mua nhà ở xã hội TPHCM",
+      "url": "https://dantri.com.vn/bat-dong-san/vo-chong-thu-nhap-54-trieu-dongthang-co-the-duoc-mua-nha-o-xa-hoi-tphcm-20261216130336435.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-16T06:16:48+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Để phù hợp với mức sống đô thị đặc biệt sau sáp nhập, TPHCM đang lấy ý kiến áp dụng hệ số điều chỉnh thu nhập 1,25 và 1,35 cho người mua nhà ở xã hội, mức trần cao nhất 54 triệu đồng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-45718787e3ab29561f09",
+      "title": "Những mô hình quốc tế được Phú Mỹ Hưng đưa vào Triton Crown",
+      "url": "https://vnexpress.net/nhung-mo-hinh-quoc-te-duoc-phu-my-hung-dua-vao-triton-crown-5133179.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-16T06:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Triton Crown - dự án hạng sang trên 4 mặt tiền khu trung tâm CBD Phú Mỹ Hưng áp dụng mô hình quốc tế từ tổ chức không gian mở, phân lớp công cộng mà vẫn riêng tư, đến tiêu chuẩn công trình xanh EDGE.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-0e2ce45cf0d1d030712e",
+      "title": "Khánh thành cầu vượt đường sắt trên quốc lộ 14E, xóa điểm nghẽn nhiều năm",
+      "url": "https://dantri.com.vn/thoi-su/khanh-thanh-cau-vuot-duong-sat-tren-quoc-lo-14e-xoa-diem-nghen-nhieu-nam-20261216111317164.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-16T05:06:20+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Cầu vượt đường sắt tại km15+610, quốc lộ 14E, chính thức đưa vào khai thác, giúp phương tiện lưu thông an toàn, thông suốt, không còn phải dừng chờ tàu.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-38196e08cd7f75c25081",
+      "title": "Dĩ An dự kiến bồi thường đất làm metro cao nhất hơn 67 triệu đồng mỗi m2",
+      "url": "https://vnexpress.net/di-an-du-kien-boi-thuong-dat-lam-metro-cao-nhat-hon-67-trieu-dong-moi-m2-5156608.html",
+      "category": "market",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-16T05:05:55+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "binh-duong"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Phường Dĩ An dự kiến áp dụng mức bồi thường đất ở cao nhất hơn 67 triệu đồng mỗi m2 để triển khai tuyến metro Thành phố mới Bình Dương - Suối Tiên.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-30263ca6db8a8a831298",
+      "title": "Ninh Bình khởi công dự án gần 14.000 tỷ đồng kết nối Hoa Lư - Nam Định",
+      "url": "https://dantri.com.vn/thoi-su/ninh-binh-khoi-cong-du-an-gan-14000-ty-dong-ket-noi-hoa-lu-nam-dinh-20261216115612981.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-16T05:00:23+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Tuyến đường Hoa Lư - Nam Định dài khoảng 39km, tổng mức đầu tư 13.850 tỷ đồng, được kỳ vọng tạo động lực phát triển kinh tế - xã hội tỉnh Ninh Bình.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-1f3b05efe74d8ff74357",
       "title": "Đà Nẵng khánh thành cầu vượt đường sắt, xóa điểm nghẽn giao thông",
