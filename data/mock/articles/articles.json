@@ -1,9 +1,93 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261217T145145Z",
-  "generated_at": "2026-12-17T14:51:45.249779+00:00",
-  "record_count": 3300,
+  "build_id": "market-news-rss-20261217T190814Z",
+  "generated_at": "2026-12-17T19:08:14.751327+00:00",
+  "record_count": 3303,
   "data": [
+    {
+      "id": "article-market-rss-89d4f608fac78dfbcd4c",
+      "title": "Hơn 80% dự án chung cư Hà Nội giảm giá rao bán",
+      "url": "https://vnexpress.net/hon-80-du-an-chung-cu-ha-noi-giam-gia-rao-ban-5157125.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-17T17:30:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Quý cuối năm, phần lớn dự án chung cư Hà Nội giảm giá rao bán so với quý trước, tập trung ở phân khúc 50-100 triệu đồng một m2, theo Batdongsan.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-180bcbccd0ad959e7295",
+      "title": "Phấn đấu khởi công đường sắt tốc độ cao Bắc - Nam vào cuối năm 2027",
+      "url": "https://dantri.com.vn/thoi-su/phan-dau-khoi-cong-duong-sat-toc-do-cao-bac-nam-vao-cuoi-nam-2027-20261217215728912.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-17T15:08:03+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Bộ trưởng Bộ Xây dựng Trần Hồng Minh yêu cầu đẩy nhanh tiến độ chuẩn bị đầu tư dự án đường sắt tốc độ cao Bắc - Nam, với tinh thần \"không còn đường lui\", hướng tới khởi công vào cuối năm 2027.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-ae4db414d51d149dc150",
+      "title": "Phấn đấu khởi công đường sắt tốc độ cao cuối năm 2027",
+      "url": "https://vnexpress.net/phan-dau-khoi-cong-duong-sat-toc-do-cao-cuoi-nam-2027-5157381.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-17T14:10:32+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [
+        "hcmc",
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Bộ trưởng Xây dựng Trần Hồng Minh yêu cầu nghiên cứu phân chia dự án đường sắt tốc độ cao Bắc Nam thành các dự án thành phần, có thể ưu tiên khởi công đoạn Hà Nội - Vinh và TP HCM - Nha Trang.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-17bd92e42f702fbaa55d",
       "title": "Masteri CT2 tại The Global City: Không gian sống vừa vặn cho cộng đồng trẻ",
