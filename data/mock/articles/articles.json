@@ -1,9 +1,136 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261217T005141Z",
-  "generated_at": "2026-12-17T00:51:41.433601+00:00",
-  "record_count": 3255,
+  "build_id": "market-news-rss-20261217T025146Z",
+  "generated_at": "2026-12-17T02:51:46.543615+00:00",
+  "record_count": 3260,
   "data": [
+    {
+      "id": "article-market-rss-113d1155a6332685905d",
+      "title": "Không gian sống tĩnh lặng, riêng tư tại The Komorebi",
+      "url": "https://dantri.com.vn/bat-dong-san/khong-gian-song-tinh-lang-rieng-tu-tai-the-komorebi-20261217084544837.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-17T02:12:32+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [
+        "vinhomes"
+      ],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Giữa nhịp sống sôi động của Vinhomes Royal Island (Vũ Yên Hải Phòng), The Komorebi hướng đến không gian an cư mang tinh thần Nhật Bản, đề cao sự tĩnh tại và kết nối thiên nhiên.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-f6894ff53c618aa4a8e2",
+      "title": "Giá vàng hôm nay 17.12.2026: Thế giới giảm, rẻ hơn trong nước gần 20 triệu đồng",
+      "url": "https://thanhnien.vn/gia-vang-hom-nay-17122026-the-gioi-giam-re-hon-trong-nuoc-gan-20-trieu-dong-185261217082135208.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-17T02:01:00+00:00",
+      "source_id": "thanhnien-banking",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Giá vàng thế giới quay đầu đi xuống nhưng thị trường trong nước không thay đổi.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-1f7a189b2d8434bdd325",
+      "title": "8 mẹo đơn giản giúp nhà cửa sáng, gọn gàng tức thì",
+      "url": "https://dantri.com.vn/bat-dong-san/8-meo-don-gian-giup-nha-cua-sang-gon-gang-tuc-thi-20261215160321130.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-17T01:51:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Không cần sơn sửa hay tốn kém chi phí, vài thay đổi nhỏ trong cách sắp đặt đồ đạc cũng đủ khiến tổ ấm của bạn thoáng rộng, sạch bóng và tràn đầy sức sống mỗi ngày.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-d2a16af23ced5182c69e",
+      "title": "Newtown Diamond hướng đến nhu cầu an cư đa thế hệ",
+      "url": "https://vnexpress.net/newtown-diamond-huong-den-nhu-cau-an-cu-da-the-he-5156487.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-17T01:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Newtown Diamond phát triển không gian sống gần thiên nhiên, kết hợp hệ tiện ích chăm sóc sức khỏe, nghỉ dưỡng và giải trí cho nhiều thế hệ cư dân.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-322242b417e290740484",
+      "title": "Tín hiệu phục hồi của bất động sản nghỉ dưỡng từ hai cú hích chính sách",
+      "url": "https://thanhnien.vn/tin-hieu-phuc-hoi-cua-bat-dong-san-nghi-duong-tu-hai-cu-hich-chinh-sach-185261216195241886.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-17T01:00:00+00:00",
+      "source_id": "thanhnien-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Sau giai đoạn thanh lọc kéo dài, thị trường du lịch Việt Nam đang bước vào chu kỳ tăng trưởng mới với những định hướng chính sách rõ ràng về quy mô, chất lượng dịch vụ và dòng vốn tín dụng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-9153fe5d8b696ec3994c",
       "title": "Chênh lệch giữa giá vàng thế giới và trong nước lên gần 20 triệu đồng/lượng",
