@@ -1,9 +1,88 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261217T045144Z",
-  "generated_at": "2026-12-17T04:51:44.616859+00:00",
-  "record_count": 3265,
+  "build_id": "market-news-rss-20261217T060924Z",
+  "generated_at": "2026-12-17T06:09:24.294194+00:00",
+  "record_count": 3269,
   "data": [
+    {
+      "id": "article-market-rss-a3748ac9c746f68b3b46",
+      "title": "Phó Chủ tịch TPHCM yêu cầu hoàn thành Vành đai 3 đúng tiến độ",
+      "url": "https://dantri.com.vn/thoi-su/pho-chu-tich-tphcm-yeu-cau-hoan-thanh-vanh-dai-3-dung-tien-do-20261217112841795.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-17T05:32:51+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Tiến độ dự án Vành đai 3 TPHCM đến nay chưa đạt kế hoạch. Lãnh đạo thành phố yêu cầu lập tiến độ thi công chi tiết theo tuần, tháng và tăng ca, tăng kíp.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-fec1ebeba4eb5e56426e",
+      "title": "Tỷ giá trung tâm lên cao kỷ lục",
+      "url": "https://vnexpress.net/ty-gia-trung-tam-len-cao-ky-luc-5157157.html",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-17T05:17:43+00:00",
+      "source_id": "vnexpress-economy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Ngân hàng Nhà nước sáng nay nâng tỷ giá trung tâm thêm 10 đồng, lên 25.717 đồng, mức cao nhất từ trước tới nay, kéo theo giá USD ngân hàng và \"chợ đen\" tăng mạnh.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/kinh-doanh.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-33f36c5421470589503d",
+      "title": "Vướng mắc khi xây cầu Metro Bến Thành - Cần Giờ vượt sông Soài Rạp",
+      "url": "https://dantri.com.vn/thoi-su/vuong-mac-khi-xay-cau-metro-ben-thanh-can-gio-vuot-song-soai-rap-20261217110718090.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-17T05:07:19+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Công trình cầu đường sắt vượt sông Soài Rạp trên tuyến Metro Bến Thành - Cần Giờ gặp khó do thủy triều, yêu cầu bảo đảm an toàn hàng hải và mặt bằng phía Nhà Bè chưa được bàn giao đầy đủ.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-3a9f432f8201d45198ec",
       "title": "Bất động sản hướng về nhu cầu thực, kỳ vọng ổn định hơn từ năm 2027",
@@ -53,6 +132,33 @@
         "method": "official-rss",
         "feed_url": "https://thanhnien.vn/rss/kinh-te/chinh-sach-phat-trien.rss",
         "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-5d1325aa944c50509f81",
+      "title": "Dự án kênh nghìn tỷ ở TPHCM chi bồi thường trước Tết Nguyên đán 2027",
+      "url": "https://dantri.com.vn/thoi-su/du-an-kenh-nghin-ty-o-tphcm-chi-boi-thuong-truoc-tet-nguyen-dan-2027-20261217104012368.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-17T04:22:05+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Trả lời ý kiến người dân, lãnh đạo phường Bình Tiên, TPHCM, cho biết, địa phương sẽ chi trả bôi thường, hỗ trợ người dân chịu ảnh hưởng bởi dự án cải tạo kênh Hàng Bàng trước Tết Nguyên đán 2027.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
         "publication_date_from_feed": true
       }
     },
