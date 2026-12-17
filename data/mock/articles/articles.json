@@ -1,9 +1,138 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261216T211608Z",
-  "generated_at": "2026-12-16T21:16:08.378813+00:00",
-  "record_count": 3249,
+  "build_id": "market-news-rss-20261217T005141Z",
+  "generated_at": "2026-12-17T00:51:41.433601+00:00",
+  "record_count": 3255,
   "data": [
+    {
+      "id": "article-market-rss-9153fe5d8b696ec3994c",
+      "title": "Chênh lệch giữa giá vàng thế giới và trong nước lên gần 20 triệu đồng/lượng",
+      "url": "https://dantri.com.vn/kinh-doanh/chenh-lech-giua-gia-vang-the-gioi-va-trong-nuoc-len-gan-20-trieu-dongluong-20261216215531358.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-17T00:04:00+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Giá vàng thế giới giảm 1,5% về quanh 3.662 USD/ounce trước sức ép lãi suất và lạm phát Mỹ, khiến khoảng cách với vàng miếng SJC nới rộng lên mức 19,6 triệu đồng/lượng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-3b49fc3936722e51b2eb",
+      "title": "Thị trường trái phiếu doanh nghiệp vẫn sôi động dù lãi suất cao",
+      "url": "https://vnexpress.net/thi-truong-trai-phieu-doanh-nghiep-van-soi-dong-du-lai-suat-cao-5155711.html",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "source_id": "vnexpress-economy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Các doanh nghiệp, chủ yếu là các ngân hàng và công ty bất động sản, vẫn ồ ạt phát hành trái phiếu trong bối cảnh lãi suất cao.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/kinh-doanh.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-d6aa238b7fda3c69502a",
+      "title": "Vành đai 3 TPHCM rực sáng với hơn 400 cột đèn LED có tháp hoa trên đỉnh",
+      "url": "https://dantri.com.vn/thoi-su/vanh-dai-3-tphcm-ruc-sang-voi-hon-400-cot-den-led-co-thap-hoa-tren-dinh-20261217002637272.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-16T23:43:53+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Hơn 400 cột đèn LED chiếu ánh sáng vàng ấm, trên đỉnh mỗi cột có tháp hoa sen, giúp 17km Vành đai 3 TPHCM đoạn phía Đông lung linh về đêm.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-22331145fa1d18d76c31",
+      "title": "Mặt bằng nhà phố TPHCM cuối năm: Không phải cứ mặt tiền lớn là đắt khách",
+      "url": "https://dantri.com.vn/bat-dong-san/mat-bang-nha-pho-tphcm-cuoi-nam-khong-phai-cu-mat-tien-lon-la-dat-khach-20261216222506705.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-16T23:00:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Cuối năm 2026, mặt bằng nhà phố chuyên doanh vật liệu, thời trang và ẩm thực tại TPHCM giữ sức hút rõ rệt, trái ngược nhiều trục đường lớn còn trống chỗ.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-efc9e59abdba5d83a80e",
+      "title": "Phân khúc bất động sản nào chống chịu tốt trong mùa thấp điểm?",
+      "url": "https://vnexpress.net/phan-khuc-bat-dong-san-nao-chong-chiu-tot-trong-mua-thap-diem-5156333.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-16T22:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Thị trường bất động sản phân hóa trong mùa thấp điểm, khi căn hộ vừa túi tiền giữ thanh khoản tốt hơn, còn nhà phố, đất nền và căn hộ cao cấp chịu áp lực giảm giá.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-6e18497baed2a7b630b8",
       "title": "Biệt thự 11 triệu USD của tài tử 'Dune' Timothée Chalamet",
@@ -56,6 +185,36 @@
         "method": "official-rss",
         "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
         "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-cc4f28d0636d9e53b5f4",
+      "title": "7 tuyến cao tốc kết nối sân bay Gia Bình",
+      "url": "https://vnexpress.net/7-tuyen-cao-toc-ket-noi-san-bay-gia-binh-5156640.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-16T17:00:00+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal",
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Theo quy hoạch, sân bay quốc tế Gia Bình sẽ được kết nối với Hà Nội, Bắc Ninh, Hưng Yên, Hải Phòng và Quảng Ninh qua 7 tuyến cao tốc quy mô 6-10 làn xe.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
         "publication_date_from_feed": true
       }
     },
