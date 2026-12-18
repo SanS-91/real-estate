@@ -1,9 +1,204 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261218T065136Z",
-  "generated_at": "2026-12-18T06:51:36.543456+00:00",
-  "record_count": 3327,
+  "build_id": "market-news-rss-20261218T085152Z",
+  "generated_at": "2026-12-18T08:51:52.207246+00:00",
+  "record_count": 3334,
   "data": [
+    {
+      "id": "article-market-rss-39f403a67b7a00f977c4",
+      "title": "Mở rộng cao tốc TP.HCM đi miền Tây: Áp lực tiến độ vì chậm giao mặt bằng",
+      "url": "https://thanhnien.vn/mo-rong-cao-toc-tphcm-di-mien-tay-ap-luc-tien-do-vi-cham-giao-mat-bang-185261218150711295.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-18T08:30:00+00:00",
+      "source_id": "thanhnien-policy",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "supply",
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Dự án mở rộng cao tốc TP.HCM - Trung Lương - Mỹ Thuận có tổng vốn đầu tư hơn 36.172 tỉ đồng, dự kiến hoàn thành cuối năm 2028. Tuy nhiên, mặt bằng bàn giao chậm và nguồn cung vật liệu thiếu hụt đang tạo áp lực lên tiến độ công trình.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/chinh-sach-phat-trien.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-f40360894c12b1f78aa3",
+      "title": "TPHCM công nhận kết quả trúng đấu giá 5 lô đất với 3.790 căn hộ ở Thủ Thiêm",
+      "url": "https://dantri.com.vn/bat-dong-san/tphcm-cong-nhan-ket-qua-trung-dau-gia-5-lo-dat-voi-3790-can-ho-o-thu-thiem-20261218145152108.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-18T08:21:53+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - TPHCM vừa công nhận kết quả trúng đấu giá 5 lô đất gồm 3.790 căn hộ chung cư tại Thủ Thiêm. Doanh nghiệp trúng đấu giá với mức giá gần 18.314 tỷ đồng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-b7b26c8cd7e8ff593cf2",
+      "title": "Việt Nam cần hơn 100.000 lao động cho các dự án đường sắt",
+      "url": "https://vnexpress.net/viet-nam-can-hon-100-000-lao-dong-cho-cac-du-an-duong-sat-5157626.html",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-18T08:04:51+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Ngành đường sắt Việt Nam cần ít nhất 105.000 lao động đến năm 2035, trong đó riêng tuyến Lào Cai - Hà Nội - Hải Phòng cần hơn 3.400 người phục vụ vận hành và bảo trì.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-abb8c3b0f796143a2ea5",
+      "title": "Hà Nội bỏ đề xuất chuyển vận tải đường sắt từ ga Hà Nội về Phú Xuyên",
+      "url": "https://vnexpress.net/ha-noi-bo-de-xuat-chuyen-van-tai-duong-sat-tu-ga-ha-noi-ve-phu-xuyen-5157606.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-18T07:37:15+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Hà Nội yêu cầu dừng phương án chuyển vận tải đường sắt về ga tạm Phú Xuyên, giữ hoạt động đón, trả khách tại ga Hà Nội và vận tải hàng hóa tại ga Giáp Bát.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-2e829e038a62509c4e41",
+      "title": "Cao tốc Bến Lức - Long Thành tiếp tục được xử lý vết nứt sau khi thông xe",
+      "url": "https://dantri.com.vn/thoi-su/cao-toc-ben-luc-long-thanh-tiep-tuc-duoc-xu-ly-vet-nut-sau-khi-thong-xe-20261218133821096.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-18T07:01:31+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - VEC cho biết đã huy động nhân lực, thiết bị để thi công tiếp phần gia cường xà mũ trụ cầu bị nứt trên cao tốc Bến Lức - Long Thành, dự kiến hoàn thành ngày 31/1/2027.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-b77c6bc014a1539f2c99",
+      "title": "BIM Energy và Huali Group hợp tác DPPA, hướng tới xanh hóa chuỗi cung ứng toàn cầu",
+      "url": "https://dantri.com.vn/bat-dong-san/bim-energy-va-huali-group-hop-tac-dppa-huong-toi-xanh-hoa-chuoi-cung-ung-toan-cau-20261218113018579.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-18T07:00:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Sau lĩnh vực hạ tầng số, BIM Energy tiếp tục mở rộng hợp tác mua bán điện trực tiếp (DPPA) sang lĩnh vực sản xuất công nghiệp, đón đầu nhu cầu sử dụng năng lượng tái tạo của các doanh nghiệp trong chuỗi cung ứng quốc tế tại Việt Nam.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-3f84e338a4830223ffe1",
+      "title": "Văn Phú đề xuất tái định cư tại chỗ khu tập thể Trương Định",
+      "url": "https://vnexpress.net/van-phu-de-xuat-tai-dinh-cu-tai-cho-khu-tap-the-truong-dinh-5157561.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-18T07:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Văn Phú đề xuất thay 10 tòa nhà cũ tại khu tập thể Trương Định bằng hai chung cư cao tối đa 30 tầng, với hệ số bồi thường diện tích 1,5-2 lần.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-4d193031f94e51422a0d",
       "title": "Khởi công 2 khối nhà 18 tầng dành cho gia đình quân nhân",
