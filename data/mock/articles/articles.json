@@ -1,9 +1,140 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261218T125231Z",
-  "generated_at": "2026-12-18T12:52:31.737364+00:00",
-  "record_count": 3346,
+  "build_id": "market-news-rss-20261218T190318Z",
+  "generated_at": "2026-12-18T19:03:18.907376+00:00",
+  "record_count": 3351,
   "data": [
+    {
+      "id": "article-market-rss-424fd3afb0d97545f1df",
+      "title": "Nhà ở xã hội cho công an tại Ciputra mở bán gần 37 triệu đồng một m2",
+      "url": "https://vnexpress.net/nha-o-xa-hoi-cho-cong-an-tai-ciputra-mo-ban-gan-37-trieu-dong-mot-m2-5157789.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-18T18:35:56+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "supply"
+      ],
+      "importance": 2,
+      "summary": "Hơn 860 căn nhà ở cho chiến sĩ công an trong Ciputra có giá gần 37 triệu đồng mỗi m2, cao nhất Hà Nội từ trước đến nay.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-9fab4c5dd329331e5c29",
+      "title": "Doanh nghiệp họ Viettel sẽ làm dự án nhà xã hội đầu tiên tại Phú Thọ",
+      "url": "https://vnexpress.net/doanh-nghiep-ho-viettel-se-lam-du-an-nha-xa-hoi-dau-tien-tai-phu-tho-5157788.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-18T18:31:09+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Viettel Construction - đơn vị thành viên của Tập đoàn Viettel, sẽ làm dự án nhà ở xã hội đầu tiên tại Phú Thọ và nghiên cứu 11 dự án khác.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-c044f11249122af942a8",
+      "title": "Ngôi nhà hình bong bóng của Robert Downey Jr",
+      "url": "https://vnexpress.net/ngoi-nha-hinh-bong-bong-cua-robert-downey-jr-5157605.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-18T17:03:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Vợ chồng Robert Downey Jr. - nam diễn viên gắn liền với hình tượng Người sắt (Iron Man) - dành gần một thập kỷ để xây dựng và hoàn thiện công trình mô phỏng những khối bong bóng ở Malibu, Mỹ.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-5a2288a3a281cce249b5",
+      "title": "Hà Nội tạm cấm nhiều tuyến đường tối 19/12",
+      "url": "https://dantri.com.vn/thoi-su/ha-noi-tam-cam-nhieu-tuyen-duong-toi-1912-20261218222041250.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-18T17:00:00+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Từ 19h đến 23h ngày 19/12, CSGT sẽ tạm cấm, hạn chế nhiều phương tiện để phục vụ chương trình cầu truyền hình trực tiếp \"Niềm tin thắng lợi\".",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-43a1fd4023d7b8d17a1c",
+      "title": "Tối 18/12: Giá vàng quay đầu giảm khi khả năng Fed tăng lãi suất lên tới 85%",
+      "url": "https://dantri.com.vn/kinh-doanh/toi-1812-gia-vang-quay-dau-giam-khi-kha-nang-fed-tang-lai-suat-len-toi-85-20261218213441058.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-18T14:42:51+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Đà phục hồi của giá vàng nhanh chóng suy yếu dưới 3.700 USD/ounce khi xác suất Fed tăng lãi suất lên 85%, cộng hưởng cùng áp lực rút tiền mặt từ biến động cổ phiếu AI.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-0842d42ab08cfa8864b8",
       "title": "Đường sắt Việt Nam cần ít nhất 105.000 nhân lực",
