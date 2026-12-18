@@ -1,9 +1,90 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261218T105140Z",
-  "generated_at": "2026-12-18T10:51:40.327949+00:00",
-  "record_count": 3343,
+  "build_id": "market-news-rss-20261218T125231Z",
+  "generated_at": "2026-12-18T12:52:31.737364+00:00",
+  "record_count": 3346,
   "data": [
+    {
+      "id": "article-market-rss-0842d42ab08cfa8864b8",
+      "title": "Đường sắt Việt Nam cần ít nhất 105.000 nhân lực",
+      "url": "https://dantri.com.vn/thoi-su/duong-sat-viet-nam-can-it-nhat-105000-nhan-luc-20261218182602864.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-18T11:45:20+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Để đáp ứng nhu cầu phát triển ngành đường sắt, Việt Nam cần ít nhất 105.000 nhân lực đến năm 2035. Riêng tuyến đường sắt Lào Cai - Hà Nội - Hải Phòng cần đào tạo mới hơn 3.450 người.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-26ec1435eb31b1787427",
+      "title": "Chính phủ yêu cầu sửa Nghị định 168 về xử phạt vi phạm giao thông",
+      "url": "https://dantri.com.vn/thoi-su/chinh-phu-yeu-cau-sua-nghi-dinh-168-ve-xu-phat-vi-pham-giao-thong-20261218182855842.htm",
+      "category": "legal",
+      "module_ids": [
+        "legal"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-18T11:31:53+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Bộ Công an được giao khẩn trương nghiên cứu sửa đổi, bổ sung một số điều của Nghị định số 168 về xử phạt vi phạm giao thông để trình Chính phủ ban hành trong quý I năm 2027.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-69a84ae162d42adf16cc",
+      "title": "Đề xuất khai thác sân bay Long Thành từ tháng 10/2027",
+      "url": "https://vnexpress.net/de-xuat-khai-thac-san-bay-long-thanh-tu-thang-10-2027-5157750.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-18T11:03:18+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Do một số hạng mục chưa thể hoàn thành, ACV đề xuất khai thác sân bay Long Thành từ tháng 10/2027, lùi thêm gần một năm so với kế hoạch ban đầu.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-8a17e73d3bf469d75241",
       "title": "Đồng Nai mở rộng không gian phát triển với hai đô thị trọng điểm",
