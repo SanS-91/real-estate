@@ -1,9 +1,167 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261217T190814Z",
-  "generated_at": "2026-12-17T19:08:14.751327+00:00",
-  "record_count": 3303,
+  "build_id": "market-news-rss-20261218T005152Z",
+  "generated_at": "2026-12-18T00:51:52.630992+00:00",
+  "record_count": 3309,
   "data": [
+    {
+      "id": "article-market-rss-a8e27877c3d14543ad82",
+      "title": "Đồng Nai quy hoạch khu đô thị hỗn hợp Long Thành 2.250ha, có tháp 102 tầng",
+      "url": "https://dantri.com.vn/thoi-su/dong-nai-quy-hoach-khu-do-thi-hon-hop-long-thanh-2250ha-co-thap-102-tang-20261218063441394.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-18T00:13:30+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "dong-nai"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Trong quy hoạch đô thị hỗn hợp Long Thành, TP Đồng Nai định hướng bố trí công trình điểm nhấn tòa tháp cao khoảng 102 tầng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-18dbc16971a59dc943ae",
+      "title": "Giá vàng miếng SJC chênh với giá thế giới hơn 18 triệu đồng/lượng",
+      "url": "https://dantri.com.vn/kinh-doanh/gia-vang-mieng-sjc-chenh-voi-gia-the-gioi-hon-18-trieu-dongluong-20261218002126565.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-17T23:55:58+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Giá vàng thế giới sáng 18/12 phục hồi lên quanh 3.695 USD/ounce, trong khi vàng miếng SJC bán ra 135,5 triệu đồng/lượng, cao hơn giá thế giới quy đổi khoảng 18,2 triệu đồng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-cb986bfc4ce7bd499dcf",
+      "title": "Chủ căn hộ cho thuê ngắn hạn ở TPHCM lo vắng khách dịp Tết 2027",
+      "url": "https://dantri.com.vn/bat-dong-san/chu-can-ho-cho-thue-ngan-han-o-tphcm-lo-vang-khach-dip-tet-2027-20261217233322747.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-17T23:00:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Khách quốc tế đến TPHCM tăng hơn 33% trong 11 tháng, nhưng một số chủ căn hộ cho thuê ngắn hạn gần trung tâm cho biết lịch đặt phòng dịp Tết Đinh Mùi thưa thớt.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-bd1e47df8ef4587535ae",
+      "title": "14 ngân hàng trung ương lớn tăng lãi suất hơn 30 lần trong năm 2026",
+      "url": "https://dantri.com.vn/kinh-doanh/14-ngan-hang-trung-uong-lon-tang-lai-suat-hon-30-lan-trong-nam-2026-20261217230025932.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-17T23:00:00+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - ECB vừa nâng lãi suất lần thứ ba trong năm, nối dài làn sóng thắt chặt tiền tệ toàn cầu nhằm kiềm chế lạm phát. Người vay mua nhà, mua ôtô và doanh nghiệp đứng trước nguy cơ gánh chi phí vốn cao hơn.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-983336c699e55c99b193",
+      "title": "Lãi suất cho vay mua nhà vẫn neo cao",
+      "url": "https://thanhnien.vn/lai-suat-cho-vay-mua-nha-van-neo-cao-185261217213913272.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-17T23:00:00+00:00",
+      "source_id": "thanhnien-banking",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "sales"
+      ],
+      "importance": 2,
+      "summary": "Dù mặt bằng lãi suất đã giảm nhẹ, lãi vay mua nhà vẫn ở mức cao khiến giao dịch trên thị trường bất động sản trầm lắng ngay trong cao điểm cuối năm.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-07906aa4d5f1800914b5",
+      "title": "Chủ đầu tư địa ốc mở rộng sang nhà ở vừa túi tiền",
+      "url": "https://vnexpress.net/chu-dau-tu-dia-oc-mo-rong-sang-nha-o-vua-tui-tien-5153725.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-17T21:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Trước nhu cầu nhà ở thực và định hướng phát triển bền vững, nhiều doanh nghiệp địa ốc đang mở rộng sang phân khúc căn hộ vừa túi tiền, nhà ở xã hội và cho thuê.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-89d4f608fac78dfbcd4c",
       "title": "Hơn 80% dự án chung cư Hà Nội giảm giá rao bán",
