@@ -1,9 +1,34 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261218T045219Z",
-  "generated_at": "2026-12-18T04:52:19.629815+00:00",
-  "record_count": 3321,
+  "build_id": "market-news-rss-20261218T053849Z",
+  "generated_at": "2026-12-18T05:38:49.830072+00:00",
+  "record_count": 3323,
   "data": [
+    {
+      "id": "article-market-rss-24b75bca7da4564ef193",
+      "title": "Nhật Bản nâng lãi suất lên 1,5%, cao nhất 31 năm",
+      "url": "https://dantri.com.vn/kinh-doanh/nhat-ban-nang-lai-suat-len-15-cao-nhat-31-nam-20261218112937457.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-18T04:37:00+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Ngân hàng Trung ương Nhật Bản nâng lãi suất điều hành lên 1,5% nhằm kiểm soát lạm phát và hạn chế đà mất giá của đồng yên, đánh dấu lần tăng thứ ba trong năm nay.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-8c18d262397c1d95fc25",
       "title": "Muốn nhà đẹp năm 2027, đừng bỏ qua màu sàn gỗ này",
@@ -26,6 +51,31 @@
         "method": "official-rss",
         "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
         "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-3d9a704d97ac187d1bcb",
+      "title": "Lãi suất tại Nhật Bản lên cao nhất 31 năm",
+      "url": "https://vnexpress.net/lai-suat-tai-nhat-ban-len-cao-nhat-31-nam-5157521.html",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-18T04:21:23+00:00",
+      "source_id": "vnexpress-economy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Ngày 18/12, Ngân hàng Trung ương Nhật Bản (BOJ) nâng lãi suất tham chiếu từ 1,25% lên 1,5%.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/kinh-doanh.rss",
+        "publisher_host": "vnexpress.net",
         "publication_date_from_feed": true
       }
     },
