@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-18T12:52:31.737364+00:00",
+  "checked_at": "2026-12-18T13:04:12.111653+00:00",
   "feeds_configured": 16,
-  "feeds_fetched": 15,
-  "accepted_new": 3,
-  "production_written": true,
+  "feeds_fetched": 13,
+  "accepted_new": 0,
+  "production_written": false,
   "article_total": 3346,
   "published_by_module": {
     "market": 0,
-    "legal": 1,
-    "infrastructure": 2,
+    "legal": 0,
+    "infrastructure": 0,
     "macro": 0
   },
   "recent_by_module_7d": {
@@ -33,12 +33,7 @@
   "feed_status": [
     {
       "source_id": "vnexpress-real-estate",
-      "status": "parsed",
-      "feed_items": 50,
-      "new": 0,
-      "skipped": 50,
-      "duplicates": 50,
-      "filtered": 0
+      "status": "fetch-error"
     },
     {
       "source_id": "thanhnien-real-estate",
@@ -60,25 +55,20 @@
     },
     {
       "source_id": "vnexpress-economy",
-      "status": "fetch-error"
-    },
-    {
-      "source_id": "vnexpress-current-affairs",
-      "status": "parsed",
-      "feed_items": 50,
-      "new": 1,
-      "skipped": 49,
-      "duplicates": 10,
-      "filtered": 39
-    },
-    {
-      "source_id": "vnexpress-legal",
       "status": "parsed",
       "feed_items": 50,
       "new": 0,
       "skipped": 50,
-      "duplicates": 0,
-      "filtered": 50
+      "duplicates": 5,
+      "filtered": 45
+    },
+    {
+      "source_id": "vnexpress-current-affairs",
+      "status": "fetch-error"
+    },
+    {
+      "source_id": "vnexpress-legal",
+      "status": "fetch-error"
     },
     {
       "source_id": "tuoitre-business",
@@ -120,9 +110,9 @@
       "source_id": "dantri-current-affairs",
       "status": "parsed",
       "feed_items": 50,
-      "new": 2,
-      "skipped": 48,
-      "duplicates": 8,
+      "new": 0,
+      "skipped": 50,
+      "duplicates": 10,
       "filtered": 40
     },
     {
@@ -173,8 +163,16 @@
   ],
   "fetch_errors": [
     {
-      "source_id": "vnexpress-economy",
+      "source_id": "vnexpress-real-estate",
       "error": "ReadTimeout"
+    },
+    {
+      "source_id": "vnexpress-current-affairs",
+      "error": "ReadTimeout"
+    },
+    {
+      "source_id": "vnexpress-legal",
+      "error": "HTTPError"
     }
   ]
 }
