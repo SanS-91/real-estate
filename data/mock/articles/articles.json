@@ -1,9 +1,170 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261218T025145Z",
-  "generated_at": "2026-12-18T02:51:45.300588+00:00",
-  "record_count": 3315,
+  "build_id": "market-news-rss-20261218T045219Z",
+  "generated_at": "2026-12-18T04:52:19.629815+00:00",
+  "record_count": 3321,
   "data": [
+    {
+      "id": "article-market-rss-8c18d262397c1d95fc25",
+      "title": "Muốn nhà đẹp năm 2027, đừng bỏ qua màu sàn gỗ này",
+      "url": "https://dantri.com.vn/bat-dong-san/muon-nha-dep-nam-2027-dung-bo-qua-mau-san-go-nay-20261217211119709.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-18T04:36:39+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Sắc vàng mật ong được dự báo trở thành xu hướng sàn gỗ năm 2027 nhờ vẻ ấm áp, tự nhiên và dễ kết hợp với nhiều phong cách nội thất.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-fae9a2fe2b6143cb85f4",
+      "title": "TPHCM đẩy nhanh thủ tục, tháo gỡ vướng mắc dự án cải tạo cư xá Thanh Đa",
+      "url": "https://dantri.com.vn/thoi-su/tphcm-day-nhanh-thu-tuc-thao-go-vuong-mac-du-an-cai-tao-cu-xa-thanh-da-20261218102636821.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-18T04:14:02+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - TPHCM yêu cầu tháo gỡ vướng mắc, đẩy nhanh thủ tục dự án cải tạo, xây dựng cụm chung cư ở cư xá Thanh Đa. Thành phố sẽ áp dụng kinh nghiệm của dự án trên để áp dụng với các dự án cải tạo chung cư cũ.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-ee057293f436fc62b36f",
+      "title": "Bộ Quốc phòng đề nghị 41 vị trí đất xây nhà ở tại Hà Nội",
+      "url": "https://dantri.com.vn/thoi-su/bo-quoc-phong-de-nghi-41-vi-tri-dat-xay-nha-o-tai-ha-noi-20261218105347622.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-18T04:09:19+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Nhu cầu nhà ở của các gia đình quân nhân tại Hà Nội hiện khoảng 40.000 căn hộ. Bộ Quốc phòng đã đề xuất 41 vị trí đất với tổng diện tích gần 194ha để triển khai các dự án.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-7055905068b86ad83107",
+      "title": "Quảng Ninh khởi công cảng gần 3.900 tỷ đồng",
+      "url": "https://vnexpress.net/quang-ninh-khoi-cong-cang-gan-3-900-ty-dong-5157474.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-18T03:59:16+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Bến cảng Sông Chanh 3 công suất 12 triệu tấn mỗi năm được khởi công ngày 18/12, cùng lúc kích hoạt hệ thống cảng khu công nghiệp Bắc Tiền Phong.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-d6d39f5692942043b8fb",
+      "title": "FDI mở rộng tại Quảng Ninh, lợi thế cho nhà phố hoàn thiện Vịnh Bình Minh 1",
+      "url": "https://dantri.com.vn/bat-dong-san/fdi-mo-rong-tai-quang-ninh-loi-the-cho-nha-pho-hoan-thien-vinh-binh-minh-1-20261218095235216.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-18T02:57:40+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [
+        "vinhomes"
+      ],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Bên cạnh sức hút du lịch, dòng vốn FDI và nhân lực chất lượng cao dịch chuyển đến Quảng Ninh góp phần gia tăng nhu cầu thuê nhà dài hạn, mở ra cơ hội khai thác dòng liền kề 70m² hoàn thiện tại Vịnh Bình Minh 1, Vinhomes Global Gate Hạ Long.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-9207e525adff9f18ac28",
+      "title": "Một phường ở TPHCM đề xuất đền bù đất quốc lộ 13 gần 56 triệu đồng/m2",
+      "url": "https://dantri.com.vn/thoi-su/mot-phuong-o-tphcm-de-xuat-den-bu-dat-quoc-lo-13-gan-56-trieu-dongm2-20261217224912687.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-18T02:51:38+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "pricing",
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Dự thảo phương án bồi thường tuyến metro số 2 qua phường Thuận Giao (TPHCM) đề xuất giá đất ở mặt tiền quốc lộ 13 cao nhất gần 56 triệu đồng/m2.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-3753aaab4acde7729828",
       "title": "Sân Chi Lăng ra sao sau khi phá dỡ, giá khởi điểm giảm gần 2.000 tỷ đồng?",
