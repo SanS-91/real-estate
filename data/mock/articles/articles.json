@@ -1,9 +1,163 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261218T005152Z",
-  "generated_at": "2026-12-18T00:51:52.630992+00:00",
-  "record_count": 3309,
+  "build_id": "market-news-rss-20261218T025145Z",
+  "generated_at": "2026-12-18T02:51:45.300588+00:00",
+  "record_count": 3315,
   "data": [
+    {
+      "id": "article-market-rss-3753aaab4acde7729828",
+      "title": "Sân Chi Lăng ra sao sau khi phá dỡ, giá khởi điểm giảm gần 2.000 tỷ đồng?",
+      "url": "https://dantri.com.vn/bat-dong-san/san-chi-lang-ra-sao-sau-khi-pha-do-gia-khoi-diem-giam-gan-2000-ty-dong-20261218082747532.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-18T02:09:05+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Sân vận động Chi Lăng (Đà Nẵng) đã được phá dỡ, chỉ còn mặt bằng ngổn ngang đất đá. Khu đất tiếp tục được đưa ra đấu giá lần thứ 9 với giá khởi điểm 7.780 tỷ đồng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-9cdc7775bbb7605f00eb",
+      "title": "Sun Urban City phát triển không gian sống xanh, nhiều trải nghiệm cho cư dân",
+      "url": "https://vnexpress.net/sun-urban-city-phat-trien-khong-gian-song-xanh-nhieu-trai-nghiem-cho-cu-dan-5156340.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-18T02:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Sun Urban City phát triển hệ sinh thái kết hợp không gian an cư và nghỉ dưỡng, tạo điều kiện cho trẻ nhỏ gần gũi thiên nhiên, khám phá sở thích và tăng thời gian tương tác với gia đình, cộng đồng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-d300756ad414f1c90fcd",
+      "title": "Giá vàng hôm nay 18.12.2026: Bật tăng, PNJ vẫn mua thấp nhất thị trường",
+      "url": "https://thanhnien.vn/gia-vang-hom-nay-18122026-bat-tang-pnj-van-mua-thap-nhat-thi-truong-185261218081638742.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-18T01:52:00+00:00",
+      "source_id": "thanhnien-banking",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Giá vàng thế giới lẫn trong nước bật tăng nhờ đồng USD suy yếu và một số nhà đầu tư mua trở lại.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-88cbe407941a790d263f",
+      "title": "Từ trải nghiệm golf đến xu hướng sống và tích sản của giới thượng lưu",
+      "url": "https://dantri.com.vn/bat-dong-san/tu-trai-nghiem-golf-den-xu-huong-song-va-tich-san-cua-gioi-thuong-luu-20261216161314481.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-18T01:00:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Golf đang dần trở thành một phần của phong cách sống hiện đại, góp phần định hình du lịch cao cấp và gia tăng sức hút cho bất động sản nghỉ dưỡng, trong đó có những tổ hợp sở hữu hệ sinh thái golf như Newtown Legend.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-7db847c69ed3261974fa",
+      "title": "Đón chờ màn bắn pháo hoa chào năm mới 2027 tại Nam Long II Central Lake",
+      "url": "https://dantri.com.vn/bat-dong-san/don-cho-man-ban-phao-hoa-chao-nam-moi-2027-tai-nam-long-ii-central-lake-20261217152033566.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-18T01:00:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [
+        "nam-long-ii-central-lake"
+      ],
+      "developer_ids": [
+        "nam-long"
+      ],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Những ngày cuối tháng 12, Cần Thơ bước vào mùa du lịch sôi động. Dịp này, người dân thành phố, du khách có thêm điểm hẹn mới mang tên “Nam Long Holiday Glow” - Ấm ánh đèn nhà, rực rỡ chào năm 2027 (24-27/12) tại khu đô thị Nam Long II Central Lake.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-17c263ded43b57382649",
+      "title": "Cải tạo Khu tập thể Trương Định: 82% hộ dân đồng thuận tại cuộc họp lần đầu",
+      "url": "https://dantri.com.vn/bat-dong-san/cai-tao-khu-tap-the-truong-dinh-82-ho-dan-dong-thuan-tai-cuoc-hop-lan-dau-20261217210910264.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-18T01:00:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Từ băn khoăn về chủ đầu tư đến quyền lợi bồi thường, tái định cư, hội nghị lấy ý kiến cư dân Khu tập thể Trương Định ngày 13/12 do UBND phường Tương Mai và Văn Phú tổ chức đã ghi nhận tỷ lệ đồng thuận đạt 82%.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-a8e27877c3d14543ad82",
       "title": "Đồng Nai quy hoạch khu đô thị hỗn hợp Long Thành 2.250ha, có tháp 102 tầng",
