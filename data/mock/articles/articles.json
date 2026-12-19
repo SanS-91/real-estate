@@ -1,9 +1,144 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261219T105136Z",
-  "generated_at": "2026-12-19T10:51:36.363624+00:00",
-  "record_count": 3385,
+  "build_id": "market-news-rss-20261219T123403Z",
+  "generated_at": "2026-12-19T12:34:03.172682+00:00",
+  "record_count": 3390,
   "data": [
+    {
+      "id": "article-market-rss-25e15576cb173b0a4fc7",
+      "title": "Khai trương Vinpearl Tuyên Quang và phố thương mại J-Town tại Vinhomes Mỹ Lâm",
+      "url": "https://dantri.com.vn/bat-dong-san/khai-truong-vinpearl-tuyen-quang-va-pho-thuong-mai-j-town-tai-vinhomes-my-lam-20261219172633097.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-19T10:58:53+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [
+        "vinhomes"
+      ],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Ngày 19/12, Tập đoàn Vingroup khai trương quần thể du lịch nghỉ dưỡng khoáng nóng cao cấp Vinpearl Tuyên Quang và Khu phố thương mại J-Town tại Vinhomes Mỹ Lâm.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-97e70d1c6d3ddc355d07",
+      "title": "'Mời' doanh nghiệp đăng ký thí điểm làm nhà ở thương mại",
+      "url": "https://thanhnien.vn/moi-doanh-nghiep-dang-ky-thi-diem-lam-nha-o-thuong-mai-18526121916453246.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-19T10:55:00+00:00",
+      "source_id": "thanhnien-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Sở Nông nghiệp và Môi trường TP.HCM vừa thông báo tiếp nhận hồ sơ đăng ký thực hiện dự án nhà ở thương mại theo cơ chế thí điểm, áp dụng đối với các tổ chức có nhu cầu thỏa thuận nhận quyền sử dụng đất hoặc đang có quyền sử dụng đất trên địa bàn thành phố.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-9084b5a5a5a2e2136abe",
+      "title": "Phường Gia Định dự kiến bồi thường đất làm metro gần 300 triệu đồng mỗi m2",
+      "url": "https://vnexpress.net/phuong-gia-dinh-du-kien-boi-thuong-dat-lam-metro-gan-300-trieu-dong-moi-m2-5157980.html",
+      "category": "market",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-19T10:45:15+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Hơn 2.000 m2 đất tại phường Gia Định dự kiến được thu hồi để làm tuyến metro Thủ Dầu Một - TP HCM, với giá bồi thường đất ở mức cao nhất hơn 297 triệu đồng mỗi m2.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-f20b0d7f4fb7662189e5",
+      "title": "Sắp hết năm, thêm ngân hàng nâng lãi suất thỏa thuận lên sát 9%/năm",
+      "url": "https://dantri.com.vn/kinh-doanh/sap-het-nam-them-ngan-hang-nang-lai-suat-thoa-thuan-len-sat-9nam-20261219160014896.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-19T10:30:17+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Với lãi suất trên 9%/năm, nếu khách gửi 1 tỷ đồng, khoản lãi ước tính nhận về cuối kỳ lên đến 91 triệu đồng. Tương đương mỗi tháng, khoản tiết kiệm trên mang về dòng tiền khoảng 7,6 triệu đồng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-7104bdb3dbbc91458865",
+      "title": "Dự án khu du lịch ở Quảng Trị \"đắp chiếu\" nhiều năm, xin gia hạn tiếp",
+      "url": "https://dantri.com.vn/bat-dong-san/du-an-khu-du-lich-o-quang-tri-dap-chieu-nhieu-nam-xin-gia-han-tiep-20261219143158760.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-19T10:22:38+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Dự án Khu du lịch sinh thái Sài Gòn - Bảo Ninh ở tỉnh Quảng Trị đã được điều chỉnh tiến độ đến cuối năm 2028. Dự án này chỉ mới hoàn thành phần thô khối khách sạn và dừng thi công suốt nhiều năm.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-f8502a7097fbc720ac4f",
       "title": "Hà Nội khởi công 17 trụ sở công an cấp xã",
