@@ -1,34 +1,34 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-19T05:29:17.717470+00:00",
+  "checked_at": "2026-12-19T06:51:39.757427+00:00",
   "feeds_configured": 16,
-  "feeds_fetched": 15,
+  "feeds_fetched": 16,
   "accepted_new": 4,
   "production_written": true,
-  "article_total": 3373,
+  "article_total": 3377,
   "published_by_module": {
     "market": 3,
     "legal": 0,
-    "infrastructure": 1,
-    "macro": 0
+    "infrastructure": 0,
+    "macro": 1
   },
   "recent_by_module_7d": {
-    "market": 183,
+    "market": 185,
     "legal": 24,
-    "infrastructure": 107,
-    "macro": 54
+    "infrastructure": 106,
+    "macro": 55
   },
   "recent_by_module_30d": {
-    "market": 794,
+    "market": 795,
     "legal": 172,
-    "infrastructure": 421,
+    "infrastructure": 420,
     "macro": 231
   },
   "latest_published_by_module": {
-    "market": "2026-12-19T04:44:40+00:00",
+    "market": "2026-12-19T05:56:00+00:00",
     "legal": "2026-12-19T04:14:57+00:00",
     "infrastructure": "2026-12-19T04:32:26+00:00",
-    "macro": "2026-12-19T03:30:00+00:00"
+    "macro": "2026-12-19T05:42:28+00:00"
   },
   "feed_status": [
     {
@@ -53,9 +53,9 @@
       "source_id": "dantri-real-estate",
       "status": "parsed",
       "feed_items": 50,
-      "new": 0,
-      "skipped": 50,
-      "duplicates": 50,
+      "new": 2,
+      "skipped": 48,
+      "duplicates": 48,
       "filtered": 0
     },
     {
@@ -78,7 +78,12 @@
     },
     {
       "source_id": "vnexpress-legal",
-      "status": "fetch-error"
+      "status": "parsed",
+      "feed_items": 50,
+      "new": 0,
+      "skipped": 50,
+      "duplicates": 0,
+      "filtered": 50
     },
     {
       "source_id": "tuoitre-business",
@@ -111,18 +116,18 @@
       "source_id": "dantri-business",
       "status": "parsed",
       "feed_items": 50,
-      "new": 0,
-      "skipped": 50,
-      "duplicates": 7,
+      "new": 1,
+      "skipped": 49,
+      "duplicates": 6,
       "filtered": 43
     },
     {
       "source_id": "dantri-current-affairs",
       "status": "parsed",
       "feed_items": 50,
-      "new": 3,
-      "skipped": 47,
-      "duplicates": 10,
+      "new": 0,
+      "skipped": 50,
+      "duplicates": 13,
       "filtered": 37
     },
     {
@@ -171,10 +176,5 @@
       "filtered": 49
     }
   ],
-  "fetch_errors": [
-    {
-      "source_id": "vnexpress-legal",
-      "error": "ReadTimeout"
-    }
-  ]
+  "fetch_errors": []
 }

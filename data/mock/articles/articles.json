@@ -1,9 +1,90 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261219T052917Z",
-  "generated_at": "2026-12-19T05:29:17.717470+00:00",
-  "record_count": 3373,
+  "build_id": "market-news-rss-20261219T065139Z",
+  "generated_at": "2026-12-19T06:51:39.757427+00:00",
+  "record_count": 3377,
   "data": [
+    {
+      "id": "article-market-rss-e9f4d32ab8a308afb6aa",
+      "title": "Thanh khoản căn hộ TPHCM sụt giảm, hơn 40% nguồn cung dời lịch mở bán",
+      "url": "https://dantri.com.vn/bat-dong-san/thanh-khoan-can-ho-tphcm-sut-giam-hon-40-nguon-cung-doi-lich-mo-ban-20261219121828879.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-19T05:56:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "supply"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Hơn 40% nguồn cung dự kiến bị dời lịch mở bán khi sức mua cuối năm giảm sâu, buộc nhiều chủ đầu tư tại TPHCM giãn kế hoạch ra hàng sang năm 2027.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-e985b1c3171b0f886dd4",
+      "title": "Ngân hàng có thật muốn cho vay xanh, doanh nghiệp chờ giờ giảm 2% lãi suất?",
+      "url": "https://dantri.com.vn/kinh-doanh/ngan-hang-co-that-muon-cho-vay-xanh-doanh-nghiep-cho-gio-giam-2-lai-suat-20261215103339009.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-19T05:42:28+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Ngân hàng mở rộng các chương trình tín dụng xanh, doanh nghiệp, đặc biệt là nhóm nhỏ và vừa, vẫn gặp nhiều rào cản khi vay vốn. Chính sách giảm 2%/năm lãi suất đang được trông ngóng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-df07b14d58727ab7614e",
+      "title": "Rạp phim trước năm 1975 ở TPHCM chào giá cho thuê hơn 121 triệu đồng/tháng",
+      "url": "https://dantri.com.vn/bat-dong-san/rap-phim-truoc-nam-1975-o-tphcm-chao-gia-cho-thue-hon-121-trieu-dongthang-20261219120528731.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-19T05:17:47+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Rạp Nam Quang, một rạp phim hoạt động từ trước năm 1975 tại TPHCM, được chào giá cho thuê hơn 121 triệu đồng/tháng. Đơn vị đưa ra mức giá cao nhất sẽ được quyền thuê.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-0aed3dbdece4d348f30b",
       "title": "TPHCM gấp rút chuẩn bị vốn cho dự án chống ngập tại 8 phường, xã",
@@ -319,6 +400,31 @@
         "method": "official-rss",
         "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
         "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-dadbbb07d3c13bbc058f",
+      "title": "Cháy dãy nhà ở Cần Thơ, 5 người trong gia đình chủ tiệm điện thoại tử vong",
+      "url": "https://vnexpress.net/chay-day-nha-o-can-tho-5-nguoi-trong-gia-dinh-chu-tiem-dien-thoai-tu-vong-5157815.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-19T01:05:19+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Sáu căn nhà ở chợ Trung An, phường Trung Nhứt, bốc cháy dữ dội, năm người cùng gia đình chủ tiệm điện thoại bị mắc kẹt, tử vong, sáng 19/12.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
         "publication_date_from_feed": true
       }
     },
