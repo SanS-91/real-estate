@@ -1,9 +1,63 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261219T045242Z",
-  "generated_at": "2026-12-19T04:52:42.810061+00:00",
-  "record_count": 3369,
+  "build_id": "market-news-rss-20261219T052917Z",
+  "generated_at": "2026-12-19T05:29:17.717470+00:00",
+  "record_count": 3373,
   "data": [
+    {
+      "id": "article-market-rss-0aed3dbdece4d348f30b",
+      "title": "TPHCM gấp rút chuẩn bị vốn cho dự án chống ngập tại 8 phường, xã",
+      "url": "https://dantri.com.vn/thoi-su/tphcm-gap-rut-chuan-bi-von-cho-du-an-chong-ngap-tai-8-phuong-xa-20261219113548355.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-19T04:44:40+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - UBND TPHCM yêu cầu các đơn vị bố trí vốn và hoàn thành các nhiệm vụ đối với một số dự án quan trọng, cấp bách. Trong đó có dự án kiểm soát triều, phòng, chống ngập tại 8 phường, xã.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-4f9a95a52fafdaa4f337",
+      "title": "Mở nút giao Tân Hiệp trên cao tốc Biên Hòa - Vũng Tàu trong tháng 12",
+      "url": "https://dantri.com.vn/thoi-su/mo-nut-giao-tan-hiep-tren-cao-toc-bien-hoa-vung-tau-trong-thang-12-20261219111539881.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-19T04:32:26+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Ban Quản lý dự án 85 được đề nghị sớm tiếp thu ý kiến của Cục Cảnh sát giao thông, hoàn thiện phương án để đưa các nút giao cao tốc Biên Hòa - Vũng Tàu vào khai thác chính thức.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-777c76349b26543f2266",
       "title": "Bộ Công Thương được giao xây dựng loạt nghị định sửa đổi 4 luật lớn",
@@ -72,6 +126,31 @@
       "tags": [],
       "importance": 2,
       "summary": "(Dân trí) - Trong vụ cháy 7 căn nhà liền kề ở Cần Thơ, đến thời điểm hiện tại đã xác định có 4 người tử vong, một người mất tích; thiệt hại tài sản bước đầu ước tính khoảng 7,4 tỷ đồng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-1f33d86a36c09121b4d7",
+      "title": "Vụ cháy cả dãy nhà ở Cần Thơ: 5 nạn nhân là người trong cùng gia đình",
+      "url": "https://dantri.com.vn/thoi-su/vu-chay-ca-day-nha-o-can-tho-5-nan-nhan-la-nguoi-trong-cung-gia-dinh-20261219100448162.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-19T03:25:29+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Trong vụ cháy 7 căn nhà liền kề ở Cần Thơ, đến thời điểm hiện tại đã xác định có 2 người tử vong, 3 người mất tích; thiệt hại tài sản bước đầu ước tính khoảng 7,4 tỷ đồng.",
       "source_verification": {
         "method": "official-rss",
         "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
@@ -261,6 +340,31 @@
       "tags": [],
       "importance": 2,
       "summary": "Sáu căn nhà ở chợ Trung An, phường Trung Nhứt, bốc cháy dữ dội, năm người cùng gia đình mắc kẹt ở cửa hàng, trong đó hai thi thể đã được tìm thấy, sáng 19/12.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-ac76f3ad4c712f96dae6",
+      "title": "Cháy dãy nhà ở Cần Thơ, ba người trong gia đình tử vong",
+      "url": "https://vnexpress.net/chay-day-nha-o-can-tho-ba-nguoi-trong-gia-dinh-tu-vong-5157815.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-19T01:05:19+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Sáu căn nhà ở chợ Trung An, phường Trung Nhứt, bốc cháy dữ dội, năm người cùng gia đình mắc kẹt ở cửa hàng, trong đó ba thi thể đã được tìm thấy, sáng 19/12.",
       "source_verification": {
         "method": "official-rss",
         "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
