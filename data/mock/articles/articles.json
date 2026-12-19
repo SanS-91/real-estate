@@ -1,9 +1,111 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261219T145135Z",
-  "generated_at": "2026-12-19T14:51:35.681816+00:00",
-  "record_count": 3394,
+  "build_id": "market-news-rss-20261219T183635Z",
+  "generated_at": "2026-12-19T18:36:35.288925+00:00",
+  "record_count": 3398,
   "data": [
+    {
+      "id": "article-market-rss-c8a1d682b532d5e8d7f6",
+      "title": "Vay 4,5 tỷ đồng mua hai căn hộ, có nên bán một căn giảm nợ?",
+      "url": "https://vnexpress.net/vay-4-5-ty-dong-mua-hai-can-ho-co-nen-ban-mot-can-giam-no-5157886.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-19T17:15:35+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Nếu không có nguồn tiền nhàn rỗi ổn định để bù dòng tiền âm, việc giữ đồng thời hai căn sẽ tạo áp lực tài chính đáng kể, theo chuyên gia.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-b9c03837e63e8d9cb00d",
+      "title": "Ngôi nhà Nhật Bản lấy cảm hứng từ lối sống nguyên thủy",
+      "url": "https://vnexpress.net/ngoi-nha-nhat-ban-lay-cam-hung-tu-loi-song-nguyen-thuy-5157982.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-19T17:03:54+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Căn nhà 124 m2 được chia thành hai khối sáng và tối, gợi nhắc tập quán nấu nướng ngoài trời, nghỉ ngơi trong hang đá của người nguyên thủy.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-1072ab6812b9dc3a7010",
+      "title": "Nhiều ngân hàng bất ngờ hạ lãi vay mua nhà dưới 10%, người vay chú ý gì?",
+      "url": "https://dantri.com.vn/kinh-doanh/nhieu-ngan-hang-bat-ngo-ha-lai-vay-mua-nha-duoi-10-nguoi-vay-chu-y-gi-20261219205144918.htm",
+      "category": "market",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-19T15:22:42+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Lãi vay mua nhà ưu đãi tại nhiều ngân hàng được công bố dưới 10%/năm, có nơi chỉ từ 3,99%/năm cho nhóm khách hàng ưu tiên. Dù vậy, lãi suất thả nổi sau ưu đãi vẫn là yếu tố người vay cần cân nhắc kỹ.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-9f44f3aef0f5a353de2e",
+      "title": "Lương thợ xây có nơi tới 40 triệu/tháng, xe limousine đón tận công trường",
+      "url": "https://dantri.com.vn/bat-dong-san/luong-tho-xay-co-noi-toi-40-trieuthang-xe-limousine-don-tan-cong-truong-20261219203154410.htm",
+      "category": "market",
+      "module_ids": [
+        "legal"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-19T14:29:50+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Khan hiếm lao động đẩy lương thợ xây tay nghề cao có nơi chạm 40 triệu đồng/tháng, một số doanh nghiệp cho xe limousine đón tận công trường, trong khi cơn khát nhân lực dự báo kéo sang đầu năm 2027.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-a4ede9156ec745c03837",
       "title": "Bí thư An Giang đến nhà tặng quà các hộ dân sớm giao đất phục vụ dự án APEC",
