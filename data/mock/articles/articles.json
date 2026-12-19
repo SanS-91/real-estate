@@ -1,9 +1,138 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261219T005326Z",
-  "generated_at": "2026-12-19T00:53:26.981404+00:00",
-  "record_count": 3356,
+  "build_id": "market-news-rss-20261219T025140Z",
+  "generated_at": "2026-12-19T02:51:40.916220+00:00",
+  "record_count": 3362,
   "data": [
+    {
+      "id": "article-market-rss-33bf2aa3bdd3d7168e99",
+      "title": "Tài xế ô tô tập lái bị phạt 35 triệu đồng vì quay đầu xe trên cao tốc",
+      "url": "https://dantri.com.vn/thoi-su/tai-xe-o-to-tap-lai-bi-phat-35-trieu-dong-vi-quay-dau-xe-tren-cao-toc-20261219090951567.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-19T02:13:45+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Nam tài xế ô tô tập lái điều khiển xe nhưng quay đầu trên đường cao tốc. Hành vi vi phạm của tài xế đã bị người dân ghi hình và gửi tới Cục CSGT.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-5f1e8d7a1a14eb37587f",
+      "title": "Giá vàng hôm nay 19.12.2026: Quay đầu giảm trong ngày cuối tuần",
+      "url": "https://thanhnien.vn/gia-vang-hom-nay-19122026-quay-dau-giam-trong-ngay-cuoi-tuan-185261219081244707.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-19T01:50:00+00:00",
+      "source_id": "thanhnien-banking",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Giá vàng thế giới lẫn trong nước đồng loạt quay đầu đi xuống trong phiên cuối tuần.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-28bdc50b14ebfbf0e6e1",
+      "title": "Môi giới bất động sản nghỉ tết sớm",
+      "url": "https://thanhnien.vn/moi-gioi-bat-dong-san-nghi-tet-som-185261218182009054.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-19T01:07:00+00:00",
+      "source_id": "thanhnien-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "sales"
+      ],
+      "importance": 2,
+      "summary": "Dù còn gần 1,5 tháng nữa mới đến Tết Nguyên đán thế nhưng nhiều sàn giao dịch bất động sản đã rục rịch cho nhân viên nghỉ tết sớm. Lí do là thanh khoản thị trường xuống thấp trong khi các chi phí hoạt động của doanh nghiệp tăng cao.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-3697e37b4268c9bb72c1",
+      "title": "Cháy 7 căn nhà ở Cần Thơ, 1 người chết, đang tìm kiếm 4 người mất tích",
+      "url": "https://dantri.com.vn/thoi-su/chay-7-can-nha-o-can-tho-1-nguoi-chet-dang-tim-kiem-4-nguoi-mat-tich-20261219074522877.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-19T01:03:16+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Vụ hỏa hoạn xảy ra tại khu vực chợ Trung An, TP Cần Thơ, khiến 7 căn nhà bị ảnh hưởng. Lực lượng chức năng vừa tìm thấy 1 thi thể và đang tích cực tìm kiếm các nạn nhân còn lại.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-c11c2ac4b624c0d1c645",
+      "title": "Sống ven sông - Giá trị an cư khác biệt giữa lòng đô thị biển Quy Nhơn",
+      "url": "https://thanhnien.vn/song-ven-song-gia-tri-an-cu-khac-biet-giua-long-do-thi-bien-quy-nhon-185261218151547007.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "source_id": "thanhnien-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Không chỉ được thiên nhiên ưu đãi với đường bờ biển tuyệt đẹp, Quy Nhơn còn sở hữu những không gian sống ven sông giàu giá trị cảnh quan. Tại đây, nhịp sống đô thị và thiên nhiên có thể song hành, mở ra những chuẩn mực an cư khác biệt.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-68c41c32775eac7426bd",
       "title": "Tâm tư cư dân trước kế hoạch xây lại cụm chung cư Ngô Gia Tự ở TPHCM",
@@ -133,6 +262,36 @@
         "method": "official-rss",
         "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
         "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-2f3a5627969b53f95e85",
+      "title": "Hạ tầng giao thông sẽ định hình lại bản đồ bất động sản TP HCM",
+      "url": "https://vnexpress.net/ha-tang-giao-thong-se-dinh-hinh-lai-ban-do-bat-dong-san-tp-hcm-5157256.html",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-18T21:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Hàng triệu người Hàn Quốc rời Seoul sang các đô thị lân cận khi mạng lưới giao thông nước này mở rộng, gợi mở cách TP HCM tổ chức lại các cực dân cư, việc làm và thị trường bất động sản sau sáp nhập, theo chuyên gia.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
         "publication_date_from_feed": true
       }
     },
