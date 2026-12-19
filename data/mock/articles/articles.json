@@ -1,9 +1,141 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261218T190318Z",
-  "generated_at": "2026-12-18T19:03:18.907376+00:00",
-  "record_count": 3351,
+  "build_id": "market-news-rss-20261219T005326Z",
+  "generated_at": "2026-12-19T00:53:26.981404+00:00",
+  "record_count": 3356,
   "data": [
+    {
+      "id": "article-market-rss-68c41c32775eac7426bd",
+      "title": "Tâm tư cư dân trước kế hoạch xây lại cụm chung cư Ngô Gia Tự ở TPHCM",
+      "url": "https://dantri.com.vn/thoi-su/tam-tu-cu-dan-truoc-ke-hoach-xay-lai-cum-chung-cu-ngo-gia-tu-o-tphcm-20261216154248170.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-19T00:00:00+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Gắn bó nhiều năm với chung cư Ngô Gia Tự, phường Vườn Lài (TPHCM), không ít cư dân mong muốn được ở lại nơi quen thuộc, nhưng cũng có hộ lo ngại áp lực tài chính khi tái định cư.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-d1ad783f9f2b102a03a5",
+      "title": "8 chi tiết tưởng lỗi thời trong nhà cổ lại được chuyên gia khuyên giữ",
+      "url": "https://dantri.com.vn/bat-dong-san/8-chi-tiet-tuong-loi-thoi-trong-nha-co-lai-duoc-chuyen-gia-khuyen-giu-20261217205317238.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-18T23:00:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Nhiều cấu kiện ở nhà cũ sở hữu độ bền vượt thời gian. Các chuyên gia nội thất khuyên gia chủ nên giữ lại và làm mới để vừa tiết kiệm chi phí, vừa tạo nét độc bản cho không gian.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-a57e1b87e7e61c0de3a7",
+      "title": "Có nên giảm tốc độ xe khách trên cao tốc?",
+      "url": "https://thanhnien.vn/co-nen-giam-toc-do-xe-khach-tren-cao-toc-185261218172206024.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-18T23:00:00+00:00",
+      "source_id": "thanhnien-policy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Bộ Xây dựng đang đề xuất quy định giới hạn tốc độ riêng đối với xe khách và xe tải trọng lớn trên đường cao tốc xuống còn 90 km/giờ. Vì sao và liệu có khả thi?",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/chinh-sach-phat-trien.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-3e84d6ab5a63ce212b05",
+      "title": "Người mua nhà ngại xuống tiền, kênh nào đang hút vốn nhàn rỗi cuối năm 2026?",
+      "url": "https://dantri.com.vn/bat-dong-san/nguoi-mua-nha-ngai-xuong-tien-kenh-nao-dang-hut-von-nhan-roi-cuoi-nam-2026-20261218212407953.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-18T23:00:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Lãi vay sau ưu đãi có thể lên 12%/năm khiến nhiều người hoãn mua nhà, chủ đầu tư phải xoay vốn. Trong khi đó, tiền gửi và trái phiếu doanh nghiệp hút vốn nhàn rỗi nhờ lãi suất quanh 9%/năm.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-3e2c44741a35e7f00bb7",
+      "title": "Vì sao tỷ giá tăng nhanh?",
+      "url": "https://thanhnien.vn/vi-sao-ty-gia-tang-nhanh-185261218204816025.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-18T23:00:00+00:00",
+      "source_id": "thanhnien-banking",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "supply"
+      ],
+      "importance": 2,
+      "summary": "Các ngân hàng thương mại tăng nhanh giá USD trong 5 tuần trở lại đây, trong khi đó tỷ giá trung tâm do Ngân hàng Nhà nước công bố liên tục xác lập các đỉnh mới. Dù vậy, giá USD dự báo sẽ không biến động mạnh trong thời gian tới khi nguồn cung dồi dào.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-424fd3afb0d97545f1df",
       "title": "Nhà ở xã hội cho công an tại Ciputra mở bán gần 37 triệu đồng một m2",
