@@ -1,9 +1,61 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261219T085136Z",
-  "generated_at": "2026-12-19T08:51:36.825651+00:00",
-  "record_count": 3383,
+  "build_id": "market-news-rss-20261219T105136Z",
+  "generated_at": "2026-12-19T10:51:36.363624+00:00",
+  "record_count": 3385,
   "data": [
+    {
+      "id": "article-market-rss-f8502a7097fbc720ac4f",
+      "title": "Hà Nội khởi công 17 trụ sở công an cấp xã",
+      "url": "https://dantri.com.vn/thoi-su/ha-noi-khoi-cong-17-tru-so-cong-an-cap-xa-20261219154854658.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-19T09:03:23+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - 17 dự án xây dựng trụ sở công an cấp xã tại Hà Nội được khởi công hôm nay. Các công trình được thiết kế phổ biến 4-5 tầng nổi và một tầng hầm.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-2d3041bef6d7be41980e",
+      "title": "Giá vàng giảm tiếp, quỹ vàng lớn nhất thế giới vẫn mua hơn 14 tấn trong đêm",
+      "url": "https://dantri.com.vn/kinh-doanh/gia-vang-giam-tiep-quy-vang-lon-nhat-the-gioi-van-mua-hon-14-tan-trong-dem-20261219150137960.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-19T08:41:08+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Giữa lúc giá vàng giảm tuần thứ hai liên tiếp do USD tăng và lợi suất trái phiếu Mỹ neo cao, quỹ SPDR Gold Trust và nhiều ngân hàng trung ương vẫn tranh thủ mua ròng quy mô lớn.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-f326ad0ce0d512a619e9",
       "title": "Hưng Lộc Phát và hành trình 25 năm đầy tự hào",
