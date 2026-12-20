@@ -1,9 +1,90 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261220T045142Z",
-  "generated_at": "2026-12-20T04:51:42.007753+00:00",
-  "record_count": 3410,
+  "build_id": "market-news-rss-20261220T065136Z",
+  "generated_at": "2026-12-20T06:51:36.408197+00:00",
+  "record_count": 3413,
   "data": [
+    {
+      "id": "article-market-rss-b3748a38a2e7a521b3ac",
+      "title": "Khởi công cao tốc Bắc Kạn - Cao Bằng khoảng 29.300 tỷ đồng",
+      "url": "https://dantri.com.vn/thoi-su/khoi-cong-cao-toc-bac-kan-cao-bang-khoang-29300-ty-dong-20261220125222812.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-20T05:57:21+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Cao tốc Bắc Kạn - Cao Bằng dài 82,5km, quy mô 4 làn xe với tổng vốn đầu tư khoảng 29.300 tỷ đồng và dự kiến hoàn thành năm 2029.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-7c2802bacb7b12a91cb1",
+      "title": "Khởi công cao tốc Bắc Kạn - Cao Bằng",
+      "url": "https://vnexpress.net/khoi-cong-cao-toc-bac-kan-cao-bang-5158125.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-20T05:00:38+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Cao tốc Bắc Kạn - Cao Bằng dài 82 km, quy mô 4 làn xe, tổng vốn đầu tư 29.300 tỷ đồng, được khởi công sáng 20/12, dự kiến hoàn thành năm 2029.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-8849d411ce796e76bf59",
+      "title": "Những tiện ích đặc quyền dành cho cư dân ở Vinhomes Mỹ Lâm",
+      "url": "https://vnexpress.net/nhung-tien-ich-dac-quyen-danh-cho-cu-dan-o-vinhomes-my-lam-5158111.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-20T04:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [
+        "vinhomes"
+      ],
+      "tags": [],
+      "importance": 2,
+      "summary": "Cư dân Vinhomes Mỹ Lâm (Tuyên Quang) sẽ hưởng các đặc quyền từ quản gia, chăm sóc sức khỏe tại nhà đến ẩm thực, thể thao và giải trí.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-a931a1046047c001b39d",
       "title": "Diễn biến mới của dự án tháp Trump Tower tại Hà Nội",
