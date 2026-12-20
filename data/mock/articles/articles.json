@@ -1,9 +1,63 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261220T005144Z",
-  "generated_at": "2026-12-20T00:51:44.451134+00:00",
-  "record_count": 3402,
+  "build_id": "market-news-rss-20261220T025349Z",
+  "generated_at": "2026-12-20T02:53:49.618475+00:00",
+  "record_count": 3404,
   "data": [
+    {
+      "id": "article-market-rss-1cdb4b98b4007ce6cac0",
+      "title": "Mua nhà lần đầu bằng tiền mặt ở Mỹ cao kỷ lục, bất ngờ nguồn tiền",
+      "url": "https://dantri.com.vn/bat-dong-san/mua-nha-lan-dau-bang-tien-mat-o-my-cao-ky-luc-bat-ngo-nguon-tien-20261220074052667.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-20T01:57:44+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Tỷ lệ người Mỹ mua căn nhà đầu tiên không vay vốn lên đỉnh lịch sử giữa lúc chi phí đắt đỏ, hé lộ vai trò của tài sản tích lũy và thừa kế.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-6a77cbe6a77fc0bbe67c",
+      "title": "Masterise Group và tầm nhìn phát triển hệ sinh thái bất động sản tại Global Gate Hà Nội",
+      "url": "https://dantri.com.vn/bat-dong-san/masterise-group-va-tam-nhin-phat-trien-he-sinh-thai-bat-dong-san-tai-global-gate-ha-noi-20261219223807103.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-20T01:00:38+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [
+        "masterise"
+      ],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Theo đuổi tầm nhìn phát triển hệ sinh thái bất động sản toàn diện theo chuẩn quốc tế, Masterise Group đang ghi dấu năng lực tại Global Gate Hà Nội với ba dự án cao tầng cùng chuỗi công trình khách sạn, văn phòng, hội nghị và văn hóa.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-cf8d1b2fd3fe5db983da",
       "title": "Giá vàng hôm nay 20.12.2026: Người mua lỗ nặng sau một tuần",
