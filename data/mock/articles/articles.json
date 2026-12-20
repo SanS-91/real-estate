@@ -1,9 +1,84 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261220T145135Z",
-  "generated_at": "2026-12-20T14:51:35.893138+00:00",
-  "record_count": 3421,
+  "build_id": "market-news-rss-20261220T183755Z",
+  "generated_at": "2026-12-20T18:37:55.974251+00:00",
+  "record_count": 3424,
   "data": [
+    {
+      "id": "article-market-rss-fa6a13c4996b2397d6ff",
+      "title": "Ngôi nhà trắng bên đồng cỏ lau nhìn ra núi Bà Đen",
+      "url": "https://vnexpress.net/ngoi-nha-trang-ben-dong-co-lau-nhin-ra-nui-ba-den-5158192.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-20T17:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Căn nhà 200 m2 được thiết kế với những khoảng mở đan xen, giúp gia chủ vừa ngắm núi và đồng cỏ lau, vừa đón gió tự nhiên từ nhiều hướng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-cbbbdea491beca031d75",
+      "title": "Lập Quỹ nhà ở cho người chưa đủ tiền mua nhà",
+      "url": "https://vnexpress.net/lap-quy-nha-o-cho-nguoi-chua-du-tien-mua-nha-5157059.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-20T17:00:00+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Từ ngày 1/7/2027, người dân chưa đủ khả năng mua nhà có thể thuê nhà dài hạn từ Quỹ nhà ở do địa phương thành lập, với giá thuê được xác định không vì mục tiêu lợi nhuận.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-b4fcf416c3566b6a4106",
+      "title": "Khởi công cầu Hy vọng thứ 500",
+      "url": "https://vnexpress.net/khoi-cong-cau-hy-vong-thu-500-5158149.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-20T17:00:00+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Ngày 18/12, Quỹ Hy vọng phối hợp với chính quyền địa phương khởi công cầu Hy vọng 500 (cầu Kênh Tập đoàn 5) tại ấp Vĩnh Thuận, xã Vĩnh Hưng, tỉnh Tây Ninh.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-b4bfc32a8357462ca7bf",
       "title": "Lãi suất vẫn cao, doanh nghiệp loay hoay tìm vốn cuối năm",
