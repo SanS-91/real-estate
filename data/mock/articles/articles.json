@@ -1,9 +1,65 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261220T085143Z",
-  "generated_at": "2026-12-20T08:51:43.383202+00:00",
-  "record_count": 3415,
+  "build_id": "market-news-rss-20261220T105140Z",
+  "generated_at": "2026-12-20T10:51:40.553080+00:00",
+  "record_count": 3417,
   "data": [
+    {
+      "id": "article-market-rss-578dd2bf9d503f45c9a1",
+      "title": "Tây Ninh đã chi gần 350 tỷ bồi thường mở rộng cao tốc TPHCM - Trung Lương",
+      "url": "https://dantri.com.vn/thoi-su/tay-ninh-da-chi-gan-350-ty-boi-thuong-mo-rong-cao-toc-tphcm-trung-luong-20261220170244206.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-20T10:10:59+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Sau một năm khởi công dự án mở rộng cao tốc TPHCM - Trung Lương - Mỹ Thuận, tỉnh Tây Ninh đã chi trả bồi thường cho 260 trường hợp, với tổng kinh phí gần 350 tỷ đồng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-346ebf6beba7acaedc2e",
+      "title": "Đồng Nai hoàn thành hơn 3.000 căn nhà ở xã hội trong năm 2026",
+      "url": "https://dantri.com.vn/bat-dong-san/dong-nai-hoan-thanh-hon-3000-can-nha-o-xa-hoi-trong-nam-2026-20261220141007373.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-20T09:57:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "dong-nai"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Với 37 dự án quy mô gần 46.750 căn đang triển khai, Đồng Nai dự kiến vượt chỉ tiêu Chính phủ giao trong năm 2026 và từng bước đáp ứng nhu cầu an cư cho công nhân, người lao động.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-4076e979de0ac9d780cb",
       "title": "Hà Nội thông tin về thời hạn hoàn thành 2 cầu vượt trên Vành đai 1",
