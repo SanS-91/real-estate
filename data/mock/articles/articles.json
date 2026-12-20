@@ -1,9 +1,111 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261219T183635Z",
-  "generated_at": "2026-12-19T18:36:35.288925+00:00",
-  "record_count": 3398,
+  "build_id": "market-news-rss-20261220T005144Z",
+  "generated_at": "2026-12-20T00:51:44.451134+00:00",
+  "record_count": 3402,
   "data": [
+    {
+      "id": "article-market-rss-cf8d1b2fd3fe5db983da",
+      "title": "Giá vàng hôm nay 20.12.2026: Người mua lỗ nặng sau một tuần",
+      "url": "https://thanhnien.vn/gia-vang-hom-nay-20122026-nguoi-mua-lo-nang-sau-mot-tuan-185261219170031199.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-20T00:13:00+00:00",
+      "source_id": "thanhnien-banking",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Giá vàng trong nước giảm nhẹ hơn so với thế giới nhưng người mua vào sau một tuần vẫn bị lỗ nặng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-0605ff826092407fc4ea",
+      "title": "5 cách đơn giản giúp phòng ngủ ấm cúng hơn trong mùa đông",
+      "url": "https://dantri.com.vn/bat-dong-san/5-cach-don-gian-giup-phong-ngu-am-cung-hon-trong-mua-dong-20261219093220868.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-20T00:04:34+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Chỉ cần đổi bóng đèn, dọn bớt đồ thừa hay thêm chút hương thơm dịu nhẹ, bạn đã có thể biến phòng ngủ thành chốn nghỉ ngơi ấm cúng, thư thái mà không tốn kém.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-5884655855498b5bcd55",
+      "title": "Người mua nhà chật vật khi hết ưu đãi lãi suất",
+      "url": "https://vnexpress.net/nguoi-mua-nha-chat-vat-khi-het-uu-dai-lai-suat-5156784.html",
+      "category": "market",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-20T00:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Lãi vay mua nhà tăng gấp đôi khiến khoản trả ngân hàng mỗi tháng đội thêm chục triệu đồng, gia đình chị Nhung tính chuyện bán nhà để giảm áp lực.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-09100ff2dc9bef01d68f",
+      "title": "Dự án cầu 13 năm không thu được phí BOT, tỉnh tính chi ngân sách bồi thường",
+      "url": "https://dantri.com.vn/thoi-su/du-an-cau-13-nam-khong-thu-duoc-phi-bot-tinh-tinh-chi-ngan-sach-boi-thuong-20261219171105436.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-19T23:57:00+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Sau 13 năm đưa vào khai thác, dự án Cầu An Hải không thể thu phí để hoàn vốn. UBND tỉnh Đắk Lắk đề xuất sử dụng nguồn vốn nhà nước chi trả chi phí bồi thường để chấm dứt hợp đồng BOT trước hạn.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-c8a1d682b532d5e8d7f6",
       "title": "Vay 4,5 tỷ đồng mua hai căn hộ, có nên bán một căn giảm nợ?",
