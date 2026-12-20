@@ -1,9 +1,171 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261220T025349Z",
-  "generated_at": "2026-12-20T02:53:49.618475+00:00",
-  "record_count": 3404,
+  "build_id": "market-news-rss-20261220T045142Z",
+  "generated_at": "2026-12-20T04:51:42.007753+00:00",
+  "record_count": 3410,
   "data": [
+    {
+      "id": "article-market-rss-a931a1046047c001b39d",
+      "title": "Diễn biến mới của dự án tháp Trump Tower tại Hà Nội",
+      "url": "https://dantri.com.vn/bat-dong-san/dien-bien-moi-cua-du-an-thap-trump-tower-tai-ha-noi-20261220090946637.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-20T03:37:31+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [
+        "vinhomes"
+      ],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Diễn biến mới tại dự án tháp Trump Tower tại Hà Nội, Vingroup bỏ đề xuất chuyển tàu từ ga Hà Nội về Phú Xuyên là những tin nóng bất động sản tuần qua.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-1e3a8cffc0ddccf84bc7",
+      "title": "Giá vàng tuần tới: Sức ép từ đồng USD và loạt dữ liệu kinh tế Mỹ",
+      "url": "https://dantri.com.vn/kinh-doanh/gia-vang-tuan-toi-suc-ep-tu-dong-usd-va-loat-du-lieu-kinh-te-my-20261220094535135.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-20T03:25:14+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Sau tuần đi ngang ở vùng 131,5-135,5 triệu đồng/lượng, giá vàng được dự báo biến động mạnh khi đồng USD tăng giá và Mỹ công bố loạt dữ liệu kinh tế.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-2dbc39a495a8deb18f6a",
+      "title": "TP HCM thu hồi gần 8.000 m2 đất của Tổng công ty Thép Việt Nam",
+      "url": "https://vnexpress.net/tp-hcm-thu-hoi-gan-8-000-m2-dat-cua-tong-cong-ty-thep-viet-nam-5158093.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-20T03:19:44+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Khu đất gần 8.000 m2 của Tổng công ty Thép Việt Nam bị thu hồi do để xảy ra tình trạng lấn chiếm, cho thuê làm kho bãi và bãi đỗ xe trái phép.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-df04d1bae63ef50f0e82",
+      "title": "Cháy tầng hầm chung cư ở TP HCM, hàng trăm cư dân sơ tán",
+      "url": "https://vnexpress.net/chay-tang-ham-chung-cu-o-tp-hcm-hang-tram-cu-dan-so-tan-5158103.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-20T03:17:58+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Lửa bùng lên từ buồng điện ở tầng hầm chung cư Samsora Riverside, phường Đông Hòa, khói đen tỏa mù mịt khiến hàng trăm cư dân phải sơ tán, sáng 20/12.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-75743934cccc91249d5a",
+      "title": "Cháy dưới hầm xe chung cư Samsora Riverside ở TPHCM",
+      "url": "https://dantri.com.vn/thoi-su/chay-duoi-ham-xe-chung-cu-samsora-riverside-o-tphcm-20261220095702211.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-20T03:08:00+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Cháy nhà kho ở hầm xe chung cư Samsora Riverside (phường Đông Hòa) khiến khói đen bốc lên, cư dân hốt hoảng tháo chạy. Lực lượng PCCC kịp thời dập tắt, ngăn lửa bén vào khu vực để ô tô, xe máy.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-6b826e2ca1dcb5e8acf4",
+      "title": "Cháy căn hộ tầng 18 chung cư ở TPHCM, cư dân hốt hoảng sơ tán",
+      "url": "https://dantri.com.vn/thoi-su/chay-can-ho-tang-18-chung-cu-o-tphcm-cu-dan-hot-hoang-so-tan-20261220092345403.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-20T02:44:57+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Đám cháy bùng phát tại một căn hộ ở tầng 18 chung cư Happy City (xã Bình Hưng, TPHCM), khiến nhiều cư dân phải sơ tán. Bước đầu, cơ quan chức năng xác định, vụ hỏa hoạn không gây thiệt hại về người.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-1cdb4b98b4007ce6cac0",
       "title": "Mua nhà lần đầu bằng tiền mặt ở Mỹ cao kỷ lục, bất ngờ nguồn tiền",
