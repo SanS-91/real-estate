@@ -1,9 +1,65 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261220T105140Z",
-  "generated_at": "2026-12-20T10:51:40.553080+00:00",
-  "record_count": 3417,
+  "build_id": "market-news-rss-20261220T123849Z",
+  "generated_at": "2026-12-20T12:38:49.793316+00:00",
+  "record_count": 3419,
   "data": [
+    {
+      "id": "article-market-rss-5dab990727d2fcb19fc3",
+      "title": "Giá đắt đỏ, người có 2-3 tỷ đồng mua căn hộ phải ra Quốc lộ 13 tới Tây Ninh",
+      "url": "https://dantri.com.vn/bat-dong-san/gia-dat-do-nguoi-co-2-3-ty-dong-mua-can-ho-phai-ra-quoc-lo-13-toi-tay-ninh-20261220180134454.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-20T11:18:26+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "pricing",
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Giá sơ cấp khu gần trung tâm neo cao khiến dòng cầu căn hộ ở thực tầm tiền khoảng 3 tỷ đồng tại TPHCM dịch chuyển dọc Quốc lộ 13 và mở rộng sang Tây Ninh.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-62135998810c4491419c",
+      "title": "Xã Cần Giờ chuẩn bị lên phường, giá trị xây dựng tăng 134%",
+      "url": "https://dantri.com.vn/bat-dong-san/xa-can-gio-chuan-bi-len-phuong-gia-tri-xay-dung-tang-134-20261220154912439.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-20T11:01:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Trước thời điểm lên phường, giá trị xây dựng tại xã Cần Giờ năm 2026 ước đạt hơn 12.670 tỷ đồng, tăng 134%; các khoản thu từ đất vượt dự toán.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-578dd2bf9d503f45c9a1",
       "title": "Tây Ninh đã chi gần 350 tỷ bồi thường mở rộng cao tốc TPHCM - Trung Lương",
