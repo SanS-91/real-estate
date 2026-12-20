@@ -1,9 +1,59 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261220T123849Z",
-  "generated_at": "2026-12-20T12:38:49.793316+00:00",
-  "record_count": 3419,
+  "build_id": "market-news-rss-20261220T145135Z",
+  "generated_at": "2026-12-20T14:51:35.893138+00:00",
+  "record_count": 3421,
   "data": [
+    {
+      "id": "article-market-rss-b4bfc32a8357462ca7bf",
+      "title": "Lãi suất vẫn cao, doanh nghiệp loay hoay tìm vốn cuối năm",
+      "url": "https://dantri.com.vn/kinh-doanh/lai-suat-van-cao-doanh-nghiep-loay-hoay-tim-von-cuoi-nam-20261220163312898.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-20T14:19:00+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Nhu cầu vốn phục vụ sản xuất, kinh doanh tăng cao dịp cuối năm, nhưng nhiều doanh nghiệp vẫn loay hoay tìm nguồn vay phù hợp khi lãi suất chưa giảm sâu, điều kiện tài sản bảo đảm còn là rào cản.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-f77de0c13ff6467ca767",
+      "title": "Giá vàng dự kiến khó tăng trước kỳ nghỉ lễ cuối năm",
+      "url": "https://vnexpress.net/gia-vang-du-kien-kho-tang-truoc-ky-nghi-le-cuoi-nam-5158193.html",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-20T12:38:34+00:00",
+      "source_id": "vnexpress-economy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Phần lớn chuyên gia Phố Wall dự báo giá vàng sụt hoặc đi ngang trong tuần tới, nhà đầu tư cá nhân chia đều giữa hai chiều tăng và giảm.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/kinh-doanh.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-5dab990727d2fcb19fc3",
       "title": "Giá đắt đỏ, người có 2-3 tỷ đồng mua căn hộ phải ra Quốc lộ 13 tới Tây Ninh",
