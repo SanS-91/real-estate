@@ -1,9 +1,161 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261221T005225Z",
-  "generated_at": "2026-12-21T00:52:25.354992+00:00",
-  "record_count": 3429,
+  "build_id": "market-news-rss-20261221T025147Z",
+  "generated_at": "2026-12-21T02:51:47.384760+00:00",
+  "record_count": 3436,
   "data": [
+    {
+      "id": "article-market-rss-ead1eb6740434ba969cb",
+      "title": "Dự án ở Philippines \"đẻ\" tín chỉ carbon, mở cơ hội xóa điện than sớm 10 năm",
+      "url": "https://dantri.com.vn/kinh-doanh/du-an-o-philippines-de-tin-chi-carbon-mo-co-hoi-xoa-dien-than-som-10-nam-20261220134008784.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-21T02:19:00+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Nhờ chuẩn mới được công nhận, một dự án tại Philippines dự kiến tạo 20 triệu tín chỉ carbon để gom vốn đóng cửa điện than sớm 10 năm, mở hướng tài chính mới cho châu Á.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-498fc6163966e3ff5aa4",
+      "title": "TPHCM sắp khởi công 100.000 căn nhà xã hội, người dân có tiếp cận dễ hơn?",
+      "url": "https://dantri.com.vn/thoi-su/tphcm-sap-khoi-cong-100000-can-nha-xa-hoi-nguoi-dan-co-tiep-can-de-hon-20261221085607193.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-21T02:06:18+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Với việc khởi công 100.000 căn nhà ở xã hội năm 2027, các chính sách khuyến khích tiếp cận nhà ở xã hội qua việc nâng mức trần thu nhập, người dân TPHCM có thêm nhiều cơ hội để an cư.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-5d394b464c129d00440e",
+      "title": "Giá vàng hôm nay 21.12.2026: PNJ mua vàng nhẫn thấp hơn 4 triệu đồng/lượng",
+      "url": "https://thanhnien.vn/gia-vang-hom-nay-21122026-pnj-mua-vang-nhan-thap-hon-4-trieu-dong-luong-185261221085421301.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-21T02:02:00+00:00",
+      "source_id": "thanhnien-banking",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Giá vàng trong nước biến động chậm chạp dù kim loại quý thế giới tăng mạnh đầu tuần. Công ty PNJ có giá mua vàng nhẫn 4 số 9 thấp hơn các công ty khác 4 triệu đồng/lượng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-dbd1d01202d68e3964cb",
+      "title": "7 thứ không nên đặt dưới sàn nhà để tránh ẩm mốc, hư hỏng",
+      "url": "https://dantri.com.vn/bat-dong-san/7-thu-khong-nen-dat-duoi-san-nha-de-tranh-am-moc-hu-hong-20261219085637741.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-21T01:48:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Từ thùng carton, ổ cắm điện đến giấy tờ quan trọng và khăn lau ẩm, thói quen đặt đồ dưới sàn có thể khiến vật dụng xuống cấp nhanh chóng, thậm chí gây chập cháy, vấp ngã.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-9ddef5a3b54cac8560d8",
+      "title": "Giá USD hôm nay 21.12.2026: Tỷ giá trung tâm quay đầu giảm",
+      "url": "https://thanhnien.vn/gia-usd-hom-nay-21122026-ty-gia-trung-tam-quay-dau-giam-185261221073529783.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-21T01:38:00+00:00",
+      "source_id": "thanhnien-banking",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Giá USD trong một số ngân hàng tăng nhẹ dù tỷ giá trung tâm quay đầu đi xuống sáng đầu tuần.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-6dae92baa5eca1db9da4",
+      "title": "AVA Center bắt tay Agribank, mở rộng giải pháp tài chính cho dự án và người mua nhà",
+      "url": "https://dantri.com.vn/bat-dong-san/ava-center-bat-tay-agribank-mo-rong-giai-phap-tai-chinh-cho-du-an-va-nguoi-mua-nha-20261220150741766.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-21T01:00:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Ngày 18/12, Công ty TNHH Tyson An Phú - chủ đầu tư AVA Center và Agribank ký Hợp đồng tín dụng tài trợ dự án, đồng thời ký Thỏa thuận hợp tác tài trợ khách hàng, góp phần bổ sung giải pháp tín dụng cho người mua nhà.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-aebfccf2c5115a3bc1b3",
       "title": "Quỹ ngoại sẵn sàng rót tiền cho dự án bền vững, nông dân Việt cần làm gì?",
@@ -58,6 +210,33 @@
       "id": "article-market-rss-f93ff06f283fcb787d19",
       "title": "Những chính sách thay đổi cuộc chơi trên thị trường bất động sản năm 2027",
       "url": "https://vnexpress.net/nhung-chinh-sach-thay-doi-cuoc-choi-tren-thi-truong-bat-dong-san-nam-2027-5156083.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-20T23:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "pricing"
+      ],
+      "importance": 2,
+      "summary": "Ba Luật ảnh hưởng quan trọng đến thị trường địa ốc từ giữa 2027, trong đó có thể giảm giá đất đầu vào, song yêu cầu cao hơn về năng lực triển khai, tài chính của chủ đầu tư.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-3e84f0bec2b32496d463",
+      "title": "Những chính sách thay đổi thị trường bất động sản năm 2027",
+      "url": "https://vnexpress.net/nhung-chinh-sach-thay-doi-thi-truong-bat-dong-san-nam-2027-5156083.html",
       "category": "market",
       "module_ids": [
         "market"
