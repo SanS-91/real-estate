@@ -1,9 +1,140 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261221T085144Z",
-  "generated_at": "2026-12-21T08:51:44.584136+00:00",
-  "record_count": 3448,
+  "build_id": "market-news-rss-20261221T105139Z",
+  "generated_at": "2026-12-21T10:51:39.219504+00:00",
+  "record_count": 3453,
   "data": [
+    {
+      "id": "article-market-rss-50634922096d6ec3b3ba",
+      "title": "Tin vui cho người chưa đủ tiền mua nhà ở",
+      "url": "https://dantri.com.vn/bat-dong-san/tin-vui-cho-nguoi-chua-du-tien-mua-nha-o-20261221160646501.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-21T09:45:12+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Từ ngày 1/7/2027, người gặp khó khăn về nhà ở có thể thuê nhà dài hạn từ Quỹ nhà ở do địa phương thành lập, với giá thuê được xác định theo nguyên tắc không vì mục tiêu lợi nhuận.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-54eda9a70cbe7dbd05e3",
+      "title": "Đường 25C nối khu Đông TPHCM với sân bay Long Thành chuẩn bị khai thác",
+      "url": "https://dantri.com.vn/thoi-su/duong-25c-noi-khu-dong-tphcm-voi-san-bay-long-thanh-chuan-bi-khai-thac-20261221160427199.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-21T09:14:50+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Đường 25C từ nút giao Hùng Vương đến cổng chính sân bay Long Thành đang khẩn trương hoàn thiện các hạng mục hệ thống đèn, vạch sơn, bảng hiệu, cây xanh...",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-34a8b9a27fd560ae487e",
+      "title": "Tàu hàng mắc cạn hơn 40 ngày ở Sa Huỳnh thủng buồng máy, nguy cơ tràn dầu",
+      "url": "https://vnexpress.net/tau-hang-mac-can-hon-40-ngay-o-sa-huynh-thung-buong-may-nguy-co-tran-dau-5158541.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-21T09:12:25+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Tàu Tong Cheng 301 mắc cạn hơn 40 ngày ở vùng biển Sa Huỳnh, bị thủng buồng máy, nước tràn vào, trong khi còn gần 67 tấn dầu chưa được di chuyển.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-66bdf952b02fc9a5f547",
+      "title": "Hoa hồng bị treo, môi giới địa ốc bỏ sàn ra công trường kiếm tiền tiêu Tết",
+      "url": "https://dantri.com.vn/bat-dong-san/hoa-hong-bi-treo-moi-gioi-dia-oc-bo-san-ra-cong-truong-kiem-tien-tieu-tet-20261221151249048.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-21T08:45:48+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "sales"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Cận Tết 2027, nhiều công ty bất động sản không trả lương cứng, treo hoa hồng khiến môi giới nghỉ hàng loạt. Để mưu sinh, không ít người rời sàn giao dịch bất động sản, thậm chí ra công trường.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-83ab8a9e8614bd0b5e39",
+      "title": "Cô gái 24 tuổi lái xe máy bị phát hiện dương tính với ma túy",
+      "url": "https://dantri.com.vn/thoi-su/co-gai-24-tuoi-lai-xe-may-bi-phat-hien-duong-tinh-voi-ma-tuy-20261221145823315.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-21T08:45:30+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Phát hiện cô gái điều khiển xe máy có nhiều biểu hiện nghi vấn, lực lượng CSGT Đắk Lắk đã dừng phương tiện để kiểm tra. Kết quả xét nghiệm cho thấy người này dương tính với chất ma túy.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-80128b25b008adc48be6",
       "title": "Lùi sân bay Long Thành tới tháng 10.2027: Không thiệt mà còn có lợi?",
