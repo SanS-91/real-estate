@@ -1,9 +1,90 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261221T062909Z",
-  "generated_at": "2026-12-21T06:29:09.787973+00:00",
-  "record_count": 3445,
+  "build_id": "market-news-rss-20261221T085144Z",
+  "generated_at": "2026-12-21T08:51:44.584136+00:00",
+  "record_count": 3448,
   "data": [
+    {
+      "id": "article-market-rss-80128b25b008adc48be6",
+      "title": "Lùi sân bay Long Thành tới tháng 10.2027: Không thiệt mà còn có lợi?",
+      "url": "https://thanhnien.vn/lui-san-bay-long-thanh-toi-thang-102027-khong-thiet-ma-con-co-loi-185261221152414117.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-21T08:33:00+00:00",
+      "source_id": "thanhnien-policy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Việc lùi mốc khai thác thương mại sân bay quốc tế Long Thành khoảng 10 tháng so với kế hoạch cuối năm 2026 đang bị xem như một bước chậm tiến độ hạ tầng đáng lo ngại. Tuy nhiên, dưới góc độ tài chính doanh nghiệp và kỹ thuật hàng không, đây lại là bước lùi cần thiết để tránh nhiều hệ lụy từ việc 'ép",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/chinh-sach-phat-trien.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-9b24c8d2617f7cdbaa12",
+      "title": "Cư dân Vinhomes Mỹ Lâm hưởng đặc quyền sử dụng riêng sân golf 18 hố",
+      "url": "https://dantri.com.vn/bat-dong-san/cu-dan-vinhomes-my-lam-huong-dac-quyen-su-dung-rieng-san-golf-18-ho-20261221133417267.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-21T07:10:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [
+        "vinhomes"
+      ],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Vinhomes Mỹ Lâm (Tuyên Quang) tiên phong mang tới mô hình sân Vinpearl Golf 18 hố phục vụ riêng cho gia chủ và khách mời, không đón khách vãng lai, cùng mức phí ưu đãi chỉ bằng 50% so với thị trường.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-586cf0e7fe6ed72db917",
+      "title": "Sun Group triển khai 3 dự án khu phức hợp ven sông Sài Gòn",
+      "url": "https://thanhnien.vn/sun-group-trien-khai-3-du-an-khu-phuc-hop-ven-song-sai-gon-185261221120355806.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-21T07:04:00+00:00",
+      "source_id": "thanhnien-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Mới đây Văn phòng UBND TP.HCM đã có kết luận của Chủ tịch UBND TP.HCM Lê Quốc Phong sau cuộc họp nghe báo cáo, đề xuất của Tập đoàn Sun Group về triển khai 3 dự án khu phức hợp ven sông Sài Gòn.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-dc2e80ee4dd855ea26f2",
       "title": "Ngành xây dựng \"khát\" thợ tay nghề cao: Ai đạt mức lương 45-50 triệu đồng/tháng?",
