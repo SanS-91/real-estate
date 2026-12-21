@@ -1,9 +1,92 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261221T045133Z",
-  "generated_at": "2026-12-21T04:51:33.770605+00:00",
-  "record_count": 3441,
+  "build_id": "market-news-rss-20261221T055516Z",
+  "generated_at": "2026-12-21T05:55:16.726116+00:00",
+  "record_count": 3444,
   "data": [
+    {
+      "id": "article-market-rss-e73d7c383bd4fe530dd1",
+      "title": "Phối cảnh 2 nút giao có tháp biểu tượng ở cửa ngõ phía Nam TPHCM",
+      "url": "https://dantri.com.vn/thoi-su/phoi-canh-2-nut-giao-co-thap-bieu-tuong-o-cua-ngo-phia-nam-tphcm-20261221115003159.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-21T05:05:00+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Hai nút giao trên đường Nguyễn Hữu Thọ hướng cửa ngõ phía Nam TPHCM được đề xuất thiết kế với cầu vượt uốn cong, đảo hoa và công trình biểu tượng nổi bật về đêm.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-aa2c5bba118b30783b86",
+      "title": "TPHCM tìm hướng tái định cư khi di dời hàng chục nghìn căn nhà để làm dự án",
+      "url": "https://dantri.com.vn/thoi-su/tphcm-tim-huong-tai-dinh-cu-khi-di-doi-hang-chuc-nghin-can-nha-de-lam-du-an-20261221111535471.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-21T04:31:03+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "supply"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Trước nhu cầu bổ sung 18.204 căn hộ và nền đất, chưa kể khoảng 40.000 căn nhà trên và ven kênh, rạch cần di dời, Sở Xây dựng TPHCM định hướng dùng nhà ở xã hội để tăng nguồn cung nhà tái định cư.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-9019f7333e052fb455c4",
+      "title": "Giải đáp vướng mắc về nơi xác nhận thu nhập để mua nhà ở xã hội",
+      "url": "https://dantri.com.vn/bat-dong-san/giai-dap-vuong-mac-ve-noi-xac-nhan-thu-nhap-de-mua-nha-o-xa-hoi-20261221080639568.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-21T04:28:03+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Sở Xây dựng tỉnh Khánh Hòa đã giải đáp thắc mắc về nơi xác nhận thu nhập đối với trường hợp người đăng ký mua nhà ở xã hội có vợ hoặc chồng cư trú tại xã.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-fc40becbcfc86c73417d",
       "title": "Giá chung cư Tokyo bị cắt giảm mạnh kỷ lục",
