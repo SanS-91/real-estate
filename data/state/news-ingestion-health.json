@@ -1,31 +1,31 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-21T10:51:39.219504+00:00",
+  "checked_at": "2026-12-21T12:51:38.803664+00:00",
   "feeds_configured": 16,
   "feeds_fetched": 16,
-  "accepted_new": 5,
+  "accepted_new": 1,
   "production_written": true,
-  "article_total": 3453,
+  "article_total": 3454,
   "published_by_module": {
-    "market": 3,
+    "market": 1,
     "legal": 0,
-    "infrastructure": 2,
+    "infrastructure": 0,
     "macro": 0
   },
   "recent_by_module_7d": {
-    "market": 182,
-    "legal": 17,
-    "infrastructure": 101,
-    "macro": 48
+    "market": 179,
+    "legal": 16,
+    "infrastructure": 99,
+    "macro": 47
   },
   "recent_by_module_30d": {
     "market": 786,
     "legal": 154,
     "infrastructure": 408,
-    "macro": 229
+    "macro": 228
   },
   "latest_published_by_module": {
-    "market": "2026-12-21T09:45:12+00:00",
+    "market": "2026-12-21T12:14:37+00:00",
     "legal": "2026-12-20T06:01:32+00:00",
     "infrastructure": "2026-12-21T09:14:50+00:00",
     "macro": "2026-12-21T02:02:00+00:00"
@@ -53,9 +53,9 @@
       "source_id": "dantri-real-estate",
       "status": "parsed",
       "feed_items": 50,
-      "new": 2,
-      "skipped": 48,
-      "duplicates": 48,
+      "new": 1,
+      "skipped": 49,
+      "duplicates": 49,
       "filtered": 0
     },
     {
@@ -64,16 +64,16 @@
       "feed_items": 50,
       "new": 0,
       "skipped": 50,
-      "duplicates": 3,
-      "filtered": 47
+      "duplicates": 2,
+      "filtered": 48
     },
     {
       "source_id": "vnexpress-current-affairs",
       "status": "parsed",
       "feed_items": 50,
-      "new": 1,
-      "skipped": 49,
-      "duplicates": 10,
+      "new": 0,
+      "skipped": 50,
+      "duplicates": 11,
       "filtered": 39
     },
     {
@@ -125,9 +125,9 @@
       "source_id": "dantri-current-affairs",
       "status": "parsed",
       "feed_items": 50,
-      "new": 2,
-      "skipped": 48,
-      "duplicates": 5,
+      "new": 0,
+      "skipped": 50,
+      "duplicates": 7,
       "filtered": 43
     },
     {
