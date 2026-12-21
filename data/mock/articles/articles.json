@@ -1,9 +1,141 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261220T183755Z",
-  "generated_at": "2026-12-20T18:37:55.974251+00:00",
-  "record_count": 3424,
+  "build_id": "market-news-rss-20261221T005225Z",
+  "generated_at": "2026-12-21T00:52:25.354992+00:00",
+  "record_count": 3429,
   "data": [
+    {
+      "id": "article-market-rss-aebfccf2c5115a3bc1b3",
+      "title": "Quỹ ngoại sẵn sàng rót tiền cho dự án bền vững, nông dân Việt cần làm gì?",
+      "url": "https://dantri.com.vn/kinh-doanh/quy-ngoai-san-sang-rot-tien-cho-du-an-ben-vung-nong-dan-viet-can-lam-gi-20261220182137060.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-20T23:26:00+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Chuyên gia nói không ít quỹ, doanh nghiệp nước ngoài quan tâm đến các dự án bền vững tại Việt Nam nhưng rất \"dị ứng\" với tẩy xanh, rửa xanh. Người dân cần làm đúng ngay từ những khâu đầu.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-06a54a13b9cd7854dd85",
+      "title": "Giá vàng miếng SJC đứng im cả tuần, giá thế giới chịu sức ép giảm",
+      "url": "https://dantri.com.vn/kinh-doanh/gia-vang-mieng-sjc-dung-im-ca-tuan-gia-the-gioi-chiu-suc-ep-giam-20261221005832887.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-20T23:07:59+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Giá vàng miếng SJC đi ngang trong tuần qua, trong khi khảo sát chuyên gia cho thấy tâm lý lạc quan trên thị trường quốc tế suy yếu, thậm chí có dự báo kim loại quý giảm về 3.200 USD/ounce.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-f93ff06f283fcb787d19",
+      "title": "Những chính sách thay đổi cuộc chơi trên thị trường bất động sản năm 2027",
+      "url": "https://vnexpress.net/nhung-chinh-sach-thay-doi-cuoc-choi-tren-thi-truong-bat-dong-san-nam-2027-5156083.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-20T23:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "pricing"
+      ],
+      "importance": 2,
+      "summary": "Ba Luật ảnh hưởng quan trọng đến thị trường địa ốc từ giữa 2027, trong đó có thể giảm giá đất đầu vào, song yêu cầu cao hơn về năng lực triển khai, tài chính của chủ đầu tư.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-286b80e414cda1990cd4",
+      "title": "Đề xuất lùi khai thác sân bay Long Thành sang cuối 2027",
+      "url": "https://thanhnien.vn/de-xuat-lui-khai-thac-san-bay-long-thanh-sang-cuoi-2027-185261220205835039.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-20T22:46:00+00:00",
+      "source_id": "thanhnien-policy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Bộ Xây dựng vừa chính thức báo cáo Chính phủ về việc điều chỉnh thời điểm đưa Cảng hàng không quốc tế Long Thành giai đoạn 1 vào khai thác thương mại từ tháng 10.2027, thay vì tháng 12 năm nay.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/chinh-sach-phat-trien.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-7d2db482f9ba78d7c3f1",
+      "title": "Chủ nhà Mỹ bắt đầu hạ giá, giao dịch rơi về mức thấp nhất 16 năm",
+      "url": "https://dantri.com.vn/bat-dong-san/chu-nha-my-bat-dau-ha-gia-giao-dich-roi-ve-muc-thap-nhat-16-nam-20261220221631704.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-20T22:36:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "sales"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Theo Fortune, doanh số bán nhà ở Mỹ tháng 11 xuống đáy 16 năm và có nguy cơ lập mức thấp nhất từ 1995. Lãi suất cao đang khiến người dân \"kẹt\" giữa chuyện đổi nhà và tìm việc mới.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-fa6a13c4996b2397d6ff",
       "title": "Ngôi nhà trắng bên đồng cỏ lau nhìn ra núi Bà Đen",
