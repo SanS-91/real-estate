@@ -1,9 +1,63 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261222T085224Z",
-  "generated_at": "2026-12-22T08:52:24.337066+00:00",
-  "record_count": 3487,
+  "build_id": "market-news-rss-20261222T105133Z",
+  "generated_at": "2026-12-22T10:51:33.227038+00:00",
+  "record_count": 3490,
   "data": [
+    {
+      "id": "article-market-rss-5d176d86bec4cd096a7c",
+      "title": "Đoạn quốc lộ bị khuyết gần nửa làn bởi một ngôi mộ",
+      "url": "https://dantri.com.vn/thoi-su/doan-quoc-lo-bi-khuyet-gan-nua-lan-boi-mot-ngoi-mo-20261222152626686.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-22T09:44:01+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Người dân không đồng ý di dời ngôi mộ khiến đoạn quốc lộ 24C bị khuyết vào hơn nửa làn đường. Tại vị trí này đã xảy ra nhiều vụ tai nạn giao thông.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-344dfc22f06b821e8b78",
+      "title": "Petrovietnam tăng tốc triển khai các dự án năng lượng trọng điểm",
+      "url": "https://dantri.com.vn/kinh-doanh/petrovietnam-tang-toc-trien-khai-cac-du-an-nang-luong-trong-diem-20261222143049605.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-22T09:00:00+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Năm 2026, Tập đoàn Công nghiệp - Năng lượng Quốc gia Việt Nam (Petrovietnam) đạt nhiều kết quả trong các dự án phát triển mỏ, xây dựng hạ tầng khí - điện và nâng cấp năng lực lọc hóa dầu.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-7c7bfe920deeaa05d7d4",
       "title": "VCCI kiến nghị không áp thuế bỏ hoang 0,2% với đất chưa bàn giao",
@@ -51,6 +105,33 @@
         "method": "official-rss",
         "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
         "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-d8dd60d1ce215a1de707",
+      "title": "Dự án 'thung lũng silicon' 210 ha ở Đà Nẵng được gỡ vướng pháp lý",
+      "url": "https://vnexpress.net/du-an-thung-lung-silicon-210-ha-o-da-nang-duoc-go-vuong-phap-ly-5158730.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-22T07:03:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "Đà Nẵng vừa bổ sung giai đoạn 2 dự án Khu công nghệ thông tin tập trung (Danang IT Park) vào danh mục áp dụng cơ chế đặc thù, nhằm tháo gỡ vướng mắc pháp lý kéo dài.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
         "publication_date_from_feed": true
       }
     },
