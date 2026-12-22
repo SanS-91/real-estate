@@ -1,9 +1,243 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261221T154854Z",
-  "generated_at": "2026-12-21T15:48:54.407926+00:00",
-  "record_count": 3456,
+  "build_id": "market-news-rss-20261222T005138Z",
+  "generated_at": "2026-12-22T00:51:38.803034+00:00",
+  "record_count": 3465,
   "data": [
+    {
+      "id": "article-market-rss-a6e3aa5013d7b7b9c079",
+      "title": "Vị trí tối kỵ khi treo gương phòng khách nhiều gia đình hay mắc",
+      "url": "https://dantri.com.vn/bat-dong-san/vi-tri-toi-ky-khi-treo-guong-phong-khach-nhieu-gia-dinh-hay-mac-20261219091144140.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-22T00:07:26+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Một tấm gương đặt đúng chỗ giúp phòng khách sáng thoáng hơn hẳn. Ngược lại, treo gương sai vị trí lại khiến cả nhà mất tự nhiên mỗi khi quây quần hay tiếp khách.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-a790bdeafd49b6f2cad0",
+      "title": "Xóm nhỏ ở TPHCM mở tiệc ăn mừng vì thoát cảnh chạy cắt ngang đường cao tốc",
+      "url": "https://dantri.com.vn/thoi-su/xom-nho-o-tphcm-mo-tiec-an-mung-vi-thoat-canh-chay-cat-ngang-duong-cao-toc-20261221161144228.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-21T23:55:51+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Sau gần một năm đi lại căng thẳng qua lối cắt ngang cao tốc Biên Hòa - Vũng Tàu, hàng chục hộ dân ở phường Tam Long (TPHCM) đã thoát cảnh này nhờ tuyến đường gom mới hoàn thành sớm.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-641204b3bed7ef719db4",
+      "title": "Giá vàng xuống đáy gần 3 tuần, mất hơn 17% từ đầu năm",
+      "url": "https://dantri.com.vn/kinh-doanh/gia-vang-xuong-day-gan-3-tuan-mat-hon-17-tu-dau-nam-20261222045519441.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-21T23:53:52+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Giá vàng thế giới lùi về vùng thấp nhất gần 3 tuần khi lợi suất trái phiếu Mỹ vượt 5% và kỳ vọng tăng lãi suất dâng cao, đưa kim loại quý tiến gần năm giảm mạnh nhất từ 2013.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-e78c760abb9b96e14b9c",
+      "title": "Lái xe tải làm gãy cần chắn đường sắt, tài xế bị phạt 22,5 triệu đồng",
+      "url": "https://dantri.com.vn/thoi-su/lai-xe-tai-lam-gay-can-chan-duong-sat-tai-xe-bi-phat-225-trieu-dong-20261221230916968.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-21T23:45:15+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Nam tài xế quê Hưng Yên điều khiển ô tô tải biển kiểm soát 29E-799.xx vượt qua đường sắt khi cần chắn đang dịch chuyển, dẫn đến va chạm làm gãy thanh chắn đường sắt.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-bab6960d34e0a7c3cf27",
+      "title": "Người chưa đủ khả năng mua nhà sẽ được thuê dài hạn",
+      "url": "https://thanhnien.vn/nguoi-chua-du-kha-nang-mua-nha-se-duoc-thue-dai-han-185261221222337337.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "legal"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-21T22:46:00+00:00",
+      "source_id": "thanhnien-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Theo luật Nhà ở 2026, từ ngày 1.7.2027, người chưa đủ khả năng mua nhà có thể thuê dài hạn từ Quỹ nhà ở do địa phương thành lập, giá thuê được xác định không vì mục tiêu lợi nhuận. Đây là cơ hội để hàng triệu người có thu nhập thấp, đặc biệt là người trẻ, công nhân, người lao động tại các đô thị lớn",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-002be93021c0203fdfb7",
+      "title": "Nhà đầu tư bất động sản giảm kỳ vọng lợi nhuận về mức thực tế",
+      "url": "https://vnexpress.net/nha-dau-tu-bat-dong-san-giam-ky-vong-loi-nhuan-ve-muc-thuc-te-5153627.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-21T22:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Thay vì kỳ vọng kiếm lời 10-20% trong ngắn hạn, nhiều nhà đầu tư chấp nhận mức tăng giá thấp hơn, kéo dài thời gian nắm giữ và khai thác cho thuê để duy trì dòng tiền.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-9ce24ff6e6f4fbc6d5da",
+      "title": "Cải tạo căn hộ 69 m2 theo nhu cầu sống độc thân",
+      "url": "https://vnexpress.net/cai-tao-can-ho-69-m2-theo-nhu-cau-song-doc-than-5158491.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-21T20:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Căn hộ dành cho một người ở được cải tạo theo hướng ưu tiên không gian sinh hoạt chung, tận dụng tối đa ánh sáng tự nhiên và tầm nhìn ra thành phố.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-c7d8f7f93fef4483e595",
+      "title": "Hai đoạn cao tốc Đông Bắc dự kiến mở miễn phí dịp Tết",
+      "url": "https://vnexpress.net/hai-doan-cao-toc-dong-bac-du-kien-mo-mien-phi-dip-tet-5158644.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-21T17:00:00+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Hai đoạn cao tốc Hữu Nghị - Chi Lăng và Đồng Đăng - Trà Lĩnh qua Lạng Sơn, Cao Bằng dự kiến được khai thác tạm, miễn phí 30 ngày từ 27/1/2027 (20 tháng Chạp).",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-cf5650ff37ccd12a97e1",
+      "title": "Siêu dự án lấn biển Đà Nẵng gần 55.000 tỷ đồng tăng hơn 10ha",
+      "url": "https://dantri.com.vn/bat-dong-san/sieu-du-an-lan-bien-da-nang-gan-55000-ty-dong-tang-hon-10ha-20261221205001481.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-21T16:07:10+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Dự án Khu đô thị quốc tế Đa Phước tại Đà Nẵng được bổ sung hơn 10,8ha diện tích kết cấu kè, nâng tổng diện tích lên hơn 181,5ha.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-0a43441589c3b2206da8",
       "title": "Hết thời lướt sóng, nhà đầu tư bất động sản rời đất nền, chuộng căn hộ",
