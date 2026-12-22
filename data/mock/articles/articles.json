@@ -1,9 +1,34 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261222T145143Z",
-  "generated_at": "2026-12-22T14:51:43.049210+00:00",
-  "record_count": 3497,
+  "build_id": "market-news-rss-20261222T155852Z",
+  "generated_at": "2026-12-22T15:58:52.871688+00:00",
+  "record_count": 3498,
   "data": [
+    {
+      "id": "article-market-rss-4cee1225230ac8668fdc",
+      "title": "Tối 22/12, giá vàng lại rơi khỏi mốc 3.600 USD/ounce sau nửa tháng",
+      "url": "https://dantri.com.vn/kinh-doanh/toi-2212-gia-vang-lai-roi-khoi-moc-3600-usdounce-sau-nua-thang-20261222211001428.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-22T14:30:58+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Giá vàng thế giới chính thức đánh mất ngưỡng 3.600 USD/ounce sau nửa tháng giằng co. Đà giảm liên tiếp trong 3 phiên vừa qua đã đẩy giá kim loại quý xuống mức thấp nhất trong hơn 2 tuần, bất chấp những nỗ lực phục hồi bất thành vào đầu ngày.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-e52b7abf3943cf449425",
       "title": "Lãnh đạo Lâm Đồng yêu cầu tập trung thi công 2 cao tốc trọng điểm",
