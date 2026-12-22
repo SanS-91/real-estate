@@ -1277,7 +1277,65 @@
         "51014413013"
       ],
       "verified_at": "2026-12-22T08:47:32.563641+00:00"
+    },
+    {
+      "project_id": "the-global-city",
+      "project_name": "The Global City",
+      "source_id": "muaban-vn",
+      "source_url": "https://muaban.net/bat-dong-san/ban-can-ho-chung-cu-du-an-the-global-city-quan-2-ho-chi-minh/duy-nhat-1-can-110m2-4pn-chi-8-63-ty-tai-global-city-gia-sieu-re-id71463090",
+      "listing_id": "71463090",
+      "listing_title": "Duy nhất 1 căn 110m2 4PN chỉ 8.63 tỷ tại Global City giá siêu rẻ",
+      "asset_type": "apartment",
+      "market_layer": "individual-listing-asking",
+      "metric_type": "single-listing-asking-price-per-sqm",
+      "source_date_basis": "publisher-listing-start-not-update",
+      "source_listed_date": "2026-12-22",
+      "source_updated_date": "2026-12-22",
+      "source_expiration_date": "2027-01-06",
+      "listed_area_sqm": 100.0,
+      "listing_price_vnd": 8630000000,
+      "value_vnd_per_m2": 86300000,
+      "unit_price_basis": "derived-from-advertised-total-and-area",
+      "source_publication_date": null,
+      "methodology_note": "Individual Muaban asking advertisement only. The displayed rate is calculated from the listing's advertised total and usable area, not a publisher average, transaction, project ASP or project range. Date displayed is listing START date, NOT its relative update badge. Use only while the publisher's end date is unexpired.",
+      "id": "muaban-71463090-414f951e031b",
+      "review_status": "automated-two-hosted-checks",
+      "review_date": "2026-12-22",
+      "verification_run_ids": [
+        "51014413013",
+        "51093261708"
+      ],
+      "verified_at": "2026-12-22T15:16:36.793079+00:00"
+    },
+    {
+      "project_id": "mizuki-park",
+      "project_name": "Mizuki Park",
+      "source_id": "muaban-vn",
+      "source_url": "https://muaban.net/bat-dong-san/ban-can-ho-chung-cu-du-an-mizuki-park-5598-huyen-binh-chanh-ho-chi-minh/gio-hang-chu-dau-tu-nam-long-trellia-cove-mizuki-park-id71462006",
+      "listing_id": "71462006",
+      "listing_title": "GIỎ HÀNG CHỦ ĐẦU TƯ NAM LONG – TRELLIA COVE (MIZUKI PARK)",
+      "asset_type": "apartment",
+      "market_layer": "individual-listing-asking",
+      "metric_type": "single-listing-asking-price-per-sqm",
+      "source_date_basis": "publisher-listing-start-not-update",
+      "source_listed_date": "2026-12-22",
+      "source_updated_date": "2026-12-22",
+      "source_expiration_date": "2027-01-05",
+      "listed_area_sqm": 69.8,
+      "listing_price_vnd": 4820000000,
+      "value_vnd_per_m2": 69054441,
+      "unit_price_basis": "derived-from-advertised-total-and-area",
+      "source_publication_date": null,
+      "methodology_note": "Individual Muaban asking advertisement only. The displayed rate is calculated from the listing's advertised total and usable area, not a publisher average, transaction, project ASP or project range. Date displayed is listing START date, NOT its relative update badge. Use only while the publisher's end date is unexpired.",
+      "id": "muaban-71462006-ebdfe2e823e2",
+      "review_status": "automated-two-hosted-checks",
+      "review_date": "2026-12-22",
+      "verification_run_ids": [
+        "51014413013",
+        "51093261708"
+      ],
+      "verified_at": "2026-12-22T15:16:36.793079+00:00"
     }
   ],
-  "record_count": 44
+  "record_count": 46
 }
