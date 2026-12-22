@@ -1,9 +1,138 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261222T065144Z",
-  "generated_at": "2026-12-22T06:51:44.874876+00:00",
-  "record_count": 3482,
+  "build_id": "market-news-rss-20261222T085224Z",
+  "generated_at": "2026-12-22T08:52:24.337066+00:00",
+  "record_count": 3487,
   "data": [
+    {
+      "id": "article-market-rss-7c7bfe920deeaa05d7d4",
+      "title": "VCCI kiến nghị không áp thuế bỏ hoang 0,2% với đất chưa bàn giao",
+      "url": "https://dantri.com.vn/bat-dong-san/vcci-kien-nghi-khong-ap-thue-bo-hoang-02-voi-dat-chua-ban-giao-20261222143506567.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-22T08:02:13+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - VCCI kiến nghị chỉ áp thuế 0,2% khi đất được xác định bỏ hoang, không tính với diện tích chưa bàn giao, bị chiếm giữ hoặc vướng nguyên nhân khách quan.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-1aa38df502ed3689b871",
+      "title": "Bất động sản công nghiệp hưởng lợi từ hiệp định ART",
+      "url": "https://thanhnien.vn/bat-dong-san-cong-nghiep-huong-loi-tu-hiep-dinh-art-185261222142307361.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-22T07:52:00+00:00",
+      "source_id": "thanhnien-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Việt Nam và Mỹ vừa ký tuyên bố kết thúc đàm phán Hiệp định Thương mại đối ứng, công bằng và cân bằng Việt Nam - Mỹ (ART). Khi Hiệp định ART chính thức được ký kết và có hiệu lực, khuôn khổ thương mại có thể nâng cao vị thế Việt Nam, qua đó thúc đẩy nhu cầu và hoạt động đầu tư bất động sản công nghiệ",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-96db7c821c6b2d58bbbb",
+      "title": "Công nhân sân bay Phú Quốc nhận 'thưởng nóng' sau mỗi ca tối",
+      "url": "https://thanhnien.vn/cong-nhan-san-bay-phu-quoc-nhan-thuong-nong-sau-moi-ca-toi-185261222131738149.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-22T07:00:00+00:00",
+      "source_id": "thanhnien-policy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Nhiều hạng mục bên trong nhà ga T2, Cảng hàng không quốc tế Phú Quốc sắp hoàn thiện. Hàng nghìn công nhân, kỹ sư được huy động tăng ca, nhận thêm khoản hỗ trợ 200.000 đồng bằng tiền mặt ngay sau mỗi ca tối.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/chinh-sach-phat-trien.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-f90ebef1ac5a1dddd60a",
+      "title": "Giá bồi thường đất khu rạch Ông Lớn ở TPHCM cao nhất gần 177 triệu đồng/m2",
+      "url": "https://dantri.com.vn/bat-dong-san/gia-boi-thuong-dat-khu-rach-ong-lon-o-tphcm-cao-nhat-gan-177-trieu-dongm2-20261222114252183.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-22T06:55:18+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Giá bồi thường đất dự án chỉnh trang rạch Ông Lớn ở TPHCM có mức cao nhất gần 177 triệu đồng/m2, áp dụng với đất ở vị trí 1 trên đường Tạ Quang Bửu, đoạn từ Cảng phường 1 đến đường Dương Bá Trạc.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-f1695c7ed225a89df36f",
+      "title": "7 nhà đất liên quan bà Trương Mỹ Lan tiếp tục giảm hơn 65 tỷ đồng",
+      "url": "https://dantri.com.vn/bat-dong-san/7-nha-dat-lien-quan-ba-truong-my-lan-tiep-tuc-giam-hon-65-ty-dong-20261222114443919.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-22T06:54:27+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Sau nhiều phiên đấu giá không thành, 7 bất động sản liên quan bà Trương Mỹ Lan được giảm từ 8% đến 9%, đưa tổng giá khởi điểm xuống còn khoảng 689,1 tỷ đồng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-6caad44caabc0f431392",
       "title": "Hé lộ diện mạo 2 'siêu' nút giao 4 tầng giúp dân khu Nam TP.HCM thoát kẹt xe",
