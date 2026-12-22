@@ -1,9 +1,115 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261222T005138Z",
-  "generated_at": "2026-12-22T00:51:38.803034+00:00",
-  "record_count": 3465,
+  "build_id": "market-news-rss-20261222T025136Z",
+  "generated_at": "2026-12-22T02:51:36.901300+00:00",
+  "record_count": 3469,
   "data": [
+    {
+      "id": "article-market-rss-adadd958e1da70e41c94",
+      "title": "Ngân hàng giảm 2% lãi vay cho công ty làm bền vững, liệu có đến tay SME?",
+      "url": "https://dantri.com.vn/kinh-doanh/ngan-hang-giam-2-lai-vay-cho-cong-ty-lam-ben-vung-lieu-co-den-tay-sme-20261216100014414.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-22T02:23:31+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Ngân hàng Nhà nước đã hoàn thiện dự thảo nghị định về hỗ trợ lãi suất 2%/năm cho các dự án xanh. Đây sẽ là lực đẩy quan trọng giúp nhiều công ty ESG tiếp cận nguồn vốn tín dụng ưu đãi.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-040f712e5a861009f843",
+      "title": "Giá vàng hôm nay 22.12.2026: Vàng nhẫn PNJ xuống dưới 130 triệu đồng/lượng",
+      "url": "https://thanhnien.vn/gia-vang-hom-nay-22122026-vang-nhan-pnj-xuong-duoi-130-trieu-dong-luong-185261222084624872.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-22T01:55:00+00:00",
+      "source_id": "thanhnien-banking",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Giá vàng nhẫn 4 số 9 giảm xuống dưới mức 130 triệu đồng mỗi lượng. Vàng trong nước đi xuống cùng kim loại thế giới.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-f592f0ee3b920fca6934",
+      "title": "Rạch Chiếc - Cuộc hội tụ mới của giới tinh hoa TP.HCM",
+      "url": "https://thanhnien.vn/rach-chiec-cuoc-hoi-tu-moi-cua-gioi-tinh-hoa-tphcm-185261221151216738.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-22T01:00:00+00:00",
+      "source_id": "thanhnien-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "Liền kề Trung tâm Tài chính quốc tế Thủ Thiêm, sở hữu quy hoạch hiện đại, đồng bộ và nằm trên hướng phát triển chiến lược của TP.HCM, Rạch Chiếc đang dần định hình vị thế của một miền an cư mới dành cho giới tinh hoa.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-e77aa9a65834e1c88e0a",
+      "title": "Norton Park mở bán căn hộ giá từ 66 triệu đồng một m2",
+      "url": "https://vnexpress.net/norton-park-mo-ban-can-ho-gia-tu-66-trieu-dong-mot-m2-5158553.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-22T01:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "supply"
+      ],
+      "importance": 2,
+      "summary": "Norton Park mở bán phân khu B với đa dạng loại hình căn hộ, giá từ 66 triệu đồng mỗi m2, tổng mức chiết khấu đến 17%.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-a6e3aa5013d7b7b9c079",
       "title": "Vị trí tối kỵ khi treo gương phòng khách nhiều gia đình hay mắc",
