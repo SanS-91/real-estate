@@ -1,9 +1,165 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261222T025136Z",
-  "generated_at": "2026-12-22T02:51:36.901300+00:00",
-  "record_count": 3469,
+  "build_id": "market-news-rss-20261222T045141Z",
+  "generated_at": "2026-12-22T04:51:41.480400+00:00",
+  "record_count": 3475,
   "data": [
+    {
+      "id": "article-market-rss-6b07b5652aae0dc9e58d",
+      "title": "Dự án hơn 1.200 tỷ đồng ở vị trí đẹp sau gần thập kỷ vẫn là bãi đất trống",
+      "url": "https://dantri.com.vn/bat-dong-san/du-an-hon-1200-ty-dong-o-vi-tri-dep-sau-gan-thap-ky-van-la-bai-dat-trong-20261222100910598.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-22T04:05:26+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Sau 9 năm và nhiều lần điều chỉnh tiến độ, khu đất gần 33.790 m2 của dự án hơn 1.200 tỷ đồng tại Hà Tĩnh vẫn ngổn ngang; một phần được cho thuê mở quán cà phê, nhà hàng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-2bf25edbc615af77839e",
+      "title": "Giá vàng miếng SJC giảm 1 triệu đồng/lượng sau nhiều ngày đi ngang",
+      "url": "https://dantri.com.vn/kinh-doanh/gia-vang-mieng-sjc-giam-1-trieu-dongluong-sau-nhieu-ngay-di-ngang-20261222081356017.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-22T03:13:41+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Sau nhiều phiên đi ngang, vàng miếng SJC giảm 1 triệu đồng mỗi chiều xuống 134,5 triệu đồng/lượng bán ra trong bối cảnh lợi suất trái phiếu Mỹ neo cao.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-06bd9b2a14abc45ba376",
+      "title": "Diện mạo hoàn thiện của miền di sản The Fullton Edition",
+      "url": "https://thanhnien.vn/dien-mao-hoan-thien-cua-mien-di-san-the-fullton-edition-185261222102711511.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-22T03:11:00+00:00",
+      "source_id": "thanhnien-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Từ lời hứa về một miền sống kết tinh di sản, The Fullton Edition nay hiện hữu với những dãy biệt thự mang kiến trúc độc bản, cảnh quan xanh đa tầng cùng bộ sưu tập tiện ích đã hoàn thiện, sẵn sàng chào đón những chủ nhân đầu tiên.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-9ec439d2f507bc0b900a",
+      "title": "TPHCM gia hạn dự án xử lý nước thải Nhiêu Lộc - Thị Nghè thêm 2 năm",
+      "url": "https://dantri.com.vn/thoi-su/tphcm-gia-han-du-an-xu-ly-nuoc-thai-nhieu-loc-thi-nghe-them-2-nam-20261222095114693.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-22T03:09:43+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Dự án xử lý nước thải lưu vực kênh Nhiêu Lộc - Thị Nghè và một phần TP Thủ Đức cũ (hơn 10.600 tỷ đồng) vừa được TPHCM điều chỉnh thời gian thực hiện thêm 2 năm, đến hết 31/12/2028.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-3caa4c602e9eb333676b",
+      "title": "Chung cư dưới 3 tỷ đồng hút khách cuối năm",
+      "url": "https://vnexpress.net/chung-cu-duoi-3-ty-dong-hut-khach-cuoi-nam-5158586.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-22T03:07:26+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Hàng loạt dự án chung cư điều chỉnh giá giúp người mua có ngân sách dưới 3 tỷ đồng tìm thấy cơ hội ổn định chỗ ở, sau thời gian dài thị trường tăng nóng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-e87913a7e1aaffdcdd69",
+      "title": "Sau 2 năm vận hành, Metro số 1 TPHCM nhận thanh toán những loại thẻ nào?",
+      "url": "https://dantri.com.vn/thoi-su/sau-2-nam-van-hanh-metro-so-1-tphcm-nhan-thanh-toan-nhung-loai-the-nao-20261222091605728.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-22T02:53:36+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Từ 22/12, thẻ JCB được chấp nhận tại cổng soát vé, bổ sung vào danh sách đã có gồm Mastercard, Napas và Visa. Người dùng thẻ này bị tạm thu 6.000 đồng phí xác thực khi vào ga.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-adadd958e1da70e41c94",
       "title": "Ngân hàng giảm 2% lãi vay cho công ty làm bền vững, liệu có đến tay SME?",
