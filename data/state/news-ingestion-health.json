@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-22T06:51:44.874876+00:00",
+  "checked_at": "2026-12-22T06:53:53.232685+00:00",
   "feeds_configured": 16,
-  "feeds_fetched": 16,
-  "accepted_new": 7,
-  "production_written": true,
+  "feeds_fetched": 14,
+  "accepted_new": 0,
+  "production_written": false,
   "article_total": 3482,
   "published_by_module": {
-    "market": 4,
+    "market": 0,
     "legal": 0,
-    "infrastructure": 3,
+    "infrastructure": 0,
     "macro": 0
   },
   "recent_by_module_7d": {
@@ -35,9 +35,9 @@
       "source_id": "vnexpress-real-estate",
       "status": "parsed",
       "feed_items": 50,
-      "new": 2,
-      "skipped": 48,
-      "duplicates": 48,
+      "new": 0,
+      "skipped": 50,
+      "duplicates": 50,
       "filtered": 0
     },
     {
@@ -53,28 +53,18 @@
       "source_id": "dantri-real-estate",
       "status": "parsed",
       "feed_items": 50,
-      "new": 2,
-      "skipped": 48,
-      "duplicates": 48,
+      "new": 0,
+      "skipped": 50,
+      "duplicates": 50,
       "filtered": 0
     },
     {
       "source_id": "vnexpress-economy",
-      "status": "parsed",
-      "feed_items": 50,
-      "new": 0,
-      "skipped": 50,
-      "duplicates": 2,
-      "filtered": 48
+      "status": "fetch-error"
     },
     {
       "source_id": "vnexpress-current-affairs",
-      "status": "parsed",
-      "feed_items": 50,
-      "new": 0,
-      "skipped": 50,
-      "duplicates": 9,
-      "filtered": 41
+      "status": "fetch-error"
     },
     {
       "source_id": "vnexpress-legal",
@@ -125,9 +115,9 @@
       "source_id": "dantri-current-affairs",
       "status": "parsed",
       "feed_items": 50,
-      "new": 2,
-      "skipped": 48,
-      "duplicates": 5,
+      "new": 0,
+      "skipped": 50,
+      "duplicates": 7,
       "filtered": 43
     },
     {
@@ -161,9 +151,9 @@
       "source_id": "thanhnien-policy",
       "status": "parsed",
       "feed_items": 50,
-      "new": 1,
-      "skipped": 49,
-      "duplicates": 12,
+      "new": 0,
+      "skipped": 50,
+      "duplicates": 13,
       "filtered": 37
     },
     {
@@ -176,5 +166,14 @@
       "filtered": 48
     }
   ],
-  "fetch_errors": []
+  "fetch_errors": [
+    {
+      "source_id": "vnexpress-economy",
+      "error": "ReadTimeout"
+    },
+    {
+      "source_id": "vnexpress-current-affairs",
+      "error": "ReadTimeout"
+    }
+  ]
 }
