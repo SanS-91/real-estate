@@ -1,9 +1,175 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261223T045137Z",
-  "generated_at": "2026-12-23T04:51:37.267946+00:00",
-  "record_count": 3510,
+  "build_id": "market-news-rss-20261223T061653Z",
+  "generated_at": "2026-12-23T06:16:53.493281+00:00",
+  "record_count": 3517,
   "data": [
+    {
+      "id": "article-market-rss-b20b783aa7777fe0a721",
+      "title": "Metro Thủ Thiêm - Long Thành chậm khởi công vì chưa chốt được quỹ đất BT",
+      "url": "https://dantri.com.vn/thoi-su/metro-thu-thiem-long-thanh-cham-khoi-cong-vi-chua-chot-duoc-quy-dat-bt-20261223121326467.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-23T05:30:10+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Theo Sở Xây dựng TPHCM, tuyến đường sắt nối Thủ Thiêm với sân bay Long Thành chưa xác định được quỹ đất thanh toán hợp đồng BT và cơ chế thực hiện qua 2 địa phương.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-a89e523616b57ca3d7eb",
+      "title": "Cầm 5-7 tỷ đồng tiền mặt, người mua có lợi thế trả giá bất động sản",
+      "url": "https://dantri.com.vn/bat-dong-san/cam-5-7-ty-dong-tien-mat-nguoi-mua-co-loi-the-tra-gia-bat-dong-san-20261223120933548.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-23T05:20:12+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Thị trường bất động sản phục hồi chậm, phân hóa, lãi suất neo cao đang là cơ hội cho người có sẵn 5-7 tỷ đồng tiền mặt lựa chọn tài sản tốt, có thể thương lượng với người cần bán.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-eb25e6546d743c1c8049",
+      "title": "Lãnh đạo NHNN: Không cần phải lãi suất cao mới hút tiền gửi về ngân hàng",
+      "url": "https://dantri.com.vn/kinh-doanh/lanh-dao-nhnn-khong-can-phai-lai-suat-cao-moi-hut-tien-gui-ve-ngan-hang-20261223115439201.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-23T05:14:37+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Năm 2026, tổng vốn huy động tại TPHCM ước đạt gần 6,14 triệu tỷ đồng, tăng 16,6% so với cuối năm trước. Lãnh đạo NHNN Chi nhánh Khu vực 2 nhận định dòng tiền vẫn chảy tốt khi lãi suất ổn định.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-6768c9a0af6af0174ead",
+      "title": "Sun Glory Residence tích hợp tiện ích chăm sóc sức khỏe đa thế hệ",
+      "url": "https://vnexpress.net/sun-glory-residence-tich-hop-tien-ich-cham-soc-suc-khoe-da-the-he-5159195.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-23T05:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "Sun Glory Residence quy hoạch hơn 37 tiện ích nội khu, kết hợp không gian xanh và các khu chức năng phục vụ nhu cầu vận động, chăm sóc sức khỏe của nhiều thế hệ cư dân.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-f066064ab0feee11b0f9",
+      "title": "Hầm chật, cư dân lo cháy nổ: Chung cư TPHCM loay hoay tìm chỗ cho xe điện",
+      "url": "https://dantri.com.vn/bat-dong-san/ham-chat-cu-dan-lo-chay-no-chung-cu-tphcm-loay-hoay-tim-cho-cho-xe-dien-20261223113338416.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "legal"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-23T04:44:21+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Sau hơn một tuần Thông tư 31/2026/TT-BXD có hiệu lực, các chung cư TPHCM vẫn xoay xở mỗi nơi một kiểu khi bố trí khu sạc xe điện, chờ hướng dẫn kỹ thuật, kinh phí và đồng thuận cư dân.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-a35457053de2ad0a1d54",
+      "title": "Giá bồi thường đất làm metro đường Xô Viết Nghệ Tĩnh dự kiến cao nhất 281 triệu đồng một m2",
+      "url": "https://vnexpress.net/gia-boi-thuong-dat-lam-metro-duong-xo-viet-nghe-tinh-du-kien-cao-nhat-281-trieu-dong-mot-m2-5159207.html",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-23T04:39:50+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "pricing",
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Giá đất dự kiến bồi thường phục vụ tuyến Metro số 2, đoạn từ cầu Thị Nghè đến vòng xoay Hàng Xanh, đất ở đô thị vị trí 1 có một mặt tiền đường, một mặt hẻm được tính gần 281 triệu đồng mỗi m2.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-14f0c50806f0d11f1765",
       "title": "Người dân cần lưu ý 4 trường hợp sắp phải đăng ký biến động đất đai",
@@ -52,6 +218,36 @@
       "source_verification": {
         "method": "official-rss",
         "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-ed5d871bceaab931e12b",
+      "title": "Đường sắt giảm giá vé 'sốc' chiều Bắc - Nam dịp Tết",
+      "url": "https://vnexpress.net/duong-sat-giam-gia-ve-soc-chieu-bac-nam-dip-tet-5159128.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-23T03:35:19+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [
+        "hcmc",
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Vé tàu chiều Bắc - Nam trước Tết và Nam - Bắc sau Tết Đinh Mùi 2027 thấp hơn tới 80% so với chiều ngược lại, riêng chặng Hà Nội - TP HCM có giá từ 494.000 đồng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
         "publisher_host": "vnexpress.net",
         "publication_date_from_feed": true
       }
