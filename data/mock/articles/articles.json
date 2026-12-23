@@ -1,9 +1,36 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261223T140451Z",
-  "generated_at": "2026-12-23T14:04:51.932539+00:00",
-  "record_count": 3538,
+  "build_id": "market-news-rss-20261223T142641Z",
+  "generated_at": "2026-12-23T14:26:41.220291+00:00",
+  "record_count": 3539,
   "data": [
+    {
+      "id": "article-market-rss-560c7ed4e53f371341ba",
+      "title": "Chuỗi sự kiện dịp Giáng sinh sắp diễn ra tại Aqua City",
+      "url": "https://vnexpress.net/chuoi-su-kien-dip-giang-sinh-sap-dien-ra-tai-aqua-city-5159471.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-23T13:30:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [
+        "aqua-city"
+      ],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Aqua City đón cư dân và khách tham quan dịp Giáng sinh trong ngày 25-26/12 với chuỗi hoạt động giải trí, từ các trò chơi dành cho thiếu nhi đến đêm nhạc, pháo hoa và ngày hội diều.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-c545d8b42d3e757be092",
       "title": "Sống xanh với biệt thự sân vườn 162m²: Khi thiên nhiên hiện diện trước thềm nhà",
