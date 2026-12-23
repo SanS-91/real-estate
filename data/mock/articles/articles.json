@@ -1,9 +1,117 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261223T025346Z",
-  "generated_at": "2026-12-23T02:53:46.060716+00:00",
-  "record_count": 3506,
+  "build_id": "market-news-rss-20261223T045137Z",
+  "generated_at": "2026-12-23T04:51:37.267946+00:00",
+  "record_count": 3510,
   "data": [
+    {
+      "id": "article-market-rss-14f0c50806f0d11f1765",
+      "title": "Người dân cần lưu ý 4 trường hợp sắp phải đăng ký biến động đất đai",
+      "url": "https://dantri.com.vn/bat-dong-san/nguoi-dan-can-luu-y-4-truong-hop-sap-phai-dang-ky-bien-dong-dat-dai-20261223104747892.htm",
+      "category": "market",
+      "module_ids": [
+        "legal"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-23T04:15:07+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Luật Đất đai 2026 quy định 4 nhóm trường hợp phải đăng ký biến động, liên quan đến thay đổi người sử dụng đất, thông tin thửa đất, quyền đối với đất liền kề và việc thế chấp.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-8341a2cf7f72881cbac0",
+      "title": "Qtopia Phước Hải hướng đến nhu cầu làm việc kết hợp nghỉ dưỡng",
+      "url": "https://vnexpress.net/qtopia-phuoc-hai-huong-den-nhu-cau-lam-viec-ket-hop-nghi-duong-5159192.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-23T04:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Với lợi thế cảnh quan ven biển, khả năng kết nối và hệ thống tiện ích tích hợp, Qtopia Phước Hải hướng đến nhóm khách hàng có nhu cầu làm việc kết hợp nghỉ dưỡng, lưu trú dài ngày.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-836d8d77845d7ec4c715",
+      "title": "Siêu đô thị 1,2 triệu tỷ đồng của Vingroup được giao thêm đất",
+      "url": "https://dantri.com.vn/bat-dong-san/sieu-do-thi-12-trieu-ty-dong-cua-vingroup-duoc-giao-them-dat-20261223095343902.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-23T03:19:54+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [
+        "vinhomes"
+      ],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Hà Nội vừa giao và cho thuê hơn 2.856ha đất trong đợt 2 cho liên danh Vingroup thực hiện siêu dự án khu đô thị thể thao quốc tế Vinhomes Global Centre, tổng vốn đầu tư khoảng 1,2 triệu tỷ đồng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-2be07961d5cf95e5709b",
+      "title": "Tài xế cố tình điều khiển ô tô vượt rào chắn đường sắt khi có đèn đỏ",
+      "url": "https://dantri.com.vn/thoi-su/tai-xe-co-tinh-dieu-khien-o-to-vuot-rao-chan-duong-sat-khi-co-den-do-20261223094802838.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-23T03:07:39+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Dù đèn đỏ đã bật, chuông cảnh báo reo và cần chắn đang hạ xuống, tài xế ô tô vẫn cố tình điều khiển xe băng qua đường sắt. Với hành vi này, tài xế bị phạt 19 triệu đồng, tước giấy phép lái xe 2 tháng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-bf03bd7ae3b8cd48fbad",
       "title": "Giá vàng hôm nay 23.12.2026: Vàng nhẫn xuống dưới 130 triệu đồng/lượng",
