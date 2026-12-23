@@ -1,9 +1,167 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261222T155852Z",
-  "generated_at": "2026-12-22T15:58:52.871688+00:00",
-  "record_count": 3498,
+  "build_id": "market-news-rss-20261223T005224Z",
+  "generated_at": "2026-12-23T00:52:24.780532+00:00",
+  "record_count": 3504,
   "data": [
+    {
+      "id": "article-market-rss-952f14a63a0006da8a93",
+      "title": "Giá vàng hôm nay đồng loạt giảm",
+      "url": "https://dantri.com.vn/kinh-doanh/gia-vang-hom-nay-dong-loat-giam-20261223070653377.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-23T00:16:52+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Đà tăng của đồng USD và lợi suất trái phiếu Mỹ đẩy giá vàng thế giới có lúc xuống dưới 3.570 USD/ounce. Trong nước, vàng miếng SJC cũng giảm mạnh về vùng 130,5-134,5 triệu đồng/lượng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-5ac747f0d5771e3db34e",
+      "title": "Chưa nhận nhà, nhiều người đã phải rao bán cắt lỗ",
+      "url": "https://vnexpress.net/chua-nhan-nha-nhieu-nguoi-da-phai-rao-ban-cat-lo-5158459.html",
+      "category": "market",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-22T23:30:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Lãi vay tăng, thanh khoản suy yếu và các khoản thanh toán đến hạn khiến nhiều người mua phải bán tài sản trước ngày bàn giao, chấp nhận lỗ trăm triệu đồng để thu hồi vốn.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-ad0c588d983a92ed435d",
+      "title": "Nhà ống 100 m2 với ba khoảng mở lấy sáng, phí xây 3 tỷ đồng",
+      "url": "https://vnexpress.net/nha-ong-100-m2-voi-ba-khoang-mo-lay-sang-phi-xay-3-ty-dong-5158917.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-22T23:07:30+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Trên khu đất 100 m2, gia chủ dành 19 m2 làm sân trước và sau, kết hợp giếng trời giữa nhà để đưa ánh sáng tự nhiên vào các phòng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-4190765b3317f00689ea",
+      "title": "Du lịch TPHCM tăng mạnh, bất động sản nghỉ dưỡng có \"sóng\" hay không?",
+      "url": "https://dantri.com.vn/bat-dong-san/du-lich-tphcm-tang-manh-bat-dong-san-nghi-duong-co-song-hay-khong-20261222224820902.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-22T23:00:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Dù du lịch và công suất khách sạn TPHCM tăng tích cực, bất động sản nghỉ dưỡng toàn thành phố vẫn sàng lọc gắt khi nhà đầu tư chỉ đặt nềm tin vào dự án vận hành thật.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-1ad80f50d8de95a17897",
+      "title": "Có 1,5 tỷ đồng, nên mua nhà TP HCM cuối năm hay chờ qua Tết?",
+      "url": "https://vnexpress.net/co-1-5-ty-dong-nen-mua-nha-tp-hcm-cuoi-nam-hay-cho-qua-tet-5158322.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-22T17:02:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Người mua nhà ở thực không nên quá kỳ vọng giá giảm sâu sau Tết, cần tính kỹ dòng tiền, khả năng trả nợ và giữ quỹ dự phòng, theo chuyên gia.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-07b1e96bec28e25d6111",
+      "title": "Vì sao dòng tiền chưa 'bắt đáy' bất động sản?",
+      "url": "https://vnexpress.net/vi-sao-dong-tien-chua-bat-day-bat-dong-san-5157448.html",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-22T17:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "sales",
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "Cho rằng đây là thời điểm phù hợp để bắt đáy bất động sản, nhiều người vẫn trì hoãn giao dịch chờ lãi suất thấp, pháp lý rõ ràng và giá tốt hơn.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-4cee1225230ac8668fdc",
       "title": "Tối 22/12, giá vàng lại rơi khỏi mốc 3.600 USD/ounce sau nửa tháng",
