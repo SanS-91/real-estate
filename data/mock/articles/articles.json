@@ -1,9 +1,224 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261223T063848Z",
-  "generated_at": "2026-12-23T06:38:48.754075+00:00",
-  "record_count": 3518,
+  "build_id": "market-news-rss-20261223T085151Z",
+  "generated_at": "2026-12-23T08:51:51.966726+00:00",
+  "record_count": 3526,
   "data": [
+    {
+      "id": "article-market-rss-679143d4b6c223d9eae5",
+      "title": "Chất lượng cuộc sống - ưu tiên trong quy hoạch, thiết kế của Masterise Group",
+      "url": "https://vnexpress.net/chat-luong-cuoc-song-uu-tien-trong-quy-hoach-thiet-ke-cua-masterise-group-5159341.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-23T08:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [
+        "masterise"
+      ],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "Masterise Group chú trọng quy hoạch, thiết kế, tiện ích, quản lý vận hành nhằm đáp ứng nhu cầu sinh hoạt, nghỉ ngơi và gắn kết cộng đồng trong từng giai đoạn an cư.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-1401e5bcb75110fc510e",
+      "title": "Khởi công dự án Rita Võ Plaza hơn 3.000 tỷ đồng",
+      "url": "https://vnexpress.net/khoi-cong-du-an-rita-vo-plaza-hon-3-000-ty-dong-5159336.html",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-23T08:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Rita Võ Plaza được phát triển theo mô hình tổ hợp thương mại, dịch vụ và căn hộ cao cấp, kết hợp không gian xanh cùng hệ thống tiện ích tại trung tâm TP HCM.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-eee43b6c9a1265f5ca8b",
+      "title": "176.000 tỷ đồng đã giải ngân cho 18 dự án lớn",
+      "url": "https://vnexpress.net/176-000-ty-dong-da-giai-ngan-cho-18-du-an-lon-5159316.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-23T07:47:16+00:00",
+      "source_id": "vnexpress-economy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Ngân hàng Nhà nước cho biết dư nợ tại 18 dự án trọng điểm đạt 176.000 tỷ đồng và có thể tăng nhanh theo tiến độ triển khai thời gian tới.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/kinh-doanh.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-c4b1bff4d99f38be8faa",
+      "title": "Hà Nội giao hơn 2.850 ha đất làm khu đô thị lớn nhất Việt Nam",
+      "url": "https://vnexpress.net/ha-noi-giao-hon-2-850-ha-dat-lam-khu-do-thi-lon-nhat-viet-nam-5159208.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-23T07:43:29+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [
+        "vinhomes"
+      ],
+      "tags": [],
+      "importance": 2,
+      "summary": "Khu đô thị Vinhomes Global Centre được giao và cho thuê hơn 2.850 ha đất trong đợt 2, thuộc địa bàn 11 phường, xã.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-de2680a588f896899c1b",
+      "title": "Siêu dự án Cocobay từng được Ronaldo quảng bá có diễn biến mới",
+      "url": "https://dantri.com.vn/bat-dong-san/sieu-du-an-cocobay-tung-duoc-ronaldo-quang-ba-co-dien-bien-moi-20261223133313518.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-23T07:40:05+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Đà Nẵng đang kiểm tra năng lực tài chính của chủ đầu tư Cocobay. Nếu không phát sinh vướng mắc, thành phố dự kiến tiếp tục giao đất, cho thuê đất để triển khai dự án trước ngày 31/12.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-ad7ccd506baaead5a6fc",
+      "title": "Nghị định mới về xuất xứ hàng hóa: Doanh nghiệp được tiếp tục xin cấp C/O",
+      "url": "https://dantri.com.vn/kinh-doanh/nghi-dinh-moi-ve-xuat-xu-hang-hoa-doanh-nghiep-duoc-tiep-tuc-xin-cap-co-20261223135720008.htm",
+      "category": "legal",
+      "module_ids": [
+        "legal"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-23T07:30:37+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Nghị định 449/2026 cho phép doanh nghiệp tiếp tục đề nghị cấp Giấy chứng nhận xuất xứ hàng hóa (C/O) với một số trường hợp tồn đọng, bao gồm C/O cấp sau và hàng hóa xuất khẩu qua kho ngoại quan.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-19a3cd17d26df9a5450b",
+      "title": "Một đoạn đường Xô Viết Nghệ Tĩnh ở TPHCM dự kiến đền bù 280 triệu đồng/m2",
+      "url": "https://dantri.com.vn/bat-dong-san/mot-doan-duong-xo-viet-nghe-tinh-o-tphcm-du-kien-den-bu-280-trieu-dongm2-20261223133338477.htm",
+      "category": "market",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-23T06:51:41+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Dự thảo phương án bồi thường Metro số 2 của phường Thạnh Mỹ Tây chia đường Xô Viết Nghệ Tĩnh thành 2 đoạn, mức đề xuất cao nhất hơn 280 triệu đồng/m2 tại đoạn Cầu Thị Nghè - vòng xoay Hàng Xanh.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-cf0c4e948d590b3cbb0f",
+      "title": "Fed kiên định mục tiêu lạm phát 2% dưới thời ông Kevin Warsh",
+      "url": "https://dantri.com.vn/kinh-doanh/fed-kien-dinh-muc-tieu-lam-phat-2-duoi-thoi-ong-kevin-warsh-20261223125650955.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-23T06:37:11+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Dù giới đầu tư phố Wall cảnh báo việc kéo lạm phát về 2% hiện rất gian nan, Chủ tịch Fed Kevin Warsh vẫn kiên định với mốc này để giữ vững niềm tin thị trường.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-0949e2b68ca43a8cf037",
       "title": "Đề nghị giảm tiếng ồn ở dự án ngăn triều 10.000 tỷ đồng",
