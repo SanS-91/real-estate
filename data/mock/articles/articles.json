@@ -1,9 +1,169 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261223T085151Z",
-  "generated_at": "2026-12-23T08:51:51.966726+00:00",
-  "record_count": 3526,
+  "build_id": "market-news-rss-20261223T105156Z",
+  "generated_at": "2026-12-23T10:51:56.706219+00:00",
+  "record_count": 3532,
   "data": [
+    {
+      "id": "article-market-rss-6c3183daebc1513da047",
+      "title": "Đất bỏ hoang sẽ chịu thuế suất 0,2%, VCCI kiến nghị loại trừ một số trường hợp",
+      "url": "https://thanhnien.vn/dat-bo-hoang-se-chiu-thue-suat-02-vcci-kien-nghi-loai-tru-mot-so-truong-hop-18526122317115327.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-23T10:20:00+00:00",
+      "source_id": "thanhnien-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Liên đoàn Thương mại và Công nghiệp Việt Nam (VCCI) vừa đề xuất một số vấn đề liên quan đến chính sách thuế đối với đất bỏ hoang.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-b39b40f20796846be94c",
+      "title": "Cao tốc Cao Bồ - Mai Sơn cho phép xe chạy tối đa 100km/h",
+      "url": "https://dantri.com.vn/thoi-su/cao-toc-cao-bo-mai-son-cho-phep-xe-chay-toi-da-100kmh-20261223163750082.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-23T09:52:23+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Sau khi mở rộng từ 4 lên 6 làn xe, cao tốc Cao Bồ - Mai Sơn được khai thác với tốc độ tối đa 100km/h. Ô tô tải, xe khách trên 29 chỗ, xe khách giường nằm không được đi vào làn sát dải phân cách giữa.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-c83a14c57a7bd6c9a2ff",
+      "title": "Chuyển 3 dự án nhà ở thương mại 'trùm mền' làm nhà ở xã hội",
+      "url": "https://thanhnien.vn/chuyen-3-du-an-nha-o-thuong-mai-trum-men-lam-nha-o-xa-hoi-18526122316151046.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-23T09:52:00+00:00",
+      "source_id": "thanhnien-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "UBND TP.HCM đã có văn bản gửi các sở, Thanh tra TP.HCM, UBND phường Phú Định, phường Chánh Hưng, chuyển 3 dự án nhà ở thương mại do Công ty TNHH Một thành viên Dịch vụ công ích quận 8 (Công ty Công ích quận 8) làm chủ đầu tư sang làm nhà ở xã hội.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-7214cf1ec734c96656c4",
+      "title": "Cao tốc Cao Bồ - Mai Sơn cho chạy tối đa 100 km/h",
+      "url": "https://vnexpress.net/cao-toc-cao-bo-mai-son-cho-chay-toi-da-100-km-h-5159378.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-23T09:20:29+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Xe lưu thông trên cao tốc Cao Bồ - Mai Sơn sau mở rộng được chạy tối đa 100 km/h, tối thiểu 60-80 km/h tùy làn, trừ một số đoạn đặc thù.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-9235673c43bf1076d97e",
+      "title": "Bên trong tổ hợp lưu trú 1,8 ha cho cộng đồng hưu trí tại Tuyên Quang",
+      "url": "https://vnexpress.net/ben-trong-to-hop-luu-tru-1-8-ha-cho-cong-dong-huu-tri-tai-tuyen-quang-5159357.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-23T09:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Vin New Horizon Tuyên Quang ứng dụng mô hình cộng đồng hưu trí Mỹ, kết hợp dịch vụ 5 sao Vinpearl, năng lực y khoa Vinmec và phát triển môi trường học tập suốt đời cho người cao tuổi.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-2868b409c4d53cb439aa",
+      "title": "Lấy ý kiến người dân về quy hoạch Dự án Công viên Safari gần 300ha ở Ba Vì",
+      "url": "https://dantri.com.vn/bat-dong-san/lay-y-kien-nguoi-dan-ve-quy-hoach-du-an-cong-vien-safari-gan-300ha-o-ba-vi-20261223143133563.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-23T08:46:33+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Từ ngày 23/12, xã Ba Vì (Hà Nội) lấy ý kiến người dân về quy hoạch chi tiết dự án Công viên Safari gần 300ha, đồng thời công khai các phương án sơ bộ về bồi thường, hỗ trợ và tái định cư.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-679143d4b6c223d9eae5",
       "title": "Chất lượng cuộc sống - ưu tiên trong quy hoạch, thiết kế của Masterise Group",
