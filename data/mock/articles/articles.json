@@ -1,9 +1,172 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261224T105148Z",
-  "generated_at": "2026-12-24T10:51:48.092587+00:00",
-  "record_count": 3584,
+  "build_id": "market-news-rss-20261224T125138Z",
+  "generated_at": "2026-12-24T12:51:38.354871+00:00",
+  "record_count": 3590,
   "data": [
+    {
+      "id": "article-market-rss-570cfcdcf501ad6c813c",
+      "title": "FLC bán nhà xã hội hơn 33 triệu đồng mỗi m2 gần Aeon Mall Hà Đông",
+      "url": "https://vnexpress.net/flc-ban-nha-xa-hoi-hon-33-trieu-dong-moi-m2-gan-aeon-mall-ha-dong-5159885.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T12:03:43+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "supply"
+      ],
+      "importance": 2,
+      "summary": "Tập đoàn FLC sẽ mở bán dự án nhà ở xã hội tại phường Đại Mỗ từ tháng 1/2027, giá cao nhất hơn 33 triệu đồng một m2 (đã gồm VAT).",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-8e49ad86fcff561f466c",
+      "title": "Va chạm với trâu thả rông trên quốc lộ, nam thanh niên tử vong",
+      "url": "https://dantri.com.vn/thoi-su/va-cham-voi-trau-tha-rong-tren-quoc-lo-nam-thanh-nien-tu-vong-20261224170309117.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T11:17:38+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Va chạm với một con trâu đi trên quốc lộ 30 không có người trông giữ, nam thanh niên 22 tuổi bị đa chấn thương và tử vong sau đó.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-e23c39f1b00b24847f88",
+      "title": "TP HCM thông sớm 2 nhánh cầu nút giao Rừng Sác giúp xe đi Cần Giờ không qua phà",
+      "url": "https://vnexpress.net/tp-hcm-thong-som-2-nhanh-cau-nut-giao-rung-sac-giup-xe-di-can-gio-khong-qua-pha-5159862.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T11:13:05+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [
+        "hcmc",
+        "dong-nai"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Hai nhánh cầu tại nút giao Rừng Sác dự kiến khai thác từ giữa tháng 1/2027, mở lối đi đường bộ cho ôtô từ nội đô TP HCM, Đồng Nai đến Cần Giờ thay vì phải qua phà.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-1ef07c3ec6aefc1aa08a",
+      "title": "Ngân hàng Nhà nước bơm tiền, lãi suất liên ngân hàng giảm",
+      "url": "https://thanhnien.vn/ngan-hang-nha-nuoc-bom-tien-lai-suat-lien-ngan-hang-giam-185261224180514826.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T11:09:00+00:00",
+      "source_id": "thanhnien-banking",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Trong những ngày gần đây, lãi suất tiền đồng trên thị trường liên ngân hàng liên tục sụt giảm. Ngân hàng Nhà nước (NHNN) thông qua thị trường mở đã bơm ra lượng tiền lớn.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-20e934fd972336a7c2d6",
+      "title": "Thấy gì từ động thái 7 tháng tăng lãi suất 2 lần của Chủ tịch Fed?",
+      "url": "https://dantri.com.vn/kinh-doanh/thay-gi-tu-dong-thai-7-thang-tang-lai-suat-2-lan-cua-chu-tich-fed-20261224155508528.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T10:50:45+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Được kỳ vọng hạ chi phí vay vốn, ông Kevin Warsh lại chủ trì 2 đợt tăng lãi suất sau 7 tháng dẫn dắt Fed. Giới kinh tế đánh giá cao tính tự chủ nhưng vẫn bỏ ngỏ bài toán lạm phát.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-15956bbc3f0f03e3b89b",
+      "title": "Hà Nội nghiên cứu làm cầu vượt tại nút giao vành đai 2,5 - Nguyễn Trãi",
+      "url": "https://dantri.com.vn/thoi-su/ha-noi-nghien-cuu-lam-cau-vuot-tai-nut-giao-vanh-dai-25-nguyen-trai-20261224165259146.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T10:28:21+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Đơn vị tư vấn đề xuất 4 phương án, trong đó có xây hầm chui hoặc xây cầu vượt trên vành đai 2,5 tại nút giao với đường Nguyễn Trãi nhằm giải quyết ùn tắc khu vực này.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-74a1ad72dbdd47ff3928",
       "title": "Thông tin mới về tuyến cao tốc Hồng Ngự - Trà Vinh",
