@@ -1,9 +1,197 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261224T005134Z",
-  "generated_at": "2026-12-24T00:51:34.328572+00:00",
-  "record_count": 3547,
+  "build_id": "market-news-rss-20261224T025138Z",
+  "generated_at": "2026-12-24T02:51:38.260551+00:00",
+  "record_count": 3554,
   "data": [
+    {
+      "id": "article-market-rss-602605c499df3c853537",
+      "title": "Giữa miền khoáng nóng Mỹ Lâm (Tuyên Quang), tuổi già không còn là khoảng lặng",
+      "url": "https://dantri.com.vn/bat-dong-san/giua-mien-khoang-nong-my-lam-tuyen-quang-tuoi-gia-khong-con-la-khoang-lang-20261224092615099.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T02:32:26+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Sau hàng chục năm cống hiến, nhiều người muốn tuổi nghỉ hưu là quãng đời tiếp tục học hỏi, kết nối, tận hưởng cuộc sống mà mình yêu thích. Giữa miền khoáng nóng Mỹ Lâm, Vin New Horizon mở ra một cách tiếp cận mới với tuổi xế chiều.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-8598420b7f3e9ff5cc2e",
+      "title": "Sân bay Cà Mau đón máy bay lớn sau nâng cấp",
+      "url": "https://vnexpress.net/san-bay-ca-mau-don-may-bay-lon-sau-nang-cap-5159559.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T02:05:36+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Sau 16 tháng nâng cấp với kinh phí gần 2.400 tỷ đồng, sân bay Cà Mau đón chuyến bay thương mại đầu tiên bằng Airbus A321 từ TP HCM, sáng 24/12.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-2c8bf61edd06ddbb668d",
+      "title": "Giá vàng hôm nay 24.12.2026: Đứng yên, người mua lỗ ngay 4 triệu đồng",
+      "url": "https://thanhnien.vn/gia-vang-hom-nay-24122026-dung-yen-nguoi-mua-lo-ngay-4-trieu-dong-185261224080748396.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T02:04:00+00:00",
+      "source_id": "thanhnien-banking",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Giá vàng trong nước đứng yên và chênh lệch giá mua - bán tiếp tục neo cao khiến người mua lỗ nặng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-6661a8537cc865623817",
+      "title": "Giá vàng trong nước đứng yên, vẫn cao hơn thế giới trên 20 triệu đồng/lượng",
+      "url": "https://dantri.com.vn/kinh-doanh/gia-vang-trong-nuoc-dung-yen-van-cao-hon-the-gioi-tren-20-trieu-dongluong-20261224081729031.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T01:58:28+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Rạng sáng 24/12, giá vàng thế giới tăng lên mức 3.613 USD/ounce. Trong khi đó, thị trường vàng miếng SJC và vàng nhẫn trong nước đi ngang ở cả hai chiều, vẫn đắt hơn vàng thế giới 20 triệu đồng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-538b194a347f17f11588",
+      "title": "Công khai quy hoạch chi tiết Safari Ba Vì để người dân góp ý",
+      "url": "https://dantri.com.vn/thoi-su/cong-khai-quy-hoach-chi-tiet-safari-ba-vi-de-nguoi-dan-gop-y-20261224083239309.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T01:56:54+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Việc niêm yết công khai quy hoạch chi tiết dự án Công viên Safari Ba Vì nhằm tạo điều kiện để cộng đồng dân cư tham gia ý kiến đối với những nội dung có liên quan của dự án, hoàn thiện hồ sơ.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-19ccf8a7ecf5e22231a4",
+      "title": "Ngắm kiến trúc độc đáo của cầu Đuống mới trước ngày thông xe",
+      "url": "https://dantri.com.vn/thoi-su/ngam-kien-truc-doc-dao-cua-cau-duong-moi-truoc-ngay-thong-xe-20261223154201925.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T01:30:00+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Sau hơn 3 năm thi công, cầu Đuống mới với tổng vốn đầu tư gần 1.850 tỷ đồng đã thành hình với hệ vòm thép kết hợp dây văng, hướng tới thông xe kỹ thuật vào cuối tháng này.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-b9ac3fadf082a284b048",
+      "title": "One Era ra mắt phân khu Central District với nhiều lợi thế",
+      "url": "https://dantri.com.vn/bat-dong-san/one-era-ra-mat-phan-khu-central-district-voi-nhieu-loi-the-20261223191045057.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T01:00:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "supply",
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Ngày 26/12, One Era sẽ giới thiệu ra thị trường giai đoạn 1 phân khu Central District. Sự kiện thu hút sự chú ý khi diễn ra trong bối cảnh nguồn cung nhà liền thổ được quy hoạch đồng bộ tại TPHCM còn hạn chế.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-75082571a78d1851bf8d",
       "title": "Nút giao Rừng Sác mở đường kết nối Cần Giờ với miền Tây",
