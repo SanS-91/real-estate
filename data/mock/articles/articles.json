@@ -1,9 +1,88 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261224T025138Z",
-  "generated_at": "2026-12-24T02:51:38.260551+00:00",
-  "record_count": 3554,
+  "build_id": "market-news-rss-20261224T045142Z",
+  "generated_at": "2026-12-24T04:51:42.809256+00:00",
+  "record_count": 3557,
   "data": [
+    {
+      "id": "article-market-rss-575a2c00f5c5ebc4d50c",
+      "title": "Tài xế ô tô tải bị xử lý vì điều khiển xe vượt rào chắn đường sắt đang đóng",
+      "url": "https://dantri.com.vn/thoi-su/tai-xe-o-to-tai-bi-xu-ly-vi-dieu-khien-xe-vuot-rao-chan-duong-sat-dang-dong-20261224110021450.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T04:17:00+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Tài xế xe tải ở Đà Nẵng vượt rào chắn đường sắt khi rào chắn đang dịch chuyển, bị lập biên bản vi phạm. Người này có thể bị phạt 18-20 triệu đồng, tước giấy phép lái xe đến 3 tháng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-a8b0f4c8d1ff1bc98729",
+      "title": "Có 3 tỷ đồng: Gửi ngân hàng lấy lãi khoảng 210 triệu/năm hay mua căn hộ cho thuê?",
+      "url": "https://dantri.com.vn/bat-dong-san/co-3-ty-dong-gui-ngan-hang-lay-lai-khoang-210-trieunam-hay-mua-can-ho-cho-thue-20261224095947987.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T03:55:26+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Trước thềm năm 2027, các chuyên gia cho rằng nhà đất chỉ hấp dẫn khi sinh lời kỳ vọng 20-22%, có dòng tiền và thanh khoản; chứng khoán phải qua bộ lọc chất lượng; vàng giữ vai trò phòng thủ.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-0cc638d50e14aa1cf504",
+      "title": "Sân bay Cà Mau chính thức đón chuyến bay đầu tiên sau mở rộng, nâng cấp",
+      "url": "https://dantri.com.vn/thoi-su/san-bay-ca-mau-chinh-thuc-don-chuyen-bay-dau-tien-sau-mo-rong-nang-cap-20261224094511100.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T03:00:53+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Cảng Hàng không Cà Mau chính thức đón chuyến bay đầu tiên của các hãng hàng không sau khi hoàn thành dự án mở rộng, nâng cấp sân bay.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-602605c499df3c853537",
       "title": "Giữa miền khoáng nóng Mỹ Lâm (Tuyên Quang), tuổi già không còn là khoảng lặng",
