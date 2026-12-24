@@ -1,9 +1,115 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261223T200044Z",
-  "generated_at": "2026-12-23T20:00:44.876275+00:00",
-  "record_count": 3543,
+  "build_id": "market-news-rss-20261224T005134Z",
+  "generated_at": "2026-12-24T00:51:34.328572+00:00",
+  "record_count": 3547,
   "data": [
+    {
+      "id": "article-market-rss-75082571a78d1851bf8d",
+      "title": "Nút giao Rừng Sác mở đường kết nối Cần Giờ với miền Tây",
+      "url": "https://vnexpress.net/nut-giao-rung-sac-mo-duong-ket-noi-can-gio-voi-mien-tay-5159315.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-23T23:00:00+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Hàng trăm thiết bị, phương tiện và nhân công được huy động thi công nút giao Rừng Sác, mở hướng kết nối mới từ miền Tây đến Cần Giờ qua cao tốc Bến Lức - Long Thành.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-536dacffd2c597fe021c",
+      "title": "Nhà ở vừa túi tiền có 'cứu' thanh khoản bất động sản?",
+      "url": "https://vnexpress.net/nha-o-vua-tui-tien-co-cuu-thanh-khoan-bat-dong-san-5158905.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-23T23:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Giá chung cư neo cao khiến thanh khoản chậm lại, đưa nhà thương mại bình dân trở lại là chìa khóa khơi thông thị trường, theo các chuyên gia.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-3bf71f87beed99219d27",
+      "title": "Nút giao phá thế biệt lập của Cần Giờ xây nhanh bất ngờ, sắp thông xe tạm",
+      "url": "https://dantri.com.vn/thoi-su/nut-giao-pha-the-biet-lap-cua-can-gio-xay-nhanh-bat-ngo-sap-thong-xe-tam-20261223152735354.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-23T23:00:00+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Sau gần 6 tháng thi công, nút giao giữa cao tốc Bến Lức - Long Thành và đường Rừng Sác (xã Bình Khánh, TPHCM) dần lộ diện. Dự án giúp hình thành tuyến đường bộ đầu tiên phá thế biệt lập của Cần Giờ.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-fc05e96d7c54e6b24006",
+      "title": "Giá vàng nhẫn PNJ vì sao ở mức thấp?",
+      "url": "https://thanhnien.vn/gia-vang-nhan-pnj-vi-sao-o-muc-thap-18526122319480402.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-23T22:56:00+00:00",
+      "source_id": "thanhnien-banking",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Vàng nhẫn PNJ đang thấp hơn các thương hiệu khác khoảng 5 triệu đồng mỗi lượng khiến người nắm giữ sản phẩm của thương hiệu này bị thiệt hại.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-644c1a1fc9f72ec5c87f",
       "title": "Hà Nội sắp mở bán hơn 2.600 căn nhà xã hội gần 30 triệu đồng mỗi m2",
