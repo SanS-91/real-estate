@@ -1,9 +1,93 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261224T045142Z",
-  "generated_at": "2026-12-24T04:51:42.809256+00:00",
-  "record_count": 3557,
+  "build_id": "market-news-rss-20261224T062452Z",
+  "generated_at": "2026-12-24T06:24:52.162127+00:00",
+  "record_count": 3560,
   "data": [
+    {
+      "id": "article-market-rss-c994b1a416cd75356489",
+      "title": "Xã ở Hà Nội chi trả đền bù đất tại siêu dự án 9.100ha của Vingroup",
+      "url": "https://dantri.com.vn/bat-dong-san/xa-o-ha-noi-chi-tra-den-bu-dat-tai-sieu-du-an-9100ha-cua-vingroup-20261224115035028.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T05:19:31+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [
+        "vinhomes"
+      ],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Xã Thượng Phúc (Hà Nội) vừa tổ chức chi trả tiền bồi thường, hỗ trợ giải phóng mặt bằng dự án Vinhomes Global Centre tại thôn Lâm Tỉnh, trong bối cảnh dự án được giao thêm hơn 2.856ha đất.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-72a2223e29406275623d",
+      "title": "Lâm Đồng sắp thi công đường hơn 4.700 tỷ đồng kết nối cao tốc Vĩnh Hảo - Phan Thiết",
+      "url": "https://dantri.com.vn/thoi-su/lam-dong-sap-thi-cong-duong-hon-4700-ty-dong-ket-noi-cao-toc-vinh-hao-phan-thiet-20261224092342062.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T05:05:40+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Tuyến đường dài hơn 12km, tổng vốn đầu tư hơn 4.700 tỷ đồng, kết nối trung tâm Phan Thiết với cao tốc Vĩnh Hảo - Phan Thiết, vừa chọn xong đơn vị thi công.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-c77d8c79ad4d8b38e9e9",
+      "title": "Cà Mau đón chuyến bay đầu tiên sau khi nâng cấp sân bay hơn 2.399 tỉ đồng",
+      "url": "https://thanhnien.vn/ca-mau-don-chuyen-bay-dau-tien-sau-khi-nang-cap-san-bay-hon-2399-ti-dong-185261224105641019.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T04:53:00+00:00",
+      "source_id": "thanhnien-policy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Sau khoảng 16 tháng thi công, sân bay Cà Mau đón chuyến bay thương mại đầu tiên, với đường băng dài 2.400 m, đủ khả năng tiếp nhận máy bay Airbus A320, A321 và tương đương.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/chinh-sach-phat-trien.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-575a2c00f5c5ebc4d50c",
       "title": "Tài xế ô tô tải bị xử lý vì điều khiển xe vượt rào chắn đường sắt đang đóng",

@@ -1,33 +1,33 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-24T04:51:42.809256+00:00",
+  "checked_at": "2026-12-24T06:24:52.162127+00:00",
   "feeds_configured": 16,
   "feeds_fetched": 16,
   "accepted_new": 3,
   "production_written": true,
-  "article_total": 3557,
+  "article_total": 3560,
   "published_by_module": {
     "market": 1,
     "legal": 0,
-    "infrastructure": 2,
+    "infrastructure": 3,
     "macro": 0
   },
   "recent_by_module_7d": {
-    "market": 183,
+    "market": 182,
     "legal": 23,
-    "infrastructure": 85,
-    "macro": 47
+    "infrastructure": 82,
+    "macro": 46
   },
   "recent_by_module_30d": {
-    "market": 789,
+    "market": 790,
     "legal": 143,
-    "infrastructure": 416,
-    "macro": 226
+    "infrastructure": 418,
+    "macro": 224
   },
   "latest_published_by_module": {
-    "market": "2026-12-24T03:55:26+00:00",
+    "market": "2026-12-24T05:19:31+00:00",
     "legal": "2026-12-24T01:56:54+00:00",
-    "infrastructure": "2026-12-24T04:17:00+00:00",
+    "infrastructure": "2026-12-24T05:19:31+00:00",
     "macro": "2026-12-24T02:04:00+00:00"
   },
   "feed_status": [
@@ -125,10 +125,10 @@
       "source_id": "dantri-current-affairs",
       "status": "parsed",
       "feed_items": 50,
-      "new": 2,
-      "skipped": 48,
-      "duplicates": 4,
-      "filtered": 44
+      "new": 1,
+      "skipped": 49,
+      "duplicates": 6,
+      "filtered": 43
     },
     {
       "source_id": "dantri-legal",
@@ -161,10 +161,10 @@
       "source_id": "thanhnien-policy",
       "status": "parsed",
       "feed_items": 50,
-      "new": 0,
-      "skipped": 50,
+      "new": 1,
+      "skipped": 49,
       "duplicates": 11,
-      "filtered": 39
+      "filtered": 38
     },
     {
       "source_id": "thanhnien-transport",
