@@ -1,9 +1,274 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261224T085136Z",
-  "generated_at": "2026-12-24T08:51:36.052675+00:00",
-  "record_count": 3570,
+  "build_id": "market-news-rss-20261224T105148Z",
+  "generated_at": "2026-12-24T10:51:48.092587+00:00",
+  "record_count": 3584,
   "data": [
+    {
+      "id": "article-market-rss-74a1ad72dbdd47ff3928",
+      "title": "Thông tin mới về tuyến cao tốc Hồng Ngự - Trà Vinh",
+      "url": "https://thanhnien.vn/thong-tin-moi-ve-tuyen-cao-toc-hong-ngu-tra-vinh-185261224164251343.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T09:56:00+00:00",
+      "source_id": "thanhnien-policy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Tỉnh Đồng Tháp đang nghiên cứu đầu tư tuyến cao tốc cửa khẩu Dinh Bà - Cao Lãnh dài khoảng 68 km, quy mô 4 làn xe hoàn chỉnh, dự kiến khởi công năm 2028.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/chinh-sach-phat-trien.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-b87d8ef39021657190f0",
+      "title": "Hà Tĩnh đưa dự án mỏ sắt Thạch Khê vào danh mục thu hồi đất",
+      "url": "https://vnexpress.net/ha-tinh-dua-du-an-mo-sat-thach-khe-vao-danh-muc-thu-hoi-dat-5159835.html",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "legal"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T09:55:12+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Hà Tĩnh đưa dự án khai thác và chế biến sâu quặng sắt Thạch Khê vào danh mục thu hồi đất năm 2027, với diện tích hơn 1.800 ha tại xã Thạch Khê.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-c0e434e361c28706d3bf",
+      "title": "244.740 căn nhà được gỡ vướng cấp sổ hồng",
+      "url": "https://thanhnien.vn/244740-can-nha-duoc-go-vuong-cap-so-hong-185261224163744093.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "legal"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T09:54:00+00:00",
+      "source_id": "thanhnien-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "Tổ Công tác 1645 đã tháo gỡ khó khăn, vướng mắc cấp sổ hồng cho 244.740 căn nhà tại các dự án nhà ở thương mại ở TP.HCM. Đây là một trong những kết quả nổi bật của ngành nông nghiệp và môi trường thành phố trong năm 2026.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-84dc8655faebd24af542",
+      "title": "Phú Thọ tìm chủ đầu tư đại đô thị hơn 112.000 tỷ đồng",
+      "url": "https://vnexpress.net/phu-tho-tim-chu-dau-tu-dai-do-thi-hon-112-000-ty-dong-5159768.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T09:39:24+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Khu đô thị phức hợp sinh thái Phú Thọ sẽ được đấu thầu lựa chọn nhà đầu tư với quy mô vốn dự kiến lớn nhất tỉnh.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-6ac856c70dc344b41ae5",
+      "title": "Tây Ninh khởi công mở rộng cầu Hữu nghị nối Campuchia lên 8 làn xe",
+      "url": "https://dantri.com.vn/thoi-su/tay-ninh-khoi-cong-mo-rong-cau-huu-nghi-noi-campuchia-len-8-lan-xe-20261224162740952.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T09:37:54+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Tây Ninh khởi công dự án nâng cấp, mở rộng cầu Hữu nghị Tân Nam - Meun Chey, kết nối Việt Nam với Campuchia. Công trình có tổng vốn đầu tư hơn 186 tỷ đồng, được thiết kế rộng 45m với 8 làn xe.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-60bf892c1816e41578cc",
+      "title": "Một dự án nhà ở xã hội tại Hà Nội giá gần 30 triệu/m2 sắp nhận hồ sơ",
+      "url": "https://dantri.com.vn/bat-dong-san/mot-du-an-nha-o-xa-hoi-tai-ha-noi-gia-gan-30-trieum2-sap-nhan-ho-so-20261224161559244.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T09:28:53+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "pricing"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Nhà ở xã hội Tiên Dương 1 tại Hà Nội có giá bán tạm tính gần 30 triệu đồng/m2. Căn hộ 70m2 có giá hơn 2,09 tỷ đồng, dự kiến nhận hồ sơ từ quý I/2027.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-ace2c741398eb83b0d31",
+      "title": "Diễn biến mới tại khu đô thị 111.000 tỷ đồng gần sân VinFast - Trống Đồng",
+      "url": "https://dantri.com.vn/bat-dong-san/dien-bien-moi-tai-khu-do-thi-111000-ty-dong-gan-san-vinfast-trong-dong-20261224155946011.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T09:23:40+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Dự án Khu đô thị đa mục tiêu Bình Minh - Tam Hưng rộng gần 600ha, tổng vốn hơn 111.000 tỷ đồng, vừa được tổ chức tham vấn ý kiến cộng đồng dân cư.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-1e36fc765cc42c277e30",
+      "title": "Cách lau gương sạch bóng, không để lại vệt đơn giản tại nhà",
+      "url": "https://dantri.com.vn/bat-dong-san/cach-lau-guong-sach-bong-khong-de-lai-vet-don-gian-tai-nha-20261222094357678.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T09:17:04+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Gương nhà tắm hay phòng ngủ dễ mờ đục, dính vệt lau gây mất thẩm mỹ. Chỉ với nguyên liệu quen thuộc và thao tác đúng, bạn sẽ giúp không gian sống sáng trong trở lại.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-c7a0dc27ca83f938f2d9",
+      "title": "HODECO GROUP - Định hình diện mạo mới trong giai đoạn phát triển tiếp theo",
+      "url": "https://thanhnien.vn/hodeco-group-dinh-hinh-dien-mao-moi-trong-giai-doan-phat-trien-tiep-theo-185261224151606837.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T09:00:00+00:00",
+      "source_id": "thanhnien-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Khi khách hàng ngày càng chủ động tìm hiểu và đánh giá chủ đầu tư trước khi lựa chọn bất động sản, việc xây dựng thương hiệu cũng đặt ra những yêu cầu mới. Với HODECO GROUP, đổi mới nhận diện là bước khởi đầu cho quá trình hoàn thiện hình ảnh doanh nghiệp và nâng cao chất lượng kết nối với thị trườn",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-fa880f2ac7020396471b",
+      "title": "MB công bố lãi suất vay mua nhà 5%/năm trong 5 năm tại 4 dự án Sunshine Group",
+      "url": "https://dantri.com.vn/bat-dong-san/mb-cong-bo-lai-suat-vay-mua-nha-5nam-trong-5-nam-tai-4-du-an-sunshine-group-20261224154205751.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T08:57:29+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "supply"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Tại sự kiện ra mắt 4 dự án bất động sản cao cấp và hàng hiệu của Sunshine Group tại Tây Hồ Tây, Ngân hàng TMCP Quân đội (MB) công bố gói vay mua nhà với lãi suất cố định chỉ 5%/năm trong 5 năm, dành riêng cho khách mua sản phẩm tại các dự án này.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-ee9c83b214d25971cea4",
       "title": "Cháy pin sạc dự phòng trên tàu metro số 1 TP.HCM",
@@ -34,6 +299,88 @@
       }
     },
     {
+      "id": "article-market-rss-30e0e01eeecb7eb17116",
+      "title": "“Dự án không thể tiếp tục thì chấm dứt, không hợp pháp hóa sai phạm”",
+      "url": "https://dantri.com.vn/thoi-su/du-an-khong-the-tiep-tuc-thi-cham-dut-khong-hop-phap-hoa-sai-pham-20261224153329085.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T08:39:13+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Tổng Bí thư, Chủ tịch nước Tô Lâm giao Đảng ủy Chính phủ chỉ đạo xử lý dứt điểm các dự án tồn đọng kéo dài và các cơ sở nhà, đất dôi dư sau sắp xếp. Việc này phải hoàn thành trong năm 2027.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-93ddebff883b2aeb5366",
+      "title": "Toàn cảnh sân bay Cà Mau đón các chuyến bay đầu tiên",
+      "url": "https://dantri.com.vn/thoi-su/toan-canh-san-bay-ca-mau-don-cac-chuyen-bay-dau-tien-20261224142000231.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T08:33:22+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc",
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Sau khi Cảng Hàng không Cà Mau hoàn thành mở rộng, nâng cấp, đã đón các chuyến bay từ TPHCM và Hà Nội, mở ra các tuyến kết nối thuận lợi với vùng đất cực Nam của Tổ quốc.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-8f3cd37ad067cadda490",
+      "title": "Pin dự phòng của khách cháy trên metro Bến Thành - Suối Tiên",
+      "url": "https://vnexpress.net/pin-du-phong-cua-khach-chay-tren-metro-ben-thanh-suoi-tien-5159785.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T08:16:24+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Pin dự phòng của nam hành khách bốc cháy khi tàu metro Bến Thành - Suối Tiên dừng tại ga Nhà hát Thành phố, được nhân viên đưa ra ngoài xử lý, sáng 24/12.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
       "id": "article-market-rss-c1b65ffa95d44c93d72d",
       "title": "Hộ dân di dời làng cá bè Đồng Nai được ưu tiên mua nhà ở xã hội",
       "url": "https://dantri.com.vn/thoi-su/ho-dan-di-doi-lang-ca-be-dong-nai-duoc-uu-tien-mua-nha-o-xa-hoi-20261224141711645.htm",
@@ -57,6 +404,37 @@
         "method": "official-rss",
         "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
         "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-cc2f17960ba8ceac6c59",
+      "title": "Dấu ấn phát triển căn hộ của Vạn Xuân Group tại TP HCM",
+      "url": "https://vnexpress.net/dau-an-phat-trien-can-ho-cua-van-xuan-group-tai-tp-hcm-5159755.html",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "legal"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T08:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "supply",
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "Vạn Xuân Group đã ra mắt 24 dự án với hơn 10.000 sản phẩm, trong đó nhiều dự án đã trao sổ hồng như Happy One Phú Hòa, Happy One Premier và Happy One Central.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
         "publication_date_from_feed": true
       }
     },
