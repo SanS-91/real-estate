@@ -1,9 +1,38 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261224T125138Z",
-  "generated_at": "2026-12-24T12:51:38.354871+00:00",
-  "record_count": 3590,
+  "build_id": "market-news-rss-20261224T142905Z",
+  "generated_at": "2026-12-24T14:29:05.289963+00:00",
+  "record_count": 3591,
   "data": [
+    {
+      "id": "article-market-rss-5e4c79c1d365dca9ca7e",
+      "title": "Đồng Nai quy hoạch khu đô thị du lịch sinh thái ven sông hơn 3.000ha",
+      "url": "https://dantri.com.vn/thoi-su/dong-nai-quy-hoach-khu-do-thi-du-lich-sinh-thai-ven-song-hon-3000ha-20261224180745263.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T13:47:51+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "dong-nai"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Khu đô thị du lịch, sinh thái và dịch vụ hỗn hợp ven sông Đại Phước 2 được định hướng phát triển thành khu đô thị đa chức năng, hiện đại, xanh và thông minh, với quy mô dân số khoảng 200.000 người.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-570cfcdcf501ad6c813c",
       "title": "FLC bán nhà xã hội hơn 33 triệu đồng mỗi m2 gần Aeon Mall Hà Đông",
