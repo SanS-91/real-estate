@@ -1,9 +1,284 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261224T062452Z",
-  "generated_at": "2026-12-24T06:24:52.162127+00:00",
-  "record_count": 3560,
+  "build_id": "market-news-rss-20261224T085136Z",
+  "generated_at": "2026-12-24T08:51:36.052675+00:00",
+  "record_count": 3570,
   "data": [
+    {
+      "id": "article-market-rss-ee9c83b214d25971cea4",
+      "title": "Cháy pin sạc dự phòng trên tàu metro số 1 TP.HCM",
+      "url": "https://thanhnien.vn/chay-pin-sac-du-phong-tren-tau-metro-so-1-tphcm-185261224144526886.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T08:50:00+00:00",
+      "source_id": "thanhnien-policy",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Sáng nay (24.12), trong quá trình tuyến đường sắt đô thị số 1 (Bến Thành - Suối Tiên) di chuyển từ ga Bến Thành đến ga Nhà hát Thành phố, một pin sạc dự phòng của hành khách bất ngờ phát cháy.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/chinh-sach-phat-trien.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-c1b65ffa95d44c93d72d",
+      "title": "Hộ dân di dời làng cá bè Đồng Nai được ưu tiên mua nhà ở xã hội",
+      "url": "https://dantri.com.vn/thoi-su/ho-dan-di-doi-lang-ca-be-dong-nai-duoc-uu-tien-mua-nha-o-xa-hoi-20261224141711645.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T08:07:45+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "dong-nai"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Các hộ dân thuộc diện di dời lồng bè nuôi thủy sản trên sông sẽ được UBND TP Đồng Nai hỗ trợ ưu tiên mua thuê nhà ở nhà ở xã hội, tiếp cận các nguồn vốn vay của ngân hàng chính sách xã hội.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-c7f4ab757233ef819849",
+      "title": "Home Credit xây chiến dịch truyền thông từ câu chuyện khách hàng",
+      "url": "https://vnexpress.net/home-credit-xay-chien-dich-truyen-thong-tu-cau-chuyen-khach-hang-5159740.html",
+      "category": "legal",
+      "module_ids": [
+        "legal"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T08:00:00+00:00",
+      "source_id": "vnexpress-economy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Home Credit khai thác những câu chuyện lao động và nhu cầu tài chính thực tế của khách hàng để xây dựng chiến dịch \"Trợ lực cho đôi tay nỗ lực\", tiếp cận 28,5 triệu người.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/kinh-doanh.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-e63c570f97d05ec8a089",
+      "title": "Pin sạc dự phòng của khách bốc cháy trên tàu Metro số 1 TPHCM",
+      "url": "https://dantri.com.vn/thoi-su/pin-sac-du-phong-cua-khach-boc-chay-tren-tau-metro-so-1-tphcm-20261224144218687.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T07:56:09+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Sáng 24/12, pin sạc dự phòng của một hành khách bất ngờ phát cháy khi tàu Metro số 1 TPHCM đang chạy từ ga Bến Thành đến ga Nhà hát Thành phố. Sự cố được xử lý kịp thời, hành khách an toàn.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-11ebfeccb569f43abe1a",
+      "title": "Hà Nội nghiên cứu làm hầm hoặc cầu vượt nút giao vành đai 2,5 - Nguyễn Trãi",
+      "url": "https://vnexpress.net/ha-noi-nghien-cuu-lam-ham-hoac-cau-vuot-nut-giao-vanh-dai-2-5-nguyen-trai-5159728.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T07:49:16+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Để giải quyết ùn tắc tại nút giao vành đai 2,5 - Nguyễn Trãi, đơn vị tư vấn đề xuất 4 phương án, trong đó có xây hầm chui hoặc xây cầu vượt trên vành đai 2,5.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-4fce3b8c114455d16ecb",
+      "title": "Noel và Tết Dương lịch đặc biệt của hàng nghìn người xây sân bay đón APEC",
+      "url": "https://thanhnien.vn/noel-va-tet-duong-lich-dac-biet-cua-hang-nghin-nguoi-xay-san-bay-don-apec-18526122414225134.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T07:30:00+00:00",
+      "source_id": "thanhnien-policy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Đêm Noel, Nguyễn Đức Hợp sẽ tan ca lúc 20 giờ rồi tìm đến Nhà thờ An Thới. Lần đầu đón Giáng sinh xa nhà, người thợ 26 tuổi mang theo một lời nguyện mới, dành cho những người đang cùng anh xây sân bay đón APEC 2027.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/chinh-sach-phat-trien.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-b6189583fa762f1dc80c",
+      "title": "Hai khu nhà tập thể gần 50 năm tuổi ở Ninh Bình sắp thành chung cư",
+      "url": "https://dantri.com.vn/thoi-su/hai-khu-nha-tap-the-gan-50-nam-tuoi-o-ninh-binh-sap-thanh-chung-cu-20261224135152783.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T06:52:04+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Sau gần 50 năm sử dụng, hai khu tập thể 5 tầng tại phường Nam Định xuống cấp nghiêm trọng, sẽ được thay thế bằng công trình chung cư mới có tổng vốn đầu tư hơn 502 tỷ đồng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-b96551716b4bbb5ad886",
+      "title": "The Legatus 22 Liễu Giai giữa nhịp điều chỉnh của thị trường căn hộ",
+      "url": "https://dantri.com.vn/bat-dong-san/the-legatus-22-lieu-giai-giua-nhip-dieu-chinh-cua-thi-truong-can-ho-20261224122437597.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T06:28:14+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal",
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Giữa nhịp điều chỉnh cuối năm 2026 của căn hộ Hà Nội, khu vực trung tâm ghi nhận mức giảm giá thấp hơn mặt bằng chung. Các yếu tố về quỹ đất, hạ tầng và pháp lý cũng trở thành cơ sở để người mua cân nhắc an cư, tích sản dài hạn.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-6b3ab9b3ec54d82a0764",
+      "title": "Xe tải, xe khách sắp được lưu thông trên cao tốc Biên Hòa - Vũng Tàu",
+      "url": "https://dantri.com.vn/thoi-su/xe-tai-xe-khach-sap-duoc-luu-thong-tren-cao-toc-bien-hoa-vung-tau-20261224125520708.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T06:16:09+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Các chủ đầu tư đang tập trung hoàn thiện thủ tục, hạng mục còn lại và phương án tổ chức giao thông, hướng tới đưa cao tốc Biên Hòa - Vũng Tàu vào khai thác đồng bộ trước Tết Dương lịch năm 2027.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-c7bfdd648a18b366b39c",
+      "title": "Giá nhà biến động thế nào khi thay đổi cơ chế định giá đất",
+      "url": "https://vnexpress.net/gia-nha-bien-dong-the-nao-khi-thay-doi-co-che-dinh-gia-dat-5157309.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T06:15:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "pricing"
+      ],
+      "importance": 2,
+      "summary": "Cơ chế tính tiền đất mới từ 2028 giúp doanh nghiệp giảm chi phí tài chính, nhưng giá nhà chỉ có dư địa giảm nếu hệ số K linh hoạt, theo chuyên gia.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-c994b1a416cd75356489",
       "title": "Xã ở Hà Nội chi trả đền bù đất tại siêu dự án 9.100ha của Vingroup",
