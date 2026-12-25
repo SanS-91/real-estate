@@ -1,9 +1,64 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261225T125143Z",
-  "generated_at": "2026-12-25T12:51:43.601243+00:00",
-  "record_count": 3635,
+  "build_id": "market-news-rss-20261225T145146Z",
+  "generated_at": "2026-12-25T14:51:46.329393+00:00",
+  "record_count": 3637,
   "data": [
+    {
+      "id": "article-market-rss-34560d6b82fa662d3698",
+      "title": "Hà Nội tạm cấm nhiều tuyến đường trong tối 26/12",
+      "url": "https://dantri.com.vn/thoi-su/ha-noi-tam-cam-nhieu-tuyen-duong-trong-toi-2612-20261225204645037.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-25T13:56:03+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Từ 18h30 đến 23h ngày 26/12, cảnh sát tạm cấm, hạn chế phương tiện hoạt động trên các tuyến đường Lê Quang Đạo, Lê Đức Thọ, Tân Mỹ, Đỗ Xuân Hợp, Mễ Trì...",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-8cba7b6f2d7f5c8dc493",
+      "title": "Chung cư chiếm gần 2/3 nguồn cung, nhà vừa túi tiền vẫn thiếu",
+      "url": "https://dantri.com.vn/bat-dong-san/chung-cu-chiem-gan-23-nguon-cung-nha-vua-tui-tien-van-thieu-20261225193044682.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "legal"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-25T12:37:27+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "supply"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Luật Nhà ở 2026 ưu tiên phát triển chung cư tại đô thị, nhưng nguồn cung mới vẫn chủ yếu là căn hộ cao cấp, khiến người thu nhập trung bình khó tìm nhà phù hợp túi tiền.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-9bc53098ccb7dd95ea7a",
       "title": "TPHCM gỡ vướng 389 dự án, mở đường xét sổ hồng cho hơn 244.700 căn nhà",
