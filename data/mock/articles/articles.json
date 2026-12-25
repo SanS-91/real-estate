@@ -1,9 +1,228 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261225T062903Z",
-  "generated_at": "2026-12-25T06:29:03.149636+00:00",
-  "record_count": 3620,
+  "build_id": "market-news-rss-20261225T085142Z",
+  "generated_at": "2026-12-25T08:51:42.061782+00:00",
+  "record_count": 3628,
   "data": [
+    {
+      "id": "article-market-rss-f77287cb9b6e424d76af",
+      "title": "Những cỗ máy vận hành nhà ga sân bay Long Thành",
+      "url": "https://vnexpress.net/nhung-co-may-van-hanh-nha-ga-san-bay-long-thanh-5160100.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-25T08:22:08+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Nhiều thiết bị hiện đại như sinh trắc học tự động, quét hành lý hàng hóa, công nghệ AI... được đưa vào vận hành tại sân bay Long Thành, ngày 25/12.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-43c571492fef5c5eb954",
+      "title": "Bên trong “đóa sen” nghìn tỷ sân bay Long Thành",
+      "url": "https://dantri.com.vn/dt360/ben-trong-doa-sen-nghin-ty-san-bay-long-thanh-20261225144009199.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-25T07:54:57+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "dong-nai"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Sáng 25/12, Tổng công ty Cảng hàng không Việt Nam (ACV) phối hợp với các đơn vị liên quan tổ chức chuyến bay ORAT tại Cảng hàng không quốc tế Long Thành (Đồng Nai).",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-1527358e418a37f076fb",
+      "title": "Vá hàng loạt ổ gà trên cao tốc Bắc - Nam đoạn qua Đắk Lắk",
+      "url": "https://dantri.com.vn/thoi-su/va-hang-loat-o-ga-tren-cao-toc-bac-nam-doan-qua-dak-lak-20261225143447206.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-25T07:46:44+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Sau hơn nửa năm đưa vào khai thác, cao tốc Bắc - Nam đoạn qua Đắk Lắk xuất hiện nhiều ổ gà, rạn nứt, bong tróc mặt đường. Trước tình trạng này, các đơn vị liên quan phải sửa chữa, khắc phục.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-dad8967e122c965e1e14",
+      "title": "Đồng Tháp muốn mở cao tốc giúp dân đưa nông sản tiếp cận nhiều thị trường",
+      "url": "https://thanhnien.vn/dong-thap-muon-mo-cao-toc-giup-dan-dua-nong-san-tiep-can-nhieu-thi-truong-18526122512481738.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-25T07:38:00+00:00",
+      "source_id": "thanhnien-policy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "sales",
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Tuyến cao tốc cửa khẩu Dinh Bà - Cao Lãnh dài khoảng 68 km đang được tỉnh Đồng Tháp nghiên cứu đầu tư, kỳ vọng mở thêm cơ hội giao thương, tiêu thụ nông sản và phát triển kinh tế cho người dân vùng đầu nguồn.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/chinh-sach-phat-trien.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-b7c5bf71895cd5761a4d",
+      "title": "Sau 10 năm vào ở, cư dân Lexington Residence được cấp sổ hồng",
+      "url": "https://thanhnien.vn/sau-10-nam-vao-o-cu-dan-lexington-residence-duoc-cap-so-hong-185261225131406666.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "legal"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-25T07:19:00+00:00",
+      "source_id": "thanhnien-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "Sau 10 năm chờ đợi, chung cư Lexington Residence đã được Tổ Công tác 1645 họp tháo gỡ vướng mắc để cấp sổ hồng cho người mua nhà tại đây.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-77db07d165121c303635",
+      "title": "Giá USD ngân hàng giảm 5 phiên liên tiếp, tỷ giá trung tâm hạ nhiệt",
+      "url": "https://dantri.com.vn/kinh-doanh/gia-usd-ngan-hang-giam-5-phien-lien-tiep-ty-gia-trung-tam-ha-nhiet-20261225131148854.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-25T06:55:38+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "pricing"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Giá USD tại các ngân hàng giảm 5 phiên liên tiếp, đưa giá bán ra lùi về 26.150 đồng, trong khi tỷ giá trung tâm hạ về 25.701 đồng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-0dabf2aed7fedc63b313",
+      "title": "Lãi suất cao, người mua bất động sản năm 2027 cần lưu ý gì?",
+      "url": "https://dantri.com.vn/bat-dong-san/lai-suat-cao-nguoi-mua-bat-dong-san-nam-2027-can-luu-y-gi-20261225133722701.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-25T06:51:42+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Lãi suất vay neo cao là rào cản cho khả năng phục hồi của thị trường bất động sản nửa đầu năm 2027. Nhà đầu tư còn cần lưu ý pháp lý, tính thanh khoản, dư địa tăng giá khi quyết định “xuống tiền”.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-f1ada9960c47c6149b19",
+      "title": "Gần 31.000 trụ sở dôi dư được đưa vào khai thác",
+      "url": "https://vnexpress.net/gan-31-000-tru-so-doi-du-duoc-dua-vao-khai-thac-5160084.html",
+      "category": "legal",
+      "module_ids": [
+        "legal"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-25T06:00:00+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Cả nước đã đưa vào khai thác 92% cơ sở nhà đất dôi dư sau sắp xếp bộ máy, trong đó hàng nghìn cơ sở phục vụ giáo dục, y tế và sinh hoạt cộng đồng, tính đến 14/12/2026.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-576bdd382a8cac229904",
       "title": "Loạt dự án nhà ở xã hội giá từ 30 triệu đồng/m2 tại Hà Nội",
