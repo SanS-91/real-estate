@@ -1,9 +1,68 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261225T045146Z",
-  "generated_at": "2026-12-25T04:51:46.169918+00:00",
-  "record_count": 3617,
+  "build_id": "market-news-rss-20261225T062903Z",
+  "generated_at": "2026-12-25T06:29:03.149636+00:00",
+  "record_count": 3620,
   "data": [
+    {
+      "id": "article-market-rss-576bdd382a8cac229904",
+      "title": "Loạt dự án nhà ở xã hội giá từ 30 triệu đồng/m2 tại Hà Nội",
+      "url": "https://dantri.com.vn/bat-dong-san/loat-du-an-nha-o-xa-hoi-gia-tu-30-trieu-dongm2-tai-ha-noi-20261225113036263.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-25T05:07:27+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "supply",
+        "pricing"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Nhiều dự án nhà ở xã hội tại Hà Nội đã công bố giá bán từ khoảng 30 triệu đồng/m2, thậm chí vượt 36 triệu đồng. Một số nơi đang nhận hồ sơ, số khác dự kiến mở bán trong năm 2027.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-eb1dcacaaffd92921e60",
+      "title": "Khu đô thị đa mục tiêu của Vinhomes dự kiến có 86 tòa chung cư",
+      "url": "https://vnexpress.net/khu-do-thi-da-muc-tieu-cua-vinhomes-du-kien-co-86-toa-chung-cu-5160040.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-25T04:35:27+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [
+        "vinhomes"
+      ],
+      "tags": [],
+      "importance": 2,
+      "summary": "Vinhomes dự kiến phát triển 51 tòa chung cư thương mại và 35 tòa nhà ở xã hội tại khu đô thị đa mục tiêu phía nam Hà Nội.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-7b8e04298c05bc29592b",
       "title": "Thanh tra đề nghị Hà Nội rà soát tiền sử dụng đất tại dự án lớn của Lilama",
@@ -1063,6 +1122,31 @@
       "id": "article-market-rss-ace2c741398eb83b0d31",
       "title": "Diễn biến mới tại khu đô thị 111.000 tỷ đồng gần sân VinFast - Trống Đồng",
       "url": "https://dantri.com.vn/bat-dong-san/dien-bien-moi-tai-khu-do-thi-111000-ty-dong-gan-san-vinfast-trong-dong-20261224155946011.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T09:23:40+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Dự án Khu đô thị đa mục tiêu Bình Minh - Tam Hưng rộng gần 600ha, tổng vốn hơn 111.000 tỷ đồng, vừa được tổ chức tham vấn ý kiến cộng đồng dân cư.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-34493fb335489c364b49",
+      "title": "Diễn biến mới tại khu đô thị 111.000 tỷ đồng gần sân VinFast",
+      "url": "https://dantri.com.vn/bat-dong-san/dien-bien-moi-tai-khu-do-thi-111000-ty-dong-gan-san-vinfast-20261224155946011.htm",
       "category": "market",
       "module_ids": [
         "market"
