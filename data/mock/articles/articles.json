@@ -1,9 +1,39 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261225T105145Z",
-  "generated_at": "2026-12-25T10:51:45.413900+00:00",
-  "record_count": 3634,
+  "build_id": "market-news-rss-20261225T125143Z",
+  "generated_at": "2026-12-25T12:51:43.601243+00:00",
+  "record_count": 3635,
   "data": [
+    {
+      "id": "article-market-rss-9bc53098ccb7dd95ea7a",
+      "title": "TPHCM gỡ vướng 389 dự án, mở đường xét sổ hồng cho hơn 244.700 căn nhà",
+      "url": "https://dantri.com.vn/bat-dong-san/tphcm-go-vuong-389-du-an-mo-duong-xet-so-hong-cho-hon-244700-can-nha-20261225173716157.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "legal"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-25T10:58:34+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Tổ Công tác 1645 đã gỡ vướng tại 389/422 dự án nhà ở thương mại, tạo cơ sở xem xét cấp sổ hồng cho hơn 244.700 căn nhà tại TPHCM.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-9d1e61bc493f49030210",
       "title": "Khai thác 17 km Vành đai 3 TP.HCM từ ngày mai, xe di chuyển thế nào?",
