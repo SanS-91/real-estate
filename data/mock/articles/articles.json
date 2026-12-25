@@ -1,9 +1,251 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261224T154645Z",
-  "generated_at": "2026-12-24T15:46:45.994981+00:00",
-  "record_count": 3593,
+  "build_id": "market-news-rss-20261225T005142Z",
+  "generated_at": "2026-12-25T00:51:42.365843+00:00",
+  "record_count": 3602,
   "data": [
+    {
+      "id": "article-market-rss-68d78bf595579f92d479",
+      "title": "Bán nhà gần metro TPHCM chịu phí TOD 0,5-1%: Ai phải chịu và khi nào nộp?",
+      "url": "https://dantri.com.vn/bat-dong-san/ban-nha-gan-metro-tphcm-chiu-phi-tod-05-1-ai-phai-chiu-va-khi-nao-nop-20261224163202152.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-25T00:05:40+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal",
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Khoản thu TOD 0,5-1% theo Nghị quyết 144 tính gián tiếp trên giá chuyển nhượng nhà đất, chỉ áp dụng khi quy hoạch khu vực được duyệt và công bố.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-edb637014c9084b59e11",
+      "title": "Giúp doanh nghiệp của “Bầu Đoan” trúng đấu giá đất để nuôi đội bóng",
+      "url": "https://dantri.com.vn/phap-luat/giup-doanh-nghiep-cua-bau-doan-trung-dau-gia-dat-de-nuoi-doi-bong-20261225012330858.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "legal"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T23:21:17+00:00",
+      "source_id": "dantri-legal",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "pricing"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Theo cơ quan điều tra, 9 bị can làm theo chủ trương của cấp trên, giúp doanh nghiệp của “Bầu Đoan” trúng đấu giá đất để có kinh phí duy trì CLB Bóng đá Thanh Hóa.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/phap-luat.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-55db703adbac98d80592",
+      "title": "Sáng nay sân bay Long Thành đón máy bay Airbus A321 hạ cánh",
+      "url": "https://dantri.com.vn/thoi-su/sang-nay-san-bay-long-thanh-don-may-bay-airbus-a321-ha-canh-20261225042357337.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T23:21:11+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Máy bay của hãng Vietjet cất cánh từ sân bay Tân Sơn Nhất sẽ hạ cánh xuống sân bay Long Thành trong chương trình chuẩn bị sẵn sàng khai thác và chuyển giao vận hành sân bay (chuyến bay ORAT).",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-d7d456690914f1dcb194",
+      "title": "Giá giảm mạnh, vẫn khó bán được nhà",
+      "url": "https://thanhnien.vn/gia-giam-manh-van-kho-ban-duoc-nha-185261224215017284.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T23:00:00+00:00",
+      "source_id": "thanhnien-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "sales"
+      ],
+      "importance": 2,
+      "summary": "Hàng loạt bất động sản đang được rao bán trên thị trường thứ cấp với mức giảm 20 - 30%, thậm chí thấp hơn giá mua ban đầu hàng chục, hàng trăm tỉ đồng. Thế nhưng, người bán càng hạ giá, người mua càng dè dặt. Thị trường bất động sản đang xuất hiện nghịch lý: giá giảm sâu nhưng thanh khoản vẫn đóng b",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-59c73ea84c1a2e348f5d",
+      "title": "Sân bay Long Thành diễn tập phục vụ chuyến bay quốc tế",
+      "url": "https://vnexpress.net/san-bay-long-thanh-dien-tap-phuc-vu-chuyen-bay-quoc-te-5159947.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T22:46:11+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Máy bay thật và nhân viên đóng vai hành khách được huy động để kiểm tra khả năng vận hành sân bay Long Thành trước khi khai thác thương mại, sáng 25/12.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-fb54076f1bede908e546",
+      "title": "Người trẻ loay hoay giữa bài toán mua nhà vùng ven hay thuê gần nơi làm việc",
+      "url": "https://vnexpress.net/nguoi-tre-loay-hoay-giua-bai-toan-mua-nha-vung-ven-hay-thue-gan-noi-lam-viec-5150517.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T22:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "pricing"
+      ],
+      "importance": 2,
+      "summary": "Giá căn hộ nội đô cao trong khi nhà vùng ven rẻ hơn nhưng hạn chế kết nối khiến nhiều người trẻ cân nhắc mua nhà xa trung tâm hay thuê gần chỗ làm việc.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-8ff2ef014a7d161de705",
+      "title": "Ngôi nhà hơn 400 năm tuổi đón Giáng sinh như trong cổ tích",
+      "url": "https://vnexpress.net/ngoi-nha-hon-400-nam-tuoi-don-giang-sinh-nhu-trong-co-tich-5159213.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T17:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Căn nhà từ thế kỷ 16 mang diện mạo rực rỡ dịp Giáng sinh nhờ sự kết hợp giữa kiến trúc cổ, nội thất nhiều màu sắc và những món đồ trang trí thủ công.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-c63c3db8b48c75d37aee",
+      "title": "Thủ tướng: Không gây sức ép hạ lãi suất, đẩy mạnh tín dụng để tăng trưởng",
+      "url": "https://vnexpress.net/thu-tuong-khong-gay-suc-ep-ha-lai-suat-day-manh-tin-dung-de-tang-truong-5159933.html",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T16:20:27+00:00",
+      "source_id": "vnexpress-economy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Thủ tướng Lê Minh Hưng cho biết Chính phủ không gây sức ép buộc ngân hàng hạ lãi suất, tăng tín dụng để phục vụ tăng trưởng, nhưng yêu cầu chủ động dẫn dắt thị trường.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/kinh-doanh.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-90ef5e54127eacbab3e5",
+      "title": "Thủ tướng: Chính sách tiền tệ ưu tiên hàng đầu là ổn định vĩ mô",
+      "url": "https://dantri.com.vn/kinh-doanh/thu-tuong-chinh-sach-tien-te-uu-tien-hang-dau-la-on-dinh-vi-mo-20261224221516405.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T15:41:34+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Năm 2027, Thủ tướng Chính phủ giao một số nhóm nhiệm vụ trọng tâm cho toàn ngành, trong đó, đổi mới điều hành chính sách tiền tệ với ưu tiên hàng đầu là ổn định vĩ mô, kiểm soát lạm phát.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-0a8d2bdf78b30c3ea032",
       "title": "Vinhomes ra mắt trung tâm bán hàng lớn nhất khu vực phía Nam",
