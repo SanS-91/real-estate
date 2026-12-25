@@ -1,9 +1,62 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261225T145146Z",
-  "generated_at": "2026-12-25T14:51:46.329393+00:00",
-  "record_count": 3637,
+  "build_id": "market-news-rss-20261225T155033Z",
+  "generated_at": "2026-12-25T15:50:33.358296+00:00",
+  "record_count": 3639,
   "data": [
+    {
+      "id": "article-market-rss-34b14e795e57626d5aaf",
+      "title": "Lâm Đồng chấp thuận dự án thủy điện vốn hơn 800 tỷ đồng",
+      "url": "https://vnexpress.net/lam-dong-chap-thuan-du-an-thuy-dien-von-hon-800-ty-dong-5160310.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-25T15:02:51+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "sales"
+      ],
+      "importance": 2,
+      "summary": "Dự án thủy điện Đức Hạnh công suất 22 MW, vốn đầu tư 809 tỷ đồng, được triển khai trên diện tích gần 9,4 ha tại hai xã Hoài Đức và Trà Tân.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-2c5f4947274eeece096e",
+      "title": "Dự án ở Khánh Hòa cấp 1.851 sổ đỏ không đúng, chuyển hồ sơ tới Bộ Công an",
+      "url": "https://dantri.com.vn/thoi-su/du-an-o-khanh-hoa-cap-1851-so-do-khong-dung-chuyen-ho-so-toi-bo-cong-an-20261225205436835.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "legal"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-25T14:00:17+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Thanh tra Chính phủ chuyển nhiều dấu hiệu vi phạm hình sự tại dự án Khu du lịch và giải trí Sông Lô sang Bộ Công an điều tra, trong đó có việc cơ quan thẩm quyền cấp 1.851 sổ đỏ không đúng quy định.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-34560d6b82fa662d3698",
       "title": "Hà Nội tạm cấm nhiều tuyến đường trong tối 26/12",
