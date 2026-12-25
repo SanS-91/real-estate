@@ -1,9 +1,165 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261225T005142Z",
-  "generated_at": "2026-12-25T00:51:42.365843+00:00",
-  "record_count": 3602,
+  "build_id": "market-news-rss-20261225T025134Z",
+  "generated_at": "2026-12-25T02:51:34.641203+00:00",
+  "record_count": 3609,
   "data": [
+    {
+      "id": "article-market-rss-fce52a9f4ffcd82eb7d0",
+      "title": "Giá vàng hôm nay 25.12.2026: Vàng nhẫn PNJ thấp hơn các thương hiệu khác 5 triệu đồng/lượng",
+      "url": "https://thanhnien.vn/gia-vang-hom-nay-25122026-vang-nhan-pnj-thap-hon-cac-thuong-hieu-khac-5-trieu-dong-luong-185261225085701266.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-25T02:04:00+00:00",
+      "source_id": "thanhnien-banking",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Giá vàng nhẫn PNJ thấp hơn các công ty khác khoảng 5 triệu đồng/lượng. Thị trường vẫn diễn biến ảm đạm khi chỉ còn vài ngày nữa kết thúc năm.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-c1a767b6fb4250a43f8f",
+      "title": "Giá vàng miếng SJC giảm khoảng 30% từ đỉnh",
+      "url": "https://dantri.com.vn/kinh-doanh/gia-vang-mieng-sjc-giam-khoang-30-tu-dinh-20261224110346102.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-25T01:39:57+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Giá vàng thế giới đã bốc hơi 35% từ đỉnh tháng 1 giữa kỳ vọng Fed tiếp tục tăng lãi suất. Tại trong nước, vàng miếng SJC đang cao hơn thế giới quy đổi khoảng 21 triệu đồng/lượng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-1fe04b5ec4bdf6fa47f0",
+      "title": "Giá USD hôm nay 25.12.2026: Tỷ giá trung tâm giảm nhiều ngày",
+      "url": "https://thanhnien.vn/gia-usd-hom-nay-25122026-ty-gia-trung-tam-giam-nhieu-ngay-185261225083018119.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-25T01:39:00+00:00",
+      "source_id": "thanhnien-banking",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Giá USD trong và ngoài nước đồng loạt giảm những ngày cuối năm. Ngân hàng Nhà nước giảm tỷ giá trung tâm liên tục nhiều ngày qua.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-2ecf88a6abfda896de92",
+      "title": "Sân golf riêng 18 hố - Dấu ấn khác biệt dành cho chủ nhân Vinhomes Mỹ Lâm",
+      "url": "https://dantri.com.vn/bat-dong-san/san-golf-rieng-18-ho-dau-an-khac-biet-danh-cho-chu-nhan-vinhomes-my-lam-20261224205435375.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-25T01:25:50+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [
+        "vinhomes"
+      ],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Không chỉ sở hữu biệt thự được dẫn khoáng nóng thiên nhiên về tận tư gia, chủ nhân Vinhomes Mỹ Lâm còn được hưởng đặc quyền sử dụng riêng sân golf 18 hố dành cho cư dân và khách mời, mở ra phong cách sống khác biệt dành cho những gia đình thành đạt.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-0bd69d37b12b70084bab",
+      "title": "Cách ngăn bụi tích tụ dưới gầm giường đơn giản mà hiệu quả",
+      "url": "https://dantri.com.vn/bat-dong-san/cach-ngan-bui-tich-tu-duoi-gam-giuong-don-gian-ma-hieu-qua-20261225080413574.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-25T01:09:56+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Dù lau sàn mỗi ngày, gầm giường vẫn dễ bám bụi dày gây dị ứng khi ngủ. Bạn hãy áp dụng những mẹo dọn dẹp đơn giản sau để giữ phòng ngủ sạch thoáng, bảo vệ sức khỏe gia đình.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-394ced529194b365de46",
+      "title": "Hà Nội phá dỡ một phần Đại học Bách khoa để mở rộng quốc lộ 1",
+      "url": "https://vnexpress.net/ha-noi-pha-do-mot-phan-dai-hoc-bach-khoa-de-mo-rong-quoc-lo-1-5159928.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-25T00:33:01+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Nhiều công trình dọc quốc lộ 1 qua Hà Nội, trong đó có một phần Đại học Bách khoa, đang được phá dỡ để phục vụ dự án mở rộng tuyến đường.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-68d78bf595579f92d479",
       "title": "Bán nhà gần metro TPHCM chịu phí TOD 0,5-1%: Ai phải chịu và khi nào nộp?",
@@ -59,6 +215,33 @@
       "source_verification": {
         "method": "official-rss",
         "feed_url": "https://dantri.com.vn/rss/phap-luat.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-5afda834522360f268a6",
+      "title": "Máy bay Airbus A321 hạ cánh xuống sân bay Long Thành sáng nay",
+      "url": "https://dantri.com.vn/thoi-su/may-bay-airbus-a321-ha-canh-xuong-san-bay-long-thanh-sang-nay-20261225042357337.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-24T23:21:11+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Máy bay của hãng Vietjet cất cánh từ sân bay Tân Sơn Nhất đã hạ cánh xuống sân bay Long Thành trong chương trình chuẩn bị sẵn sàng khai thác và chuyển giao vận hành sân bay (chuyến bay ORAT).",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
         "publisher_host": "dantri.com.vn",
         "publication_date_from_feed": true
       }
