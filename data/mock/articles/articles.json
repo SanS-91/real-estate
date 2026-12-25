@@ -1,9 +1,231 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261225T025134Z",
-  "generated_at": "2026-12-25T02:51:34.641203+00:00",
-  "record_count": 3609,
+  "build_id": "market-news-rss-20261225T045146Z",
+  "generated_at": "2026-12-25T04:51:46.169918+00:00",
+  "record_count": 3617,
   "data": [
+    {
+      "id": "article-market-rss-7b8e04298c05bc29592b",
+      "title": "Thanh tra đề nghị Hà Nội rà soát tiền sử dụng đất tại dự án lớn của Lilama",
+      "url": "https://dantri.com.vn/thoi-su/thanh-tra-de-nghi-ha-noi-ra-soat-tien-su-dung-dat-tai-du-an-lon-cua-lilama-20261225112148844.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "legal"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-25T04:33:09+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Thanh tra Chính phủ đề nghị Hà Nội rà soát cơ sở pháp lý, phương pháp tính và các khoản chi phí trong phương án xác định tiền sử dụng đất tại dự án số 124 Minh Khai của Tổng công ty Lilama.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-cbd21ce394df273d3707",
+      "title": "Hé lộ dàn công nghệ, kiến trúc độc đáo bên trong sân bay Long Thành",
+      "url": "https://dantri.com.vn/thoi-su/he-lo-dan-cong-nghe-kien-truc-doc-dao-ben-trong-san-bay-long-thanh-20261225104530164.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-25T03:55:17+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Những khách hàng giả định thích thú, ấn tượng với quầy check-in, hệ thống gửi hành lý tự động, cầu thang cuốn, dàn máy soi chiếu hiện đại, hệ thống mái vòm độc đáo tại nhà ga sân bay Long Thành.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-d45dbc4a0476f2639092",
+      "title": "Sở hữu bốn mặt tiếp cận, cơ hội kinh doanh nhà phố Phố Hiến Heritage Collection",
+      "url": "https://dantri.com.vn/bat-dong-san/so-huu-bon-mat-tiep-can-co-hoi-kinh-doanh-nha-pho-pho-hien-heritage-collection-20261225103602154.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-25T03:52:03+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Sở hữu cấu trúc bốn mặt tiếp cận cùng hai trục đại lộ, bộ sưu tập 303 căn liền kề thương mại Phố Hiến Heritage Collection tại khu đô thị Happy Home Phố Hiến, Hưng Yên, có lợi thế đón khách và mở rộng không gian kinh doanh.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-13ad25bf9f83ba4c195a",
+      "title": "Vinhomes khai trương trung tâm bán hàng hơn 21.000 m2 tại TP HCM",
+      "url": "https://vnexpress.net/vinhomes-khai-truong-trung-tam-ban-hang-hon-21-000-m2-tai-tp-hcm-5160067.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-25T03:45:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [
+        "vinhomes"
+      ],
+      "tags": [
+        "sales"
+      ],
+      "importance": 2,
+      "summary": "Vinhomes Sales Gallery trên đường 3 Tháng 2, TP HCM là trung tâm bán hàng lớn nhất khu vực phía Nam của doanh nghiệp, tích hợp không gian trưng bày, tư vấn và giao dịch bất động sản.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-0b61274411c474a9b0e2",
+      "title": "Rời \"vàng giấy\", lực mua 144 tấn tại Trung Quốc đỡ giá vàng ra sao?",
+      "url": "https://dantri.com.vn/kinh-doanh/roi-vang-giay-luc-mua-144-tan-tai-trung-quoc-do-gia-vang-ra-sao-20261225092157708.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-25T03:10:13+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Dòng vốn rút khỏi các quỹ ETF vàng lần đầu sau 4 tháng, nhưng lượng vàng vật chất rút khỏi Sàn Thượng Hải lại vọt lên 144 tấn, tạo lực đỡ mới cho giá vàng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-3f02d0c39b85461ac704",
+      "title": "Tra cứu: Bạn ở đâu trong quy hoạch giao thông TP HCM?",
+      "url": "https://vnexpress.net/tra-cuu-ban-o-dau-trong-quy-hoach-giao-thong-tp-hcm-5154078.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-25T03:04:18+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal",
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Từ nay đến 2050, TP HCM định hướng chuyển từ hệ thống giao thông tập trung về vùng lõi đô thị, sang mạng lưới đa trung tâm, với 7 vành đai và các cao tốc nối thẳng các hướng. Độc giả có thể tra cứu những tuyến đường gần nơi mình sống trong bản đồ quy hoạch.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-f54473a0622ff57d98c5",
+      "title": "17km đường trên cao Vành đai 3 TPHCM thông xe sáng 28/12",
+      "url": "https://dantri.com.vn/thoi-su/17km-duong-tren-cao-vanh-dai-3-tphcm-thong-xe-sang-2812-20261225094712219.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-25T02:50:37+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "sales"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Sở Xây dựng TPHCM chấp thuận phương án khai thác có điều kiện Vành đai 3 đoạn qua TP Thủ Đức cũ. Giai đoạn đầu, tuyến cấm xe tải trên 1,5 tấn, xe khách trên 16 chỗ và xe máy.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-2baead12e715d07adf0a",
+      "title": "Qtopia Phước Hải dự kiến có hai thương hiệu khách sạn quốc tế",
+      "url": "https://vnexpress.net/qtopia-phuoc-hai-du-kien-co-hai-thuong-hieu-khach-san-quoc-te-5160005.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-25T02:30:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Wyndham Hotels & Resorts dự kiến vận hành tòa tháp Q1, trong khi một thương hiệu khách sạn quốc tế khác được định hướng hiện diện tại khu vực biển Trạm Quậy, thuộc tổ hợp Qtopia Phước Hải.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-fce52a9f4ffcd82eb7d0",
       "title": "Giá vàng hôm nay 25.12.2026: Vàng nhẫn PNJ thấp hơn các thương hiệu khác 5 triệu đồng/lượng",
