@@ -1,9 +1,177 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261225T085142Z",
-  "generated_at": "2026-12-25T08:51:42.061782+00:00",
-  "record_count": 3628,
+  "build_id": "market-news-rss-20261225T105145Z",
+  "generated_at": "2026-12-25T10:51:45.413900+00:00",
+  "record_count": 3634,
   "data": [
+    {
+      "id": "article-market-rss-9d1e61bc493f49030210",
+      "title": "Khai thác 17 km Vành đai 3 TP.HCM từ ngày mai, xe di chuyển thế nào?",
+      "url": "https://thanhnien.vn/khai-thac-17-km-vanh-dai-3-tphcm-tu-ngay-mai-xe-di-chuyen-the-nao-185261225171319412.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-25T10:20:00+00:00",
+      "source_id": "thanhnien-policy",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "sales",
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Sở Xây dựng TP.HCM vừa chấp thuận phương án tổ chức giao thông phục vụ khai thác có điều kiện khoảng 17 km đường Vành đai 3 (đoạn từ nút giao cao tốc TP.HCM - Long Thành - Dầu Giây đến nút giao Tân Vạn), dự kiến bắt đầu giai đoạn 1 từ ngày mai (26.12).",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/chinh-sach-phat-trien.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-46333573349df2a40adf",
+      "title": "Hà Nội thông báo phân luồng trên quốc lộ 1A",
+      "url": "https://dantri.com.vn/thoi-su/ha-noi-thong-bao-phan-luong-tren-quoc-lo-1a-20261225163135308.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-25T09:44:31+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Hà Nội sẽ rào chắn trên quốc lộ 1A qua địa bàn xã Hồng Vân và Thượng Phúc để thi công nút giao Olympic. Các phương tiện được tổ chức lưu thông 2 chiều trên đường tránh với tốc độ tối đa 40km/h.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-272a030bffaea9ef9fbb",
+      "title": "Hưng Thịnh rút vốn góp khỏi dự án Hanoi Melody Residences",
+      "url": "https://vnexpress.net/hung-thinh-rut-von-gop-khoi-du-an-hanoi-melody-residences-5160210.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-25T09:42:57+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Tập đoàn Hưng Thịnh rút toàn bộ vốn góp, không còn tham gia quản lý, điều hành dự án Hanoi Melody Residences ở phía nam Thủ đô.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-46005205379c2af39561",
+      "title": "Hạ tầng đô thị Vinh tăng tốc, mở rộng khả năng kết nối cho The Sensia",
+      "url": "https://dantri.com.vn/bat-dong-san/ha-tang-do-thi-vinh-tang-toc-mo-rong-kha-nang-ket-noi-cho-the-sensia-20261225155518820.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-25T09:31:28+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Việc khởi công cầu Đại lộ Minh Giang rộng 30m, từng bước hoàn thiện tuyến đường kết nối với Quốc lộ 1 tránh Vinh và tái triển khai đường Lê Mao kéo dài đang mở ra những hướng phát triển mới cho khu vực phía Nam đô thị Vinh.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-e7de1f7bdfb2a61621d9",
+      "title": "Một phần Đại học Bách khoa Hà Nội được phá dỡ để mở rộng quốc lộ 1A",
+      "url": "https://dantri.com.vn/thoi-su/mot-phan-dai-hoc-bach-khoa-ha-noi-duoc-pha-do-de-mo-rong-quoc-lo-1a-20261225160816432.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-25T09:27:03+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Để phục vụ dự án mở rộng trục quốc lộ 1A đi qua nhiều địa phương ở Hà Nội, một phần diện tích và công trình của Đại học Bách khoa Hà Nội đã được phá dỡ để lấy mặt bằng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-6bf6bb9c056497b63d79",
+      "title": "Khắc phục hư hỏng tại nút giao cao tốc Đà Nẵng - Quảng Ngãi",
+      "url": "https://dantri.com.vn/thoi-su/khac-phuc-hu-hong-tai-nut-giao-cao-toc-da-nang-quang-ngai-20261225143545904.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-25T08:39:37+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Nền địa chất yếu khiến một đoạn đường tại nút giao Dung Quất trên cao tốc Đà Nẵng - Quảng Ngãi bị bong tróc, xuất hiện “ổ gà”. Nhà thầu đang sửa chữa mặt đường tại vị trí này.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-f77287cb9b6e424d76af",
       "title": "Những cỗ máy vận hành nhà ga sân bay Long Thành",
