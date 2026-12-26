@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T15:54:07.620182+00:00",
+  "generated_at": "2026-12-26T08:36:07.506638+00:00",
   "scope": "individual-verified-apartment-asking-only",
   "project_registry_count": 18,
   "projects_monitored": 8,
   "projects_with_current_verified_unit_offers": 4,
   "projects_with_recent_unpublished_source_candidates": 0,
-  "current_verified_unit_ads": 5,
+  "current_verified_unit_ads": 4,
   "source_data_health": [
     {
       "source_id": "muaban-vn",
       "report_available": true,
       "report_fresh": true,
-      "checked_at": "2026-12-25T15:08:34.726973+00:00"
+      "checked_at": "2026-12-26T08:35:34.509459+00:00"
     },
     {
       "source_id": "rever-vn",
@@ -144,7 +144,7 @@
           "source_health_recent": true,
           "recent_eligible_ads": 0,
           "discovered_links": 1,
-          "last_checked_at": "2026-12-25T15:08:34.726973+00:00"
+          "last_checked_at": "2026-12-26T08:35:34.509459+00:00"
         },
         {
           "source_id": "rever-vn",
@@ -212,7 +212,7 @@
           "source_health_recent": true,
           "recent_eligible_ads": 0,
           "discovered_links": 2,
-          "last_checked_at": "2026-12-25T15:08:34.726973+00:00"
+          "last_checked_at": "2026-12-26T08:35:34.509459+00:00"
         },
         {
           "source_id": "rever-vn",
@@ -240,7 +240,7 @@
           "source_health_recent": true,
           "recent_eligible_ads": 1,
           "discovered_links": 8,
-          "last_checked_at": "2026-12-25T15:08:34.726973+00:00"
+          "last_checked_at": "2026-12-26T08:35:34.509459+00:00"
         },
         {
           "source_id": "rever-vn",
@@ -270,7 +270,7 @@
           "source_health_recent": true,
           "recent_eligible_ads": 1,
           "discovered_links": 12,
-          "last_checked_at": "2026-12-25T15:08:34.726973+00:00"
+          "last_checked_at": "2026-12-26T08:35:34.509459+00:00"
         },
         {
           "source_id": "rever-vn",
@@ -300,7 +300,7 @@
           "source_health_recent": true,
           "recent_eligible_ads": 1,
           "discovered_links": 1,
-          "last_checked_at": "2026-12-25T15:08:34.726973+00:00"
+          "last_checked_at": "2026-12-26T08:35:34.509459+00:00"
         },
         {
           "source_id": "rever-vn",
@@ -328,9 +328,9 @@
           "source_id": "muaban-vn",
           "access_status": "reachable",
           "source_health_recent": true,
-          "recent_eligible_ads": 2,
+          "recent_eligible_ads": 1,
           "discovered_links": 2,
-          "last_checked_at": "2026-12-25T15:08:34.726973+00:00"
+          "last_checked_at": "2026-12-26T08:35:34.509459+00:00"
         },
         {
           "source_id": "rever-vn",
@@ -341,8 +341,8 @@
           "last_checked_at": "2026-12-25T15:03:35.406207+00:00"
         }
       ],
-      "recent_eligible_ads": 2,
-      "current_verified_ads": 2,
+      "recent_eligible_ads": 1,
+      "current_verified_ads": 1,
       "published_source_ids": [
         "muaban-vn"
       ],
