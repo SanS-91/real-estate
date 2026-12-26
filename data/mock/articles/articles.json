@@ -1,9 +1,64 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261226T045140Z",
-  "generated_at": "2026-12-26T04:51:40.637037+00:00",
-  "record_count": 3663,
+  "build_id": "market-news-rss-20261226T061525Z",
+  "generated_at": "2026-12-26T06:15:25.807221+00:00",
+  "record_count": 3665,
   "data": [
+    {
+      "id": "article-market-rss-c914a98fbd0a4a4d3cd5",
+      "title": "Từ đầu năm 2027, ô tô kết nối thẳng Cần Giờ: Bất động sản đón lực đẩy mới",
+      "url": "https://dantri.com.vn/bat-dong-san/tu-dau-nam-2027-o-to-ket-noi-thang-can-gio-bat-dong-san-don-luc-day-moi-20261226115256063.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-26T05:16:12+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Ngày 15/1/2027 đánh dấu bước cột mốc mới của Cần Giờ khi hai nhánh đầu tiên của nút giao đường Rừng Sác với cao tốc Bến Lức - Long Thành chính thức thông xe, mở lối để lần đầu tiên ô tô chạy thẳng từ trung tâm tới Cần Giờ.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-e38b67d9a82c032aebc7",
+      "title": "TPHCM đề xuất dành tối đa 40% sàn nhà ở xã hội cho công chức, viên chức, người tái định cư",
+      "url": "https://dantri.com.vn/bat-dong-san/tphcm-de-xuat-danh-toi-da-40-san-nha-o-xa-hoi-cho-cong-chuc-vien-chuc-nguoi-tai-dinh-cu-20261226110206485.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-26T04:57:10+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Theo dự thảo, mức tối đa 40% tổng diện tích sàn nhà ở xã hội áp dụng với dự án trên quỹ đất có nguồn gốc do Nhà nước quản lý, để bán, cho thuê mua cho cán bộ, công chức, viên chức và người được bố trí tái định cư.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-89450c1b725f43ab49b1",
       "title": "Tăng tốc sửa chữa cao tốc Biên Hòa - Vũng Tàu trước ngày khai thác đồng bộ",
