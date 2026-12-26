@@ -1,9 +1,39 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261226T125132Z",
-  "generated_at": "2026-12-26T12:51:32.345263+00:00",
-  "record_count": 3678,
+  "build_id": "market-news-rss-20261226T145133Z",
+  "generated_at": "2026-12-26T14:51:33.534151+00:00",
+  "record_count": 3679,
   "data": [
+    {
+      "id": "article-market-rss-4d81aa6ae51d6bde0307",
+      "title": "TPHCM sắp có bảng giá nhà xây dựng mới, tính lệ phí, bồi thường ra sao?",
+      "url": "https://dantri.com.vn/bat-dong-san/tphcm-sap-co-bang-gia-nha-xay-dung-moi-tinh-le-phi-boi-thuong-ra-sao-20261226203442921.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "legal"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-26T13:39:06+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "pricing"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - TPHCM lấy ý kiến dự thảo bảng giá nhà, công trình xây dựng mới đến hết 1/1/2027. Bảng giá áp dụng thống nhất sau sáp nhập, làm căn cứ tính lệ phí trước bạ, bồi thường khi thu hồi đất.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-5b450c48b0760025d769",
       "title": "Lâm Đồng tìm nhà đầu tư 8 dự án hơn 1.700 ha ở Bắc Phan Thiết",
