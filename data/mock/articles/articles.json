@@ -1,9 +1,92 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261226T085132Z",
-  "generated_at": "2026-12-26T08:51:32.348565+00:00",
-  "record_count": 3672,
+  "build_id": "market-news-rss-20261226T105133Z",
+  "generated_at": "2026-12-26T10:51:33.896387+00:00",
+  "record_count": 3675,
   "data": [
+    {
+      "id": "article-market-rss-48621a015182d21aa250",
+      "title": "Người dân cần lưu ý 6 trường hợp được bồi thường bằng đất",
+      "url": "https://thanhnien.vn/nguoi-dan-can-luu-y-6-truong-hop-duoc-boi-thuong-bang-dat-18526122616333583.htm",
+      "category": "market",
+      "module_ids": [
+        "legal"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-26T10:43:00+00:00",
+      "source_id": "thanhnien-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "Luật Đất đai (sửa đổi) quy định 6 trường hợp được bồi thường bằng đất khi Nhà nước khi thu hồi đất vì mục đích quốc phòng, an ninh hoặc phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-38f04ee64eb81892484d",
+      "title": "Masterise Group ra mắt Sky Tower B",
+      "url": "https://dantri.com.vn/bat-dong-san/masterise-group-ra-mat-sky-tower-b-20261226155225048.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-26T09:30:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [
+        "masterise"
+      ],
+      "tags": [
+        "supply"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Tại Wonder City, Hà Nội, Masterise Group giới thiệu Sky Tower B - mảnh ghép cuối cùng của dự án Masteri Sky Quarter. Vươn cao 22 tầng với số lượng hữu hạn, Sky Tower B hoàn thiện dấu ấn “Tâm điểm trải nghiệm sống quốc tế” tại phía Tây Thủ đô.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-8389054f8642c35bebeb",
+      "title": "Thủ tướng yêu cầu giảm chi phí logistics, tăng tốc giải ngân đầu tư công",
+      "url": "https://vnexpress.net/thu-tuong-yeu-cau-giam-chi-phi-logistics-tang-toc-giai-ngan-dau-tu-cong-5160499.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-26T09:07:33+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Thủ tướng Lê Minh Hưng yêu cầu một trong các nhiệm vụ của Bộ Xây dựng trong năm 2027 là phải giảm chi phí logistics để tăng sức cạnh tranh cho nền kinh tế.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-6ab198fbe536e090f2cb",
       "title": "\"Giai đoạn 2 sân bay Long Thành, ACV không nhất thiết làm chủ đầu tư\"",
