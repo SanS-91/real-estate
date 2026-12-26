@@ -1,9 +1,63 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261226T061525Z",
-  "generated_at": "2026-12-26T06:15:25.807221+00:00",
-  "record_count": 3665,
+  "build_id": "market-news-rss-20261226T064758Z",
+  "generated_at": "2026-12-26T06:47:58.494399+00:00",
+  "record_count": 3667,
   "data": [
+    {
+      "id": "article-market-rss-36fb368bd5f1d4c6dd18",
+      "title": "Hướng dẫn lưu thông trên cầu cạn Vành đai 3 TPHCM từ 28/12",
+      "url": "https://dantri.com.vn/dt360/huong-dan-luu-thong-tren-cau-can-vanh-dai-3-tphcm-tu-2812-20261226102741775.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-26T06:04:33+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Do các lối lên xuống giữa tuyến chưa hoàn thiện, tài xế đã lên cầu cạn Vành đai 3 TPHCM chỉ có lựa chọn đi đến cuối tuyến với chiều dài 17km.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-a6e006a17d453e4c08b2",
+      "title": "An Giang có thêm hơn 1.000 căn nhà ở xã hội",
+      "url": "https://vnexpress.net/an-giang-co-them-hon-1-000-can-nha-o-xa-hoi-5147009.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-26T06:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "supply"
+      ],
+      "importance": 2,
+      "summary": "Với quy mô 1.027 sản phẩm, dự án Diamond Home góp phần bổ sung nguồn cung nhà ở xã hội tại phường Long Xuyên, mở rộng cơ hội an cư cho người lao động.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-c914a98fbd0a4a4d3cd5",
       "title": "Từ đầu năm 2027, ô tô kết nối thẳng Cần Giờ: Bất động sản đón lực đẩy mới",

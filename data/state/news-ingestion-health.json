@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-26T06:15:25.807221+00:00",
+  "checked_at": "2026-12-26T06:47:58.494399+00:00",
   "feeds_configured": 16,
   "feeds_fetched": 16,
   "accepted_new": 2,
   "production_written": true,
-  "article_total": 3665,
+  "article_total": 3667,
   "published_by_module": {
-    "market": 2,
+    "market": 1,
     "legal": 0,
     "infrastructure": 1,
     "macro": 0
   },
   "recent_by_module_7d": {
-    "market": 174,
+    "market": 173,
     "legal": 34,
     "infrastructure": 97,
     "macro": 45
@@ -21,13 +21,13 @@
   "recent_by_module_30d": {
     "market": 781,
     "legal": 145,
-    "infrastructure": 424,
+    "infrastructure": 425,
     "macro": 222
   },
   "latest_published_by_module": {
-    "market": "2026-12-26T05:16:12+00:00",
+    "market": "2026-12-26T06:00:00+00:00",
     "legal": "2026-12-26T02:41:39+00:00",
-    "infrastructure": "2026-12-26T05:16:12+00:00",
+    "infrastructure": "2026-12-26T06:04:33+00:00",
     "macro": "2026-12-26T02:45:33+00:00"
   },
   "feed_status": [
@@ -35,9 +35,9 @@
       "source_id": "vnexpress-real-estate",
       "status": "parsed",
       "feed_items": 50,
-      "new": 0,
-      "skipped": 50,
-      "duplicates": 50,
+      "new": 1,
+      "skipped": 49,
+      "duplicates": 49,
       "filtered": 0
     },
     {
@@ -53,9 +53,9 @@
       "source_id": "dantri-real-estate",
       "status": "parsed",
       "feed_items": 50,
-      "new": 2,
-      "skipped": 48,
-      "duplicates": 48,
+      "new": 0,
+      "skipped": 50,
+      "duplicates": 50,
       "filtered": 0
     },
     {
@@ -125,10 +125,10 @@
       "source_id": "dantri-current-affairs",
       "status": "parsed",
       "feed_items": 50,
-      "new": 0,
-      "skipped": 50,
+      "new": 1,
+      "skipped": 49,
       "duplicates": 14,
-      "filtered": 36
+      "filtered": 35
     },
     {
       "source_id": "dantri-legal",
