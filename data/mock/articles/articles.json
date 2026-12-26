@@ -1,9 +1,93 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261226T105133Z",
-  "generated_at": "2026-12-26T10:51:33.896387+00:00",
-  "record_count": 3675,
+  "build_id": "market-news-rss-20261226T125132Z",
+  "generated_at": "2026-12-26T12:51:32.345263+00:00",
+  "record_count": 3678,
   "data": [
+    {
+      "id": "article-market-rss-5b450c48b0760025d769",
+      "title": "Lâm Đồng tìm nhà đầu tư 8 dự án hơn 1.700 ha ở Bắc Phan Thiết",
+      "url": "https://vnexpress.net/lam-dong-tim-nha-dau-tu-8-du-an-hon-1-700-ha-o-bac-phan-thiet-5160513.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-26T12:07:44+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Lâm Đồng xúc tiến đầu tư 8 dự án rộng hơn 1.700 ha tại phường Hàm Thắng, trong đó có 3 khu đô thị quy mô lớn ở phía Bắc Phan Thiết.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-c7e7a47b2d9fb2d81f8c",
+      "title": "Ra mắt khu căn hộ thương mại The Park Avenue",
+      "url": "https://vnexpress.net/ra-mat-khu-can-ho-thuong-mai-the-park-avenue-5160555.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-26T12:02:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "supply"
+      ],
+      "importance": 2,
+      "summary": "The Park Avenue có quy mô gần 9.000 m2, gồm hai tòa tháp cao 32 tầng, tích hợp không gian nhà ở, thương mại, dịch vụ và văn phòng tại khu vực trung tâm TP HCM.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-8ec5b97bf02c919348bf",
+      "title": "Aqua City thu hút hàng nghìn khách dịp Giáng sinh",
+      "url": "https://vnexpress.net/aqua-city-thu-hut-hang-nghin-khach-dip-giang-sinh-5160552.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-26T11:02:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "hcmc",
+        "dong-nai"
+      ],
+      "project_ids": [
+        "aqua-city"
+      ],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Aqua City thu hút người dân Đồng Nai và TP HCM đến trải nghiệm các hoạt động vui chơi ngoài trời, biểu diễn âm nhạc và ngắm pháo hoa bên sông tối 25/12.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-48621a015182d21aa250",
       "title": "Người dân cần lưu ý 6 trường hợp được bồi thường bằng đất",
