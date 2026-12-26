@@ -1,9 +1,115 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261226T005145Z",
-  "generated_at": "2026-12-26T00:51:45.825838+00:00",
-  "record_count": 3650,
+  "build_id": "market-news-rss-20261226T025147Z",
+  "generated_at": "2026-12-26T02:51:47.861940+00:00",
+  "record_count": 3655,
   "data": [
+    {
+      "id": "article-market-rss-f55d3da46243b4bd46f0",
+      "title": "Giá vàng hôm nay 26.12.2026: Trong nước đứng yên vẫn đắt hơn thế giới 21 triệu đồng",
+      "url": "https://thanhnien.vn/gia-vang-hom-nay-26122026-trong-nuoc-dung-yen-van-dat-hon-the-gioi-21-trieu-dong-185261226073750443.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-26T01:56:00+00:00",
+      "source_id": "thanhnien-banking",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Giá vàng trong nước tiếp tục đứng yên khi thị trường thế giới không thay đổi do nghỉ lễ Giáng sinh.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-4565321360a5bc92ed21",
+      "title": "Không cần chi nhiều tiền, chỉ vài cách đơn giản để sửa nhà đón năm mới",
+      "url": "https://dantri.com.vn/bat-dong-san/khong-can-chi-nhieu-tien-chi-vai-cach-don-gian-de-sua-nha-don-nam-moi-20261225082259876.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-26T01:38:26+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Không cần chi hàng chục, hàng trăm triệu đồng để sửa nhà, nhiều gia đình chọn thay rèm cửa, bọc sofa, sơn tường hoặc thêm cây xanh, đồ trang trí để làm mới không gian sống dịp cuối năm.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-05612eb2f420e384e503",
+      "title": "TPHCM lùi mốc khởi công loạt dự án metro sang 2027",
+      "url": "https://dantri.com.vn/thoi-su/tphcm-lui-moc-khoi-cong-loat-du-an-metro-sang-2027-20261226080226684.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-26T01:14:47+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc",
+        "binh-duong"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Các mốc khởi công loạt dự án metro ở TPHCM được lùi sang năm 2027. Trước đó, 2 tuyến nối Bình Dương cũ và tuyến Metro số 6 được dự kiến khởi công trong tháng 12.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-302624e704ba465162d9",
+      "title": "Sun Group đưa khoáng nóng vào nội khu dự án tại Nha Trang",
+      "url": "https://vnexpress.net/sun-group-dua-khoang-nong-vao-noi-khu-du-an-tai-nha-trang-5160278.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-26T01:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Nguồn khoáng nóng gần 50 độ C cùng hệ thống tiện ích chăm sóc sức khỏe, giải trí tạo nền tảng để Sun Group phát triển mô hình sống kết hợp nghỉ dưỡng tại phân khu thấp tầng Elite Island, Nam Nha Trang.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-a997bf300300b668ea4c",
       "title": "Diện mạo đường Vành đai 2,5 dài gần 20km đang dần khép kín ở Hà Nội",
@@ -269,6 +375,33 @@
       ],
       "importance": 2,
       "summary": "Hơn 1 km quốc lộ 1 qua hai xã Hồng Vân và Thượng Phúc sẽ được rào chắn từ ngày 26/12 để thi công nút giao Olympic, các phương tiện đi theo đường tránh.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-71ef933704e91761ac41",
+      "title": "Ôtô đi thế nào khi 17 km Vành đai 3 TP HCM trên cao thông xe?",
+      "url": "https://vnexpress.net/oto-di-the-nao-khi-17-km-vanh-dai-3-tp-hcm-tren-cao-thong-xe-5160133.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-25T17:00:00+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Từ 9h ngày 28/12, ôtô được chạy 60-80 km/h trên Vành đai 3 trên cao, trừ xe tải có khối lượng chuyên chở trên 1,5 tấn và xe khách trên 16 chỗ.",
       "source_verification": {
         "method": "official-rss",
         "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
