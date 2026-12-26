@@ -1,9 +1,306 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261225T155033Z",
-  "generated_at": "2026-12-25T15:50:33.358296+00:00",
-  "record_count": 3639,
+  "build_id": "market-news-rss-20261226T005145Z",
+  "generated_at": "2026-12-26T00:51:45.825838+00:00",
+  "record_count": 3650,
   "data": [
+    {
+      "id": "article-market-rss-a997bf300300b668ea4c",
+      "title": "Diện mạo đường Vành đai 2,5 dài gần 20km đang dần khép kín ở Hà Nội",
+      "url": "https://dantri.com.vn/thoi-su/dien-mao-duong-vanh-dai-25-dai-gan-20km-dang-dan-khep-kin-o-ha-noi-20261225182718946.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-25T23:30:00+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Với chiều dài gần 20km, rộng 40-50m, đường Vành đai 2,5 (Hà Nội) đang dần thành hình. Nhiều đoạn đã thông xe, các đoạn còn lại tiếp tục được triển khai nhằm khép kín toàn tuyến.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-fd7e3921778c63f427ca",
+      "title": "Mua nhà đất TPHCM cuối năm: Coi chừng bẫy \"ăn theo\" quy hoạch, \"cắt lỗ ảo\"",
+      "url": "https://dantri.com.vn/bat-dong-san/mua-nha-dat-tphcm-cuoi-nam-coi-chung-bay-an-theo-quy-hoach-cat-lo-ao-20261225204515117.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-25T23:00:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "pricing",
+        "sales",
+        "legal",
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Môi giới dùng bản đồ, video metro dựng bằng AI để thổi giá đất vùng ven, rao nhà giảm tiền tỷ để kéo khách rồi lái sang căn khác. Người mua dễ chôn vốn nếu không kiểm tra kỹ quy hoạch và giá giao dịch thực tế.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-af5857a372020a73c375",
+      "title": "Dấu hiệu vi phạm pháp luật trong các dự án xử lý sạt lở, cấp nước ở Phú Thọ",
+      "url": "https://dantri.com.vn/thoi-su/dau-hieu-vi-pham-phap-luat-trong-cac-du-an-xu-ly-sat-lo-cap-nuoc-o-phu-tho-20261225222936465.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-25T23:00:00+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Thanh tra Chính phủ chỉ ra nhiều dấu hiệu vi phạm pháp luật tại dự án xử lý cấp bách sự cố sạt lở bờ, vở sông và cấp nước sinh hoạt ở tỉnh Phú Thọ.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-9efa548f9972fa6e24a3",
+      "title": "Khởi động loạt dự án trọng điểm",
+      "url": "https://thanhnien.vn/khoi-dong-loat-du-an-trong-diem-185261225213315876.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-25T23:00:00+00:00",
+      "source_id": "thanhnien-policy",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Loạt dự án giao thông tại cửa ngõ phía nam, phía đông sắp khởi công; các tuyến metro xuyên tâm và liên vùng đang gấp rút thủ tục \"đốt nóng\" các công trường... TP.HCM đang dồn lực tăng tốc hạ tầng trọng điểm để tạo sức bật tăng trưởng trong năm mới.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/chinh-sach-phat-trien.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-62f6e428d49ba8419748",
+      "title": "Sân bay Long Thành sẵn sàng đến đâu sau khi lỡ hẹn ngày 24/12?",
+      "url": "https://dantri.com.vn/thoi-su/san-bay-long-thanh-san-sang-den-dau-sau-khi-lo-hen-ngay-2412-20261225164354037.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-25T23:00:00+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Mốc khai thác thương mại vào ngày 24/12 đã qua, sân bay Long Thành mới đón thêm một chuyến bay mô phỏng quy trình phục vụ khách quốc tế. Tư vấn Incheon ghi nhận nhiều phần việc cần hoàn thiện tại đây.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-51659a752b836b220a57",
+      "title": "Cuối năm, lãi vay cao vẫn khó tiếp cận vốn",
+      "url": "https://thanhnien.vn/cuoi-nam-lai-vay-cao-van-kho-tiep-can-von-185261225213952844.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-25T23:00:00+00:00",
+      "source_id": "thanhnien-banking",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Những ngày cuối năm, nhu cầu vay vốn cấp bách sẽ khó được giải ngân ngay do hạn mức tín dụng của nhiều nhà băng đã cạn.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-0e1410b093b18d94d073",
+      "title": "Dự án đường trên cao xuyên hai kênh ở TP HCM sau 5 tháng thi công",
+      "url": "https://vnexpress.net/du-an-duong-tren-cao-xuyen-hai-kenh-o-tp-hcm-sau-5-thang-thi-cong-5159749.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-25T23:00:00+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Tuyến cầu - đường Bình Tiên dài 3,66 km với thiết kế chủ yếu trên cao, vượt hai kênh lớn kết nối trung tâm TP HCM với khu Nam và miền Tây đang san lấp mặt bằng, xây trụ cầu... sau 5 tháng thi công.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-aa6b3789be2c31af1691",
+      "title": "Nhà vườn 130 m2 lấy cảm hứng từ lò nung gạch",
+      "url": "https://vnexpress.net/nha-vuon-130-m2-lay-cam-hung-tu-lo-nung-gach-5160237.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-25T17:02:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Ngôi nhà khai thác vật liệu và kỹ thuật xây dựng truyền thống của địa phương, kết hợp các giải pháp thiết kế nhằm duy trì không gian sống thông thoáng, dễ chịu.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-e2c3902ba29e6b0fc03b",
+      "title": "Ôtô đi thế nào khi 17 km Vành đai 3 trên cao thông xe?",
+      "url": "https://vnexpress.net/oto-di-the-nao-khi-17-km-vanh-dai-3-tren-cao-thong-xe-5160133.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-25T17:00:00+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Từ 9h ngày 28/12, ôtô được chạy 60-80 km/h trên Vành đai 3 trên cao, trừ xe tải có khối lượng chuyên chở trên 1,5 tấn và xe khách trên 16 chỗ.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-9fe1c6d6600c7f0559bb",
+      "title": "Rào chắn đoạn quốc lộ 1 một năm để xây nút giao Olympic",
+      "url": "https://vnexpress.net/rao-chan-doan-quoc-lo-1-mot-nam-de-xay-nut-giao-olympic-5160359.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-25T17:00:00+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Hơn 1 km quốc lộ 1 qua hai xã Hồng Vân và Thượng Phúc sẽ được rào chắn từ ngày 26/12 để thi công nút giao Olympic, các phương tiện đi theo đường tránh.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-4134c2c4340d5b749b32",
+      "title": "Có 4 tỷ đồng, nên mua nhà cũ hay chung cư mới?",
+      "url": "https://vnexpress.net/co-4-ty-dong-nen-mua-nha-cu-hay-chung-cu-moi-5159925.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-25T17:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Mua nhà cũ cải tạo chưa chắc tiết kiệm chi phí so với chung cư bởi người mua cần tính đến rủi ro sửa chữa, phát sinh ngân sách cuối năm, theo chuyên gia.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-34b14e795e57626d5aaf",
       "title": "Lâm Đồng chấp thuận dự án thủy điện vốn hơn 800 tỷ đồng",
