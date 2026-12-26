@@ -1,9 +1,228 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261226T025147Z",
-  "generated_at": "2026-12-26T02:51:47.861940+00:00",
-  "record_count": 3655,
+  "build_id": "market-news-rss-20261226T045140Z",
+  "generated_at": "2026-12-26T04:51:40.637037+00:00",
+  "record_count": 3663,
   "data": [
+    {
+      "id": "article-market-rss-89450c1b725f43ab49b1",
+      "title": "Tăng tốc sửa chữa cao tốc Biên Hòa - Vũng Tàu trước ngày khai thác đồng bộ",
+      "url": "https://dantri.com.vn/thoi-su/tang-toc-sua-chua-cao-toc-bien-hoa-vung-tau-truoc-ngay-khai-thac-dong-bo-20261226094801177.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-26T04:12:54+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Các nhà thầu, chủ đầu tư các dự án thành phần đang sửa chữa các hạng mục cuối để đảm bảo an toàn kỹ thuật trước khi thông xe đồng bộ cao tốc Biên Hòa - Vũng Tàu.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-97f8c73c70b65698414d",
+      "title": "TP HCM sẽ phát triển chung cư gắn với metro, TOD, khu công nghiệp",
+      "url": "https://vnexpress.net/tp-hcm-se-phat-trien-chung-cu-gan-voi-metro-tod-khu-cong-nghiep-5160420.html",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-26T04:10:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "TP HCM định hướng phát triển chung cư quanh các ga metro, trung tâm việc làm và khu đô thị mới nhằm giãn dân, giảm áp lực lên lõi trung tâm.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-ae2819ae142c84626263",
+      "title": "Siêu đô thị TPHCM 5 cực: Những khu vực nào còn dư địa phát triển nhà ở?",
+      "url": "https://dantri.com.vn/bat-dong-san/sieu-do-thi-tphcm-5-cuc-nhung-khu-vuc-nao-con-du-dia-phat-trien-nha-o-20261226103703824.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-26T03:58:28+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "supply",
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Dân số TPHCM được dự báo đạt khoảng 27 triệu người vào năm 2050. Khu Đông có lợi thế metro và công nghệ, trong khi khu Tây vẫn thiếu số liệu để xác định nguồn cung nhà ở đang thiếu hay thừa.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-3ed6007a8d529aa12bab",
+      "title": "Năm 2026 thêm gần 400 km cao tốc, khởi công 7 tuyến metro",
+      "url": "https://vnexpress.net/nam-2026-them-gan-400-km-cao-toc-khoi-cong-7-tuyen-metro-5160422.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-26T03:15:12+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Bộ Xây dựng năm 2026 đưa vào khai thác 395 km cao tốc, nâng tổng số lên 3.345 km trên cả nước; các địa phương khởi công 7 tuyến đường sắt đô thị dài khoảng 271 km.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-61f044e7ffdf29b0d75f",
+      "title": "Cao tốc Biên Hòa - Vũng Tàu thông xe toàn tuyến trước 31/12",
+      "url": "https://vnexpress.net/cao-toc-bien-hoa-vung-tau-thong-xe-toan-tuyen-truoc-31-12-5160406.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-26T03:13:27+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Cao tốc gần 54 km nối Biên Hòa với Vũng Tàu dự kiến thông xe chính thức trước Tết Dương lịch 2027, cho các loại ôtô đủ điều kiện chạy tối đa 100 km/h.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-320aa225b025b9ea566e",
+      "title": "Giá vàng SJC đứng yên, vẫn cao hơn thế giới khoảng 21 triệu đồng/lượng",
+      "url": "https://dantri.com.vn/kinh-doanh/gia-vang-sjc-dung-yen-van-cao-hon-the-gioi-khoang-21-trieu-dongluong-20261226091631513.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-26T02:45:33+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Sáng 26/12, giá vàng miếng SJC và vàng nhẫn đồng loạt đi ngang, tiếp tục duy trì chênh lệch mua - bán ở mức 4 triệu đồng/lượng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-cbffe14f50cfd285a8fa",
+      "title": "Thanh tra Chính phủ nêu loạt công trình trái phép ở dự án hơn 6.000 tỷ đồng",
+      "url": "https://dantri.com.vn/thoi-su/thanh-tra-chinh-phu-neu-loat-cong-trinh-trai-phep-o-du-an-hon-6000-ty-dong-20261226092238893.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-26T02:41:39+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Thanh tra Chính phủ phát hiện hàng loạt hạng mục, công trình không có trong quy hoạch chi tiết, không có giấy phép xây dựng do Công ty Cổ phần Hoàn Cầu Nha Trang thực hiện tại dự án 6.145 tỷ đồng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-3e71efc77d52d17db60f",
+      "title": "Nhà cho thuê rộng cửa khi người trẻ ngại mua",
+      "url": "https://vnexpress.net/nha-cho-thue-rong-cua-khi-nguoi-tre-ngai-mua-5160397.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-26T02:40:38+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Hơn một nửa người trẻ ở đô thị chọn thuê nhà thay vì mua, cùng các cơ chế ưu đãi khi luật mới có hiệu lực từ giữa 2027, mở thêm dư địa phát triển cho phân khúc này.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-f55d3da46243b4bd46f0",
       "title": "Giá vàng hôm nay 26.12.2026: Trong nước đứng yên vẫn đắt hơn thế giới 21 triệu đồng",
