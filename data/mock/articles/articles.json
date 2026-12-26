@@ -1,9 +1,34 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261226T145133Z",
-  "generated_at": "2026-12-26T14:51:33.534151+00:00",
-  "record_count": 3679,
+  "build_id": "market-news-rss-20261226T185748Z",
+  "generated_at": "2026-12-26T18:57:48.432735+00:00",
+  "record_count": 3680,
   "data": [
+    {
+      "id": "article-market-rss-c0d10942849acf9fcdcb",
+      "title": "Nhà giữa rừng tự cung cấp điện nhờ 24 tấm pin mặt trời",
+      "url": "https://vnexpress.net/nha-giua-rung-tu-cung-cap-dien-nho-24-tam-pin-mat-troi-5160550.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-26T17:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Ngôi nhà 139 m2 được thiết kế hướng tới lối sống tự chủ về năng lượng, với hệ thống pin mặt trời sản xuất khoảng 38 kWh mỗi ngày.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-4d81aa6ae51d6bde0307",
       "title": "TPHCM sắp có bảng giá nhà xây dựng mới, tính lệ phí, bồi thường ra sao?",
