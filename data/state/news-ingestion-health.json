@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-26T12:51:32.345263+00:00",
+  "checked_at": "2026-12-26T13:28:00.118449+00:00",
   "feeds_configured": 16,
   "feeds_fetched": 16,
-  "accepted_new": 3,
-  "production_written": true,
+  "accepted_new": 0,
+  "production_written": false,
   "article_total": 3678,
   "published_by_module": {
-    "market": 3,
+    "market": 0,
     "legal": 0,
     "infrastructure": 0,
     "macro": 0
   },
   "recent_by_module_7d": {
-    "market": 176,
+    "market": 175,
     "legal": 35,
-    "infrastructure": 97,
-    "macro": 44
+    "infrastructure": 96,
+    "macro": 43
   },
   "recent_by_module_30d": {
     "market": 784,
@@ -35,9 +35,9 @@
       "source_id": "vnexpress-real-estate",
       "status": "parsed",
       "feed_items": 50,
-      "new": 3,
-      "skipped": 47,
-      "duplicates": 47,
+      "new": 0,
+      "skipped": 50,
+      "duplicates": 50,
       "filtered": 0
     },
     {
@@ -127,8 +127,8 @@
       "feed_items": 50,
       "new": 0,
       "skipped": 50,
-      "duplicates": 13,
-      "filtered": 37
+      "duplicates": 12,
+      "filtered": 38
     },
     {
       "source_id": "dantri-legal",
