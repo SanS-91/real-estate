@@ -1,9 +1,92 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261227T060152Z",
-  "generated_at": "2026-12-27T06:01:52.052591+00:00",
-  "record_count": 3693,
+  "build_id": "market-news-rss-20261227T064028Z",
+  "generated_at": "2026-12-27T06:40:28.290554+00:00",
+  "record_count": 3696,
   "data": [
+    {
+      "id": "article-market-rss-021fa25a480dc1ea1a1a",
+      "title": "Metro số 2 TP.HCM xong tường vây ga Phạm Văn Bạch, sắp đưa 'siêu quái' đào hầm xuống thi công",
+      "url": "https://thanhnien.vn/metro-so-2-tphcm-xong-tuong-vay-ga-pham-van-bach-sap-ha-sieu-quai-dao-ham-185261227132609357.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-27T06:32:00+00:00",
+      "source_id": "thanhnien-policy",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Rạng sáng 25.12, Tổng thầu EPC đã hoàn thành đổ bê tông tấm tường vây cuối cùng thuộc phần thân chính ga ngầm Phạm Văn Bạch (ST10) thuộc tuyến metro số 2 TP.HCM (Bến Thành - Tham Lương). Cột mốc này đạt được sau hơn 5 tháng thi công liên tục, tạo tiền đề quan trọng để chuyển sang giai đoạn đào hầm v",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/chinh-sach-phat-trien.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-50b207006939f6144b6e",
+      "title": "TP.HCM 'chốt' hơn 5.100 tỉ mở tuyến đường huyết mạch phía tây bắc lên 10 làn xe",
+      "url": "https://thanhnien.vn/tphcm-chot-hon-5100-ti-mo-tuyen-duong-huyet-mach-phia-tay-bac-len-10-lan-xe-185261227131555607.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-27T06:30:00+00:00",
+      "source_id": "thanhnien-policy",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "UBND TP.HCM vừa ban hành Quyết định số 8645 phê duyệt Dự án thành phần 3: Đầu tư xây dựng cải tạo, nâng cấp quốc lộ 22 (đoạn từ nút giao An Sương đến đường Vành đai 3) theo phương thức đối tác công tư (hợp đồng BOT).",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/chinh-sach-phat-trien.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-a5fcaa8338b9a6c8ddbe",
+      "title": "Loạt ngân hàng nêu kịch bản mới nhất của giá vàng cho năm 2027",
+      "url": "https://dantri.com.vn/kinh-doanh/loat-ngan-hang-neu-kich-ban-moi-nhat-cua-gia-vang-cho-nam-2027-20261227124019338.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-27T06:05:30+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Sau một năm đầy biến động khi mất đi 15% giá trị dưới sức ép lãi suất từ Mỹ, giá vàng bước vào năm 2027 với nhiều kỳ vọng phục hồi. Có nhiều ngân hàng quốc tế dự báo giá vàng vượt 5.000 USD/oucne.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-2d2d4c3f29ebe1c46c70",
       "title": "Cả nước sẽ có thêm 2.643km cao tốc, chuẩn bị loạt dự án đường sắt lớn",
