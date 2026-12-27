@@ -1,9 +1,192 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261227T085144Z",
-  "generated_at": "2026-12-27T08:51:44.709015+00:00",
-  "record_count": 3701,
+  "build_id": "market-news-rss-20261227T105134Z",
+  "generated_at": "2026-12-27T10:51:34.116977+00:00",
+  "record_count": 3708,
   "data": [
+    {
+      "id": "article-market-rss-459ee0383c0edc778032",
+      "title": "Hà Nội giao 1,5 ha đất giáp Vinhomes Riverside để xây nhà thấp tầng",
+      "url": "https://vnexpress.net/ha-noi-giao-1-5-ha-dat-giap-vinhomes-riverside-de-xay-nha-thap-tang-5160698.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-27T10:22:56+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [
+        "vinhomes"
+      ],
+      "tags": [],
+      "importance": 2,
+      "summary": "UBND TP Hà Nội vừa có quyết định giao đất cho Công ty TNHH Việt Thành - Sài Đồng để thực hiện dự án nhà ở thấp tầng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-22cdab9d7e1c328d2af4",
+      "title": "Chứng khoán 2027 có cơ hội phục hồi dù lãi suất còn cao?",
+      "url": "https://dantri.com.vn/kinh-doanh/chung-khoan-2027-co-co-hoi-phuc-hoi-du-lai-suat-con-cao-20261227151721766.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-27T10:18:13+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Năm 2027, chuyên gia của Dragon Capital nhận định thị trường chứng khoán có thể bước vào nhịp hồi phục khi phần lớn tác động từ cú sốc lãi suất đã phản ánh vào giá cổ phiếu.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-c4d96bdfaed4b884cc32",
+      "title": "TP.HCM chính thức khánh thành dự án chống ngập lịch sử sau 10 năm",
+      "url": "https://thanhnien.vn/tphcm-chinh-thuc-khanh-thanh-du-an-chong-ngap-lich-su-sau-10-nam-185261227134032319.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-27T10:03:00+00:00",
+      "source_id": "thanhnien-policy",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Hôm nay (27.12), UBND TP.HCM phối hợp cùng Tập đoàn Trung Nam tổ chức Lễ khánh thành Dự án Giải quyết ngập do triều khu vực TP.HCM có xét đến yếu tố biến đổi khí hậu (giai đoạn 1).",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/chinh-sach-phat-trien.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-487b872b485445d93e9b",
+      "title": "Thấy gì từ việc Ngân hàng Nhà nước liên tục hoán đổi ngoại tệ hàng tỷ USD?",
+      "url": "https://dantri.com.vn/kinh-doanh/thay-gi-tu-viec-ngan-hang-nha-nuoc-lien-tuc-hoan-doi-ngoai-te-hang-ty-usd-20261227143156732.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-27T10:02:45+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Đảo chiều bơm ròng hơn 36.500 tỷ đồng trên kênh thị trường mở (OMO) và rút ngắn kỳ hạn hoán đổi ngoại tệ xuống còn 7 ngày cho thấy Ngân hàng Nhà nước đang tăng cường thanh khoản ngắn hạn cuối năm.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-97886b6d06edb37c3950",
+      "title": "LA Home bàn giao phân khu đầu tiên",
+      "url": "https://vnexpress.net/la-home-ban-giao-phan-khu-dau-tien-5160750.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-27T10:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "LA Home bàn giao nhà tại phân khu LA Sol ngày 26/12 với sáu dòng sản phẩm cùng nhiều hạng mục hạ tầng, cảnh quan và tiện ích của khu đô thị đã hoàn thiện.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-5b4b1a15faa17b016dbc",
+      "title": "Vay mua nhà, chủ bán cắt lỗ 400 triệu nhưng thiệt hại hơn 1 tỷ đồng",
+      "url": "https://dantri.com.vn/bat-dong-san/vay-mua-nha-chu-ban-cat-lo-400-trieu-nhung-thiet-hai-hon-1-ty-dong-20261227122039403.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-27T09:39:32+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Bán căn nhà thấp hơn giá mua ban đầu 400 triệu đồng, nhưng chủ nhà chịu thiệt hại cho khoản đầu tư lên tới hơn 1 tỷ đồng sau 16 tháng nắm giữ.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-adc7114aa38526a940c7",
+      "title": "Diễn biến trái chiều lãi suất gửi tiết kiệm dịp cuối năm",
+      "url": "https://dantri.com.vn/kinh-doanh/dien-bien-trai-chieu-lai-suat-gui-tiet-kiem-dip-cuoi-nam-20261227144845390.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-27T08:44:05+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Thị trường tiền gửi tiết kiệm cuối năm 2026 diễn biến trái chiều. Một số ngân hàng hạ lãi suất niêm yết, ngược lại có ngân hàng cộng thêm lãi tiền gửi trên 9% nhưng sắp hết hạn.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-202838ce57ec2fa6757a",
       "title": "Bộ Xây dựng: Giá chung cư, nhà riêng lẻ giảm đến 20%",
