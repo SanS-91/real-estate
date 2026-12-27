@@ -1,9 +1,60 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261227T133929Z",
-  "generated_at": "2026-12-27T13:39:29.846078+00:00",
-  "record_count": 3715,
+  "build_id": "market-news-rss-20261227T185743Z",
+  "generated_at": "2026-12-27T18:57:43.725414+00:00",
+  "record_count": 3717,
   "data": [
+    {
+      "id": "article-market-rss-77653ce0edc060995739",
+      "title": "Dự án Trump International Hưng Yên dự kiến nộp ngân sách gần 12.000 tỷ đồng",
+      "url": "https://vnexpress.net/du-an-trump-international-hung-yen-du-kien-nop-ngan-sach-gan-12-000-ty-dong-5160800.html",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "legal"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-27T17:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Hưng Yên dự thu gần 12.000 tỷ đồng tiền sử dụng đất từ khu phức hợp thương hiệu Trump trong năm 2027.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-580cb02d2516d7f3279a",
+      "title": "Công ty giám định kim cương PNJ thay lãnh đạo",
+      "url": "https://vnexpress.net/cong-ty-giam-dinh-kim-cuong-pnj-thay-lanh-dao-5160785.html",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-27T15:26:33+00:00",
+      "source_id": "vnexpress-economy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Ông Nguyễn Thanh Liêm làm Chủ tịch Công ty PNJ-Lab thay bà Đặng Thị Lài, chị gái của nguyên giám đốc liên quan đường dây buôn lậu 28.000 viên kim cương.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/kinh-doanh.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-487b700bd1d334f36916",
       "title": "Giá nhà thực toàn cầu đi xuống 16 quý liên tiếp, dự báo gây chú ý",
