@@ -1,9 +1,66 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261227T025145Z",
-  "generated_at": "2026-12-27T02:51:45.448175+00:00",
-  "record_count": 3689,
+  "build_id": "market-news-rss-20261227T045154Z",
+  "generated_at": "2026-12-27T04:51:54.041964+00:00",
+  "record_count": 3691,
   "data": [
+    {
+      "id": "article-market-rss-2d2d4c3f29ebe1c46c70",
+      "title": "Cả nước sẽ có thêm 2.643km cao tốc, chuẩn bị loạt dự án đường sắt lớn",
+      "url": "https://dantri.com.vn/bat-dong-san/ca-nuoc-se-co-them-2643km-cao-toc-chuan-bi-loat-du-an-duong-sat-lon-20261227081206783.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-27T04:44:49+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Cả nước đang đầu tư khoảng 2.643km đường bộ cao tốc, dự kiến hoàn thành trước năm 2030. Trong khi đó, nhiều dự án đường sắt quy mô lớn đang được chuẩn bị, hướng tới triển khai trong năm 2027.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-83182105c18c2dbb03ff",
+      "title": "TP HCM duyệt hơn 5.100 tỷ đồng mở rộng quốc lộ nối Tây Ninh lên 60 m",
+      "url": "https://vnexpress.net/tp-hcm-duyet-hon-5-100-ty-dong-mo-rong-quoc-lo-noi-tay-ninh-len-60-m-5160657.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-27T03:33:44+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Hơn 8 km quốc lộ 22 từ nút giao An Sương tới Vành đai 3 được mở rộng lên 60 m, 10 làn xe, tổng vốn hơn 5.100 tỷ đồng, giúp giảm ùn tắc cửa ngõ tây bắc TP HCM.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-ae38f354ce53edab9a6a",
       "title": "Vì sao tỷ phú Elon Musk nói từng lập OpenAI như một \"dự án phụ\"?",
