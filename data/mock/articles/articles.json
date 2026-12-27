@@ -1,9 +1,123 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261227T064028Z",
-  "generated_at": "2026-12-27T06:40:28.290554+00:00",
-  "record_count": 3696,
+  "build_id": "market-news-rss-20261227T085144Z",
+  "generated_at": "2026-12-27T08:51:44.709015+00:00",
+  "record_count": 3701,
   "data": [
+    {
+      "id": "article-market-rss-202838ce57ec2fa6757a",
+      "title": "Bộ Xây dựng: Giá chung cư, nhà riêng lẻ giảm đến 20%",
+      "url": "https://vnexpress.net/bo-xay-dung-gia-chung-cu-nha-rieng-le-giam-den-20-5160709.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-27T07:59:17+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "supply",
+        "pricing",
+        "sales"
+      ],
+      "importance": 2,
+      "summary": "Thị trường bất động sản 2026 ghi nhận lượng giao dịch và giá bán giảm đến 20% dù nguồn cung tăng trưởng tích cực.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-046f026ef92198a0baeb",
+      "title": "Metro số 2 TPHCM hoàn thành tường vây ga ngầm Phạm Văn Bạch",
+      "url": "https://dantri.com.vn/thoi-su/metro-so-2-tphcm-hoan-thanh-tuong-vay-ga-ngam-pham-van-bach-20261227133121835.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-27T07:37:05+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Dự án Metro Bến Thành - Tham Lương vừa hoàn thành hạng mục tường vây ga ngầm Phạm Văn Bạch sau hơn 5 tháng thi công. Đây là nơi dự kiến đưa máy TBM xuống để khoan đường hầm.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-59a9cc15da1a41530ae4",
+      "title": "TP HCM đề xuất tăng lợi nhuận cho doanh nghiệp làm nhà ở xã hội",
+      "url": "https://vnexpress.net/tp-hcm-de-xuat-tang-loi-nhuan-cho-doanh-nghiep-lam-nha-o-xa-hoi-5160706.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-27T06:48:25+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Thành phố đề xuất nâng lợi nhuận định mức tối đa lên 12% với nhà xã hội để bán và 15% với nhà cho thuê, đồng thời hỗ trợ chi phí hạ tầng để thu hút doanh nghiệp đầu tư.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-4d1574ffe8535e061bf9",
+      "title": "Hoàn thành hơn 500 m tường vây ga ngầm đầu tiên metro Bến Thành - Tham Lương",
+      "url": "https://vnexpress.net/hoan-thanh-hon-500-m-tuong-vay-ga-ngam-dau-tien-metro-ben-thanh-tham-luong-5160713.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-27T06:34:09+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Sau hơn 5 tháng thi công, 86 tấm tường vây thân chính ga ngầm Phạm Văn Bạch đã hoàn thành, với tổng chiều dài khoảng 512 m, dày 1,2 m, sâu tối đa 42 m.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-021fa25a480dc1ea1a1a",
       "title": "Metro số 2 TP.HCM xong tường vây ga Phạm Văn Bạch, sắp đưa 'siêu quái' đào hầm xuống thi công",
@@ -252,6 +366,32 @@
       "id": "article-market-rss-d86d72b4a2912899c4d6",
       "title": "Giá chung cư, đất nền, nhà đất đồng loạt giảm trong năm 2026",
       "url": "https://dantri.com.vn/bat-dong-san/gia-chung-cu-dat-nen-nha-dat-dong-loat-giam-trong-nam-2026-20261227075923688.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-27T01:16:22+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Theo Bộ Xây dựng, giá chung cư năm 2026 giảm khoảng 5-15%, trong khi nhà ở riêng lẻ và đất nền giảm 10-20%. Thị trường vẫn đối mặt khó khăn về thanh khoản, hàng tồn kho và lãi suất.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-2727c39490af573c0ca4",
+      "title": "Diễn biến đáng chú ý trên thị trường bất động sản năm 2026",
+      "url": "https://dantri.com.vn/bat-dong-san/dien-bien-dang-chu-y-tren-thi-truong-bat-dong-san-nam-2026-20261227075923688.htm",
       "category": "market",
       "module_ids": [
         "market",
