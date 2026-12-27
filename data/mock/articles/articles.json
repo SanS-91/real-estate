@@ -1,9 +1,64 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261227T125133Z",
-  "generated_at": "2026-12-27T12:51:33.994626+00:00",
-  "record_count": 3713,
+  "build_id": "market-news-rss-20261227T133929Z",
+  "generated_at": "2026-12-27T13:39:29.846078+00:00",
+  "record_count": 3715,
   "data": [
+    {
+      "id": "article-market-rss-487b700bd1d334f36916",
+      "title": "Giá nhà thực toàn cầu đi xuống 16 quý liên tiếp, dự báo gây chú ý",
+      "url": "https://dantri.com.vn/bat-dong-san/gia-nha-thuc-toan-cau-di-xuong-16-quy-lien-tiep-du-bao-gay-chu-y-20261227180819508.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-27T13:23:28+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "pricing"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Dù giá danh nghĩa nhích thêm 2%, lạm phát và lãi suất cao đã kéo giá nhà thực toàn cầu giảm suốt 16 quý liên tiếp, chuỗi suy giảm dài nhất kể từ năm 2008.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-d6575f8cb0a29ae14c36",
+      "title": "Giá thuê nhà ở xã hội 8,1 triệu đồng/tháng cao hay thấp?",
+      "url": "https://dantri.com.vn/bat-dong-san/gia-thue-nha-o-xa-hoi-81-trieu-dongthang-cao-hay-thap-20261227161412637.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-27T12:55:55+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - TPHCM đề xuất nhiều ưu đãi để phát triển nhà ở xã hội cho thuê, nhưng mức giá hơn 8,1 triệu đồng/tháng cho căn hộ 50m2 khiến không ít người thu nhập trung bình, thấp băn khoăn về khả năng chi trả.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-db77d1a74f826ad51a94",
       "title": "Giá vàng tuần cuối năm 2026: Nín thở chờ tín hiệu Fed và số liệu việc làm",
