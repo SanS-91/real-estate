@@ -1,9 +1,119 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261228T125138Z",
-  "generated_at": "2026-12-28T12:51:38.813760+00:00",
-  "record_count": 3751,
+  "build_id": "market-news-rss-20261228T145140Z",
+  "generated_at": "2026-12-28T14:51:40.481335+00:00",
+  "record_count": 3755,
   "data": [
+    {
+      "id": "article-market-rss-093193a1b3214ff42deb",
+      "title": "Ba Vì xin ý kiến quy hoạch chi tiết dự án Safari gần 300ha",
+      "url": "https://dantri.com.vn/bat-dong-san/ba-vi-xin-y-kien-quy-hoach-chi-tiet-du-an-safari-gan-300ha-20261228195313067.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-28T14:22:41+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - UBND xã Ba Vì (Hà Nội) tổ chức hội nghị báo cáo, xin ý kiến các cơ quan, đơn vị về quy hoạch Công viên Safari Ba Vì. Địa phương cũng triển khai lấy ý kiến cộng đồng dân cư đối với đồ án quy hoạch.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-9b54105d8337474c407a",
+      "title": "Lộ trình quy hoạch sân bay quốc tế ở Ninh Bình",
+      "url": "https://dantri.com.vn/bat-dong-san/lo-trinh-quy-hoach-san-bay-quoc-te-o-ninh-binh-20261228203202406.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-28T14:20:01+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal",
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Sân bay quốc tế Ninh Bình được định hướng đạt công suất 2 triệu hành khách/năm vào năm 2030 và 5 triệu hành khách/năm vào năm 2050.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-63bb327509d957fb9f88",
+      "title": "Chủ đầu tư bác tin doanh nghiệp thi công khi chưa công bố kết quả đấu thầu",
+      "url": "https://dantri.com.vn/thoi-su/chu-dau-tu-bac-tin-doanh-nghiep-thi-cong-khi-chua-cong-bo-ket-qua-dau-thau-20261228200806222.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-28T14:00:40+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Lãnh đạo Trung tâm Văn hóa - Nghệ thuật tỉnh Quảng Ngãi cho rằng, thông tin doanh nghiệp thi công sân khấu chuẩn bị cho chương trình chào năm mới 2027, khi chưa có kết quả đấu thầu là không chính xác.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-0c8b378c635b78f80d78",
+      "title": "Cao tốc Cam Lộ - La Sơn lùi tiến độ đến cuối năm 2027",
+      "url": "https://vnexpress.net/cao-toc-cam-lo-la-son-lui-tien-do-den-cuoi-nam-2027-5161204.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-28T13:45:00+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Dự án mở rộng cao tốc Cam Lộ - La Sơn dài hơn 98 km được điều chỉnh tiến độ, trong đó tuyến chính hoàn thành quý II/2027, hạng mục còn lại cuối năm.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-fec9088703995b34b5d9",
       "title": "Phú Mỹ Hưng bàn giao những biệt thự đầu tiên tại Hồng Hạc City",
