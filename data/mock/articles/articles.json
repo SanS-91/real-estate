@@ -1,9 +1,117 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261228T105146Z",
-  "generated_at": "2026-12-28T10:51:46.427233+00:00",
-  "record_count": 3747,
+  "build_id": "market-news-rss-20261228T125138Z",
+  "generated_at": "2026-12-28T12:51:38.813760+00:00",
+  "record_count": 3751,
   "data": [
+    {
+      "id": "article-market-rss-fec9088703995b34b5d9",
+      "title": "Phú Mỹ Hưng bàn giao những biệt thự đầu tiên tại Hồng Hạc City",
+      "url": "https://vnexpress.net/phu-my-hung-ban-giao-nhung-biet-thu-dau-tien-tai-hong-hac-city-5160277.html",
+      "category": "market",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-28T12:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "supply"
+      ],
+      "importance": 2,
+      "summary": "Phú Mỹ Hưng bắt đầu bàn giao những căn nhà đầu tiên tại phân khu Hồng Phát, thuộc Hồng Hạc City, thành phố Bắc Ninh, sau hơn 1,5 năm ra mắt và khởi công.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-c5588af736754254f50b",
+      "title": "Giá vàng nhẫn, trang sức PNJ giảm xuống dưới 130 triệu đồng/lượng",
+      "url": "https://thanhnien.vn/gia-vang-nhan-trang-suc-pnj-giam-xuong-duoi-130-trieu-dong-luong-185261228182722697.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-28T11:46:00+00:00",
+      "source_id": "thanhnien-banking",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "pricing"
+      ],
+      "importance": 2,
+      "summary": "Công ty CP vàng bạc đá quý Phú Nhuận (PNJ) giảm giá vàng nhẫn với tốc độ nhanh hơn so với các công ty khác trong ngày 28.12, trong đó mua vào có mức mất giá nhanh hơn so với bán ra. Giá vàng trong nước đang giảm xuống mức thấp nhất trong năm.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-69dd798c4d0460f12db7",
+      "title": "Thêm 53 căn hộ tại Phú Mỹ Hưng, Thủ Thiêm bán cho người nước ngoài",
+      "url": "https://dantri.com.vn/bat-dong-san/them-53-can-ho-tai-phu-my-hung-thu-thiem-ban-cho-nguoi-nuoc-ngoai-20261228180911641.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-28T11:25:30+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Sở Xây dựng TPHCM vừa công bố thêm 53 căn hộ tại 3 dự án đã ký hợp đồng với người nước ngoài, trong đó Thủ Thiêm chiếm 34 căn, Phú Mỹ Hưng chiếm 19 căn.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-40060619ba4c423fcb39",
+      "title": "Hai giải pháp tài chính cho người mua căn hộ Monrei Saigon",
+      "url": "https://vnexpress.net/hai-giai-phap-tai-chinh-cho-nguoi-mua-can-ho-monrei-saigon-5161186.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-28T11:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Mitsubishi Corporation triển khai hai giải pháp tài chính cho khách mua căn hộ Monrei Saigon, tạo điều kiện để nhiều gia đình Việt tiếp cận phong cách sống kiểu Nhật tại Đông Bắc TP HCM.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-a4f889f33c689bd05811",
       "title": "Mitsubishi Corporation đồng hành cùng người Việt mua nhà không lo lãi suất đến năm 2031",
