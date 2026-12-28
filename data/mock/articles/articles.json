@@ -1,9 +1,147 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261227T185743Z",
-  "generated_at": "2026-12-27T18:57:43.725414+00:00",
-  "record_count": 3717,
+  "build_id": "market-news-rss-20261228T005141Z",
+  "generated_at": "2026-12-28T00:51:41.159717+00:00",
+  "record_count": 3722,
   "data": [
+    {
+      "id": "article-market-rss-3935bb1e2a34d65720a2",
+      "title": "Hơn 15 năm từ quy hoạch đến ngày thông xe 17km Vành đai 3 TPHCM",
+      "url": "https://dantri.com.vn/thoi-su/hon-15-nam-tu-quy-hoach-den-ngay-thong-xe-17km-vanh-dai-3-tphcm-20261227202430433.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-27T23:09:00+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - 17km Vành đai 3 TPHCM sẽ được đưa vào khai thác ngày 28/12. Ban tổ chức dự kiến dành buổi sáng để tổ chức lễ thông xe và mở cửa cho người dân lưu thông từ đầu giờ chiều.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-5b07f21a7ce8614e7fbe",
+      "title": "Mở khóa nút giao Rừng Sác, khơi thông đột phá Cần Giờ",
+      "url": "https://thanhnien.vn/mo-khoa-nut-giao-rung-sac-khoi-thong-dot-pha-can-gio-185261227212223009.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-27T23:00:00+00:00",
+      "source_id": "thanhnien-policy",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Việc thông xe sớm 2 nhánh nút giao kết nối cao tốc Bến Lức - Long Thành với đường Rừng Sác sẽ tạo trục hạ tầng chiến lược cho hàng loạt siêu dự án đột phá vùng biển phía nam TP.HCM.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/chinh-sach-phat-trien.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-5932cce03aeecf307e55",
+      "title": "Nhịp điều chỉnh bất động sản lần này khác gì trước?",
+      "url": "https://vnexpress.net/nhip-dieu-chinh-bat-dong-san-lan-nay-khac-gi-truoc-5159691.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-27T23:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "supply",
+        "pricing",
+        "sales"
+      ],
+      "importance": 2,
+      "summary": "Giá nhà giảm nhưng giao dịch vẫn trầm lắng khi nguồn cung không thiếu, tạo nhịp điều chỉnh khác chu kỳ trước.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-32635747c05890f85bb1",
+      "title": "Căn hộ 80 m2 được 'làm mềm' bằng những đường cong",
+      "url": "https://vnexpress.net/can-ho-80-m2-duoc-lam-mem-bang-nhung-duong-cong-5160770.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-27T22:51:36+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Mong muốn không gian sống thông thoáng nhưng vẫn đủ hai phòng ngủ, gia chủ chọn thiết kế mở, kết hợp bo cong các vách ngăn và đồ nội thất.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-3469e949ecfd0bdca746",
+      "title": "Thị trường nhà ở Mỹ năm sau dự báo tệ hơn 2026",
+      "url": "https://vnexpress.net/thi-truong-nha-o-my-nam-sau-du-bao-te-hon-2026-5160727.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-27T22:38:43+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Các nhà kinh tế và chuyên gia bất động sản dự báo thị trường nhà ở không phục hồi mạnh vào 2027, thậm chí có thể tệ hơn năm nay.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-77653ce0edc060995739",
       "title": "Dự án Trump International Hưng Yên dự kiến nộp ngân sách gần 12.000 tỷ đồng",
