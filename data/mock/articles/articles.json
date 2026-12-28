@@ -1,9 +1,66 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261228T145140Z",
-  "generated_at": "2026-12-28T14:51:40.481335+00:00",
-  "record_count": 3755,
+  "build_id": "market-news-rss-20261228T191509Z",
+  "generated_at": "2026-12-28T19:15:09.002337+00:00",
+  "record_count": 3758,
   "data": [
+    {
+      "id": "article-market-rss-400d5d7490849e669581",
+      "title": "Giá vàng thế giới lao dốc sau tin Mỹ tập kích Cuba",
+      "url": "https://vnexpress.net/gia-vang-the-gioi-lao-doc-sau-tin-my-tap-kich-cuba-5161237.html",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-28T16:30:18+00:00",
+      "source_id": "vnexpress-economy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "sales"
+      ],
+      "importance": 2,
+      "summary": "Giá vàng giao ngay giảm hơn 40 USD mỗi ounce trong phiên giao dịch đầu ngày 28/12 tại Mỹ, sau thông báo tập kích Cuba của ông Trump.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/kinh-doanh.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-a6cb402073028700ca27",
+      "title": "Dự án đường Vành đai 4 đang gặp khó khăn gì?",
+      "url": "https://dantri.com.vn/thoi-su/du-an-duong-vanh-dai-4-dang-gap-kho-khan-gi-20261228210508108.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-28T14:46:34+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Dự án đường Vành đai 4 TPHCM đang gặp khó khăn trong công tác giải phóng mặt bằng, Phó chủ tịch UBND TPHCM Hoàng Nguyên Dinh chỉ đạo tháo gỡ khó khăn, đẩy nhanh tiến độ.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-093193a1b3214ff42deb",
       "title": "Ba Vì xin ý kiến quy hoạch chi tiết dự án Safari gần 300ha",
@@ -84,6 +141,33 @@
         "method": "official-rss",
         "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
         "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-660a47b7f3550458a011",
+      "title": "Lùi mốc hoàn thành cao tốc Cam Lộ - La Sơn đến cuối năm 2027",
+      "url": "https://vnexpress.net/lui-moc-hoan-thanh-cao-toc-cam-lo-la-son-den-cuoi-nam-2027-5161204.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-28T13:45:00+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Dự án mở rộng cao tốc Cam Lộ - La Sơn dài hơn 98 km được điều chỉnh tiến độ, trong đó tuyến chính hoàn thành quý II/2027, hạng mục còn lại cuối năm.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
         "publication_date_from_feed": true
       }
     },
