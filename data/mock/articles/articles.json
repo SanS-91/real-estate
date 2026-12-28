@@ -1,9 +1,244 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261228T005141Z",
-  "generated_at": "2026-12-28T00:51:41.159717+00:00",
-  "record_count": 3722,
+  "build_id": "market-news-rss-20261228T025146Z",
+  "generated_at": "2026-12-28T02:51:46.288014+00:00",
+  "record_count": 3731,
   "data": [
+    {
+      "id": "article-market-rss-2f7ea6f8166b647a82b5",
+      "title": "Giá vàng thế giới, trong nước đồng loạt đi xuống",
+      "url": "https://dantri.com.vn/kinh-doanh/gia-vang-the-gioi-trong-nuoc-dong-loat-di-xuong-20261228091409517.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-28T02:30:13+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Mở cửa trở lại sau kỳ nghỉ lễ Giáng sinh, giá vàng trong nước và thế giới đồng loạt điều chỉnh giảm, tiếp nối chuỗi giảm tuần thứ ba liên tiếp của kim loại quý này.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-932566feeb10724a376c",
+      "title": "17 km đầu tiên của Vành đai 3 TP.HCM chính thức thông xe",
+      "url": "https://thanhnien.vn/17-km-dau-tien-cua-vanh-dai-3-tphcm-chinh-thuc-thong-xe-185261228091410382.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-28T02:17:00+00:00",
+      "source_id": "thanhnien-policy",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Sáng nay (28.12), Ban Quản lý dự án đầu tư xây dựng các công trình giao thông TP.HCM tổ chức lễ thông xe đoạn tuyến chính cao tốc Vành đai 3 TP.HCM (đoạn từ nút giao cao tốc TP.HCM - Long Thành - Dầu Giây đến nút giao Tân Vạn).",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/chinh-sach-phat-trien.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-0e01e48349269c2bf95a",
+      "title": "Hé lộ cách PV GAS cùng loạt đại gia nhập cuộc hydrogen sạch tại Việt Nam",
+      "url": "https://dantri.com.vn/kinh-doanh/he-lo-cach-pv-gas-cung-loat-dai-gia-nhap-cuoc-hydrogen-sach-tai-viet-nam-20261228085238408.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-28T02:03:54+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "pricing"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Nhiều doanh nghiệp lớn như PV GAS, LILAMA 10, VIMC hay cụm điện Nhơn Trạch 3&4 đang chuẩn bị từ đường ống, thiết bị cơ khí đến thép và vận tải cho thị trường hydrogen sạch.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-6e83d34b06d2ae24048e",
+      "title": "Giá vàng hôm nay 28.12.2026: Giảm về mức thấp nhất trong năm",
+      "url": "https://thanhnien.vn/gia-vang-hom-nay-28122026-giam-ve-muc-thap-nhat-trong-nam-18526122808522943.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-28T02:03:00+00:00",
+      "source_id": "thanhnien-banking",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Giá vàng tiếp tục giảm đầu tuần, về mức thấp trong năm. Chênh lệch giữa giá mua và bán vàng miếng SJC rút ngắn từ 1,5 - 4 triệu đồng/lượng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-2a784b53faca22f6baf7",
+      "title": "Không cần lau dọn mọi ngóc ngách, 6 vị trí này quyết định độ sạch của nhà",
+      "url": "https://dantri.com.vn/bat-dong-san/khong-can-lau-don-moi-ngoc-ngach-6-vi-tri-nay-quyet-dinh-do-sach-cua-nha-20261228083121625.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-28T01:44:01+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Thay vì tốn cả ngày tổng vệ sinh mệt nhoài, bạn chỉ cần tập trung làm sạch 6 khu vực dễ lộ bụi bẩn nhất để ngôi nhà lập tức sáng sủa, gọn gàng và an toàn cho sức khỏe.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-6422f612cf33aa240cbb",
+      "title": "Người dân lưu ý những trường hợp sẽ bị Nhà nước thu hồi lại đất",
+      "url": "https://thanhnien.vn/nguoi-dan-luu-y-nhung-truong-hop-se-bi-nha-nuoc-thu-hoi-lai-dat-185261228074709196.htm",
+      "category": "market",
+      "module_ids": [
+        "legal"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-28T01:35:00+00:00",
+      "source_id": "thanhnien-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "Luật Đất đai (sửa đổi) quy định nhiều trường hợp Nhà nước sẽ thu hồi lại đất, trong đó có trường hợp người sử dụng đất nông nghiệp bỏ hoang 24 tháng, đã bị xử phạt mà vẫn không đưa đất vào sử dụng đúng hạn.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-c20c6f3a33d94bb8ad70",
+      "title": "HoREA: Hơn 70.000 căn chung cư tồn kho",
+      "url": "https://vnexpress.net/horea-hon-70-000-can-chung-cu-ton-kho-5160805.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-28T01:32:53+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Tính đến cuối tháng 11, lượng tồn kho chung cư vượt 70.600 căn, tăng hơn 300% so với cùng kỳ, tập trung ở Hưng Yên, Hà Nội, Đà Nẵng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-eb8fde49e3a55fc3199a",
+      "title": "Khu nhà phố mang cảm hứng Nam Bộ giữa đô thị biển Phú Quốc",
+      "url": "https://vnexpress.net/khu-nha-pho-mang-cam-hung-nam-bo-giua-do-thi-bien-phu-quoc-5159646.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-28T01:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Với 634 nhà phố sở hữu lâu dài, Căn Nhà Mơ Ước nằm giữa lòng Meyhomes Capital Phú Quốc, tái hiện cảm hứng Nam bộ qua sân hiên, mái dốc, hướng đến nhu cầu vừa ở, vừa kinh doanh.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-8f558a9eacfe89b40d5d",
+      "title": "Capital Square: Giá trị sở hữu giữa tâm điểm giao thương Đà Nẵng",
+      "url": "https://dantri.com.vn/bat-dong-san/capital-square-gia-tri-so-huu-giua-tam-diem-giao-thuong-da-nang-20261226155919800.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-28T01:00:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Đà Nẵng mở rộng kết nối hàng không quốc tế, tạo thêm động lực cho du lịch và bất động sản cao cấp. Bên bờ Đông sông Hàn, Capital Square được quan tâm nhờ vị trí đắc địa, tiện ích đồng bộ và không gian sống hướng đến giá trị dài lâu.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-3935bb1e2a34d65720a2",
       "title": "Hơn 15 năm từ quy hoạch đến ngày thông xe 17km Vành đai 3 TPHCM",
