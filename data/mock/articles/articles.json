@@ -1,9 +1,36 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261229T072547Z",
-  "generated_at": "2026-12-29T07:25:47.502488+00:00",
-  "record_count": 3783,
+  "build_id": "market-news-rss-20261229T085133Z",
+  "generated_at": "2026-12-29T08:51:33.587900+00:00",
+  "record_count": 3784,
   "data": [
+    {
+      "id": "article-market-rss-729c34ecb09bc57a48cd",
+      "title": "TP HCM cho phép kiểm đếm đất trước khi ra thông báo thu hồi",
+      "url": "https://vnexpress.net/tp-hcm-cho-phep-kiem-dem-dat-truoc-khi-ra-thong-bao-thu-hoi-5161353.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-29T07:37:47+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "TP HCM cho phép khảo sát, đo đạc, kiểm đếm và xác định nguồn gốc đất trước khi thông báo thu hồi với một số dự án được thành phố phê duyệt.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-fc860e51b19aa044c7ca",
       "title": "17km Vành đai 3 TPHCM dần xuất hiện trên loạt bản đồ cho tài xế",
