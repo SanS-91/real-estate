@@ -1,9 +1,36 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261229T065144Z",
-  "generated_at": "2026-12-29T06:51:44.931841+00:00",
-  "record_count": 3782,
+  "build_id": "market-news-rss-20261229T072547Z",
+  "generated_at": "2026-12-29T07:25:47.502488+00:00",
+  "record_count": 3783,
   "data": [
+    {
+      "id": "article-market-rss-fc860e51b19aa044c7ca",
+      "title": "17km Vành đai 3 TPHCM dần xuất hiện trên loạt bản đồ cho tài xế",
+      "url": "https://dantri.com.vn/thoi-su/17km-vanh-dai-3-tphcm-dan-xuat-hien-tren-loat-ban-do-cho-tai-xe-20261229130917664.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-29T06:33:51+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Một ngày sau khi 17km Vành đai 3 TPHCM thông xe, Waze và Vietmap đã chỉ đường cho ô tô qua tuyến mới. Google Maps vẫn dẫn tài xế đi lối khác.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-e8fde977bf6fdbb5f6c5",
       "title": "Đề xuất giá thuê nhà ở xã hội không quá 25-30% thu nhập hộ gia đình",
