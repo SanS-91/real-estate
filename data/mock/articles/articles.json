@@ -1,9 +1,196 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261228T191509Z",
-  "generated_at": "2026-12-28T19:15:09.002337+00:00",
-  "record_count": 3758,
+  "build_id": "market-news-rss-20261229T005138Z",
+  "generated_at": "2026-12-29T00:51:38.925958+00:00",
+  "record_count": 3765,
   "data": [
+    {
+      "id": "article-market-rss-88d7a10a7227754577c3",
+      "title": "Sau nhịp giảm hơn 30%, giá vàng nhiều cơ hội tăng trưởng trong năm 2027",
+      "url": "https://dantri.com.vn/kinh-doanh/sau-nhip-giam-hon-30-gia-vang-nhieu-co-hoi-tang-truong-trong-nam-2027-20261229060806696.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-28T23:57:27+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Đà giảm sâu từ vùng đỉnh lịch sử cùng tín hiệu Fed sắp cạn dư địa tăng lãi suất đang mở ra kỳ vọng về một chu kỳ bứt phá mới của giá vàng khi bước sang năm 2027.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-b36d6e746b36d6ad19b7",
+      "title": "7 mẹo bài trí nhà cửa giúp cây cảnh xanh tốt mùa đông thiếu nắng",
+      "url": "https://dantri.com.vn/bat-dong-san/7-meo-bai-tri-nha-cua-giup-cay-canh-xanh-tot-mua-dong-thieu-nang-20261228191414559.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-28T23:36:05+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Trời đông âm u dễ khiến cây cảnh trong nhà vàng lá, còi cọc. Chỉ với 7 mẹo bài trí và dọn dẹp nhà cửa đơn giản, không gian sống sẽ giữ trọn sắc xanh tươi tắn.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-6131a80e8d1c3315184b",
+      "title": "Nguồn cung nhà ở quanh Vành đai 3 có thể tăng gấp ba sau 4 năm",
+      "url": "https://vnexpress.net/nguon-cung-nha-o-quanh-vanh-dai-3-co-the-tang-gap-ba-sau-4-nam-5158793.html",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-28T23:28:10+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "supply",
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Quỹ đất lớn và hạ tầng liên vùng thúc đẩy loạt khu đô thị hình thành dọc Vành đai 3, đưa nguồn cung nhà ở tại các cửa ngõ thành phố dự kiến tăng gấp ba vào năm 2030.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-13ccc21a5ffe268df236",
+      "title": "Nhà phố 85 m2 dành phần lớn tầng một làm khoảng trống",
+      "url": "https://vnexpress.net/nha-pho-85-m2-danh-phan-lon-tang-mot-lam-khoang-trong-5161126.html",
+      "category": "market",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-28T23:13:32+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Nằm trên tuyến đường đông xe cộ, ngôi nhà ba tầng được xây lùi vào trong, dành khoảng sân có mái che và hai tầng cây xanh làm vùng đệm với đường phố.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-aa2c57b4e4735cb970c1",
+      "title": "“Thung lũng Silicon” 121 triệu USD ở Đà Nẵng chờ ngày hồi sinh",
+      "url": "https://dantri.com.vn/bat-dong-san/thung-lung-silicon-121-trieu-usd-o-da-nang-cho-ngay-hoi-sinh-20261228153451594.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-28T23:06:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Dự án “thung lũng Silicon” 121 triệu USD ở Đà Nẵng có nhiều hạng mục dang dở, biệt thự chuyên gia bỏ trống. Thành phố vừa bổ sung dự án vào danh mục áp dụng cơ chế đặc thù để tháo gỡ vướng mắc.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-dc93bc585be2eef078a3",
+      "title": "Lo giá thuê nhà ở xã hội tăng",
+      "url": "https://thanhnien.vn/lo-gia-thue-nha-o-xa-hoi-tang-18526122821094548.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-28T23:00:00+00:00",
+      "source_id": "thanhnien-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "TP.HCM đang lấy ý kiến dự thảo Nghị quyết về cơ chế ưu đãi nhà ở xã hội, nhà ở cho thuê để trình HĐND TP trong tháng 1.2027. Trong đó, TP đề xuất nâng lợi nhuận định mức lên 15% đối với cho thuê, 12% đối với phần bán, thuê mua; tăng tỷ lệ diện tích sàn thương mại lên tối đa 30%; thay vì mức lợi nhuậ",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-21f953fed2033860937d",
+      "title": "Metro thành ‘xương sống’ cho giao thông công cộng TP HCM ra sao",
+      "url": "https://vnexpress.net/metro-thanh-xuong-song-cho-giao-thong-cong-cong-tp-hcm-ra-sao-5159655.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-28T22:00:00+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [
+        "hcmc",
+        "binh-duong"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal",
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Từ tuyến metro số 1 Bến Thành - Suối Tiên, quy hoạch tổng thể tầm nhìn 100 năm đặt mục tiêu 18 tuyến dài khoảng 960 km vào năm 2050 - gấp gần 50 lần hiện nay, mở rộng dần từ trung tâm ra Bình Dương cũ, Cần Giờ, Vũng Tàu.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-400d5d7490849e669581",
       "title": "Giá vàng thế giới lao dốc sau tin Mỹ tập kích Cuba",
