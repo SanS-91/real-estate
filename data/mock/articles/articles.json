@@ -1,9 +1,163 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261229T045144Z",
-  "generated_at": "2026-12-29T04:51:44.315968+00:00",
-  "record_count": 3776,
+  "build_id": "market-news-rss-20261229T065144Z",
+  "generated_at": "2026-12-29T06:51:44.931841+00:00",
+  "record_count": 3782,
   "data": [
+    {
+      "id": "article-market-rss-e8fde977bf6fdbb5f6c5",
+      "title": "Đề xuất giá thuê nhà ở xã hội không quá 25-30% thu nhập hộ gia đình",
+      "url": "https://dantri.com.vn/bat-dong-san/de-xuat-gia-thue-nha-o-xa-hoi-khong-qua-25-30-thu-nhap-ho-gia-dinh-20261229122318078.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-29T06:20:30+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Chuyên gia đề xuất mức tham chiếu tổng chi phí nhà ở khoảng 25-30% thu nhập hộ gia đình; ưu đãi về đất, vốn và thuế phải gắn với cam kết giá thuê, chất lượng và thời hạn.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-8ec2a6796109b78e570d",
+      "title": "Không đủ tiền mua suất tái định cư tối thiểu, Nhà nước hỗ trợ thế nào?",
+      "url": "https://dantri.com.vn/bat-dong-san/khong-du-tien-mua-suat-tai-dinh-cu-toi-thieu-nha-nuoc-ho-tro-the-nao-20261229110142260.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-29T05:24:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Trường hợp tiền bồi thường về đất ở thấp hơn giá trị một suất tái định cư tối thiểu, người dân thuộc diện đáp ứng điều kiện luật định được Nhà nước hỗ trợ phần còn thiếu để được suất tái định cư này.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-115be3c87bbddbd2984a",
+      "title": "Giá vàng SJC đi ngang, đắt hơn thế giới 20,6 triệu đồng/lượng",
+      "url": "https://dantri.com.vn/kinh-doanh/gia-vang-sjc-di-ngang-dat-hon-the-gioi-206-trieu-dongluong-20261229115624711.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-29T05:22:30+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Sau nhịp giảm hơn 1 triệu đồng phiên đầu tuần, cả vàng miếng SJC và vàng nhẫn sáng 29/12 đều tạm chững lại, với biên độ chênh lệch mua - bán tiếp tục neo rộng ở mức 4 triệu đồng/lượng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-792f8c09d2604814305f",
+      "title": "Đã bán đất lên thổ cư, chủ cũ hay chủ mới được hoàn tiền sử dụng đất?",
+      "url": "https://dantri.com.vn/bat-dong-san/da-ban-dat-len-tho-cu-chu-cu-hay-chu-moi-duoc-hoan-tien-su-dung-dat-20261229110710858.htm",
+      "category": "market",
+      "module_ids": [
+        "legal"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-29T05:11:08+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Dù đã bán đất sau khi chuyển lên thổ cư, chủ cũ vẫn là người nộp đơn xin tính lại để được hoàn phần tiền sử dụng đất đã nộp thừa trước hạn chót 31/12.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-85fb6b0a74c55715b960",
+      "title": "Đề xuất chuyển khoảng 40 ha rừng ở Măng Đen làm khu đô thị hơn 10.000 tỷ đồng",
+      "url": "https://vnexpress.net/de-xuat-chuyen-khoang-40-ha-rung-o-mang-den-lam-khu-do-thi-hon-10-000-ty-dong-5161322.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-29T05:08:42+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "UBND tỉnh Quảng Ngãi đề xuất chuyển mục đích sử dụng 40,72 ha rừng trồng sản xuất để làm khu đô thị số 4 Măng Đen, tổng vốn 10.228 tỷ đồng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-5b467267919160e7caed",
+      "title": "Sân bay Long Thành giai đoạn 2 cần tầm nhìn quy hoạch và vận hành",
+      "url": "https://dantri.com.vn/kinh-doanh/san-bay-long-thanh-giai-doan-2-can-tam-nhin-quy-hoach-va-van-hanh-20261229110835577.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-29T04:59:35+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal",
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Nếu phương án mở rộng cơ hội đầu tư sân bay Long Thành được xem xét, bài toán không chỉ là tăng cạnh tranh về vốn, chi phí mà còn đặt ra yêu cầu đổi mới quản trị, nâng cao hiệu quả khai thác lâu dài.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-b7712a50bacb55488783",
       "title": "3 lý do thúc đẩy doanh nghiệp chọn văn phòng tại IFC Hanoi",
