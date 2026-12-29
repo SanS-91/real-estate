@@ -1,9 +1,149 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261229T025146Z",
-  "generated_at": "2026-12-29T02:51:46.340610+00:00",
-  "record_count": 3771,
+  "build_id": "market-news-rss-20261229T045144Z",
+  "generated_at": "2026-12-29T04:51:44.315968+00:00",
+  "record_count": 3776,
   "data": [
+    {
+      "id": "article-market-rss-b7712a50bacb55488783",
+      "title": "3 lý do thúc đẩy doanh nghiệp chọn văn phòng tại IFC Hanoi",
+      "url": "https://vnexpress.net/3-ly-do-thuc-day-doanh-nghiep-chon-van-phong-tai-ifc-hanoi-5161342.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-29T04:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Hệ thống tiện ích tích hợp hạ tầng kỹ thuật đồng bộ và vị trí chiến lược ở khu đô thị Tây Hồ Tây tạo lợi thế cho doanh nghiệp khi đặt trụ sở tại văn phòng hạng A IFC Hanoi.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-df8971884a9ae67f56bf",
+      "title": "Quỹ bảo trì chung cư hàng trăm tỷ đồng: Làm sao để tiền không \"bốc hơi\"?",
+      "url": "https://dantri.com.vn/bat-dong-san/quy-bao-tri-chung-cu-hang-tram-ty-dong-lam-sao-de-tien-khong-boc-hoi-20261229085354119.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-29T03:47:55+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Nhiều quỹ bảo trì chung cư lên tới hàng chục, hàng trăm tỷ đồng nhưng vẫn nảy sinh chậm bàn giao, chi sai mục đích. Chuyên gia đề xuất kiểm toán độc lập và siết giám sát để giữ tiền cư dân.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-c91d0a8c8065798b8905",
+      "title": "6 ô tô va chạm liên hoàn trên cao tốc TPHCM - Trung Lương",
+      "url": "https://dantri.com.vn/thoi-su/6-o-to-va-cham-lien-hoan-tren-cao-toc-tphcm-trung-luong-20261229101056770.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-29T03:14:56+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Cú va chạm liên hoàn giữa 6 ô tô trên cao tốc TPHCM - Trung Lương lúc rạng sáng khiến 3 người bị thương, lực lượng CSGT phân luồng giao thông nhiều giờ để xử lý hiện trường.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-cc7dc882be37eaecc2b7",
+      "title": "Vành đai 3 TPHCM đã thông 81km, bị gián đoạn bởi 1 nút giao",
+      "url": "https://dantri.com.vn/thoi-su/vanh-dai-3-tphcm-da-thong-81km-bi-gian-doan-boi-1-nut-giao-20261229090555764.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-29T02:33:12+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc",
+        "dong-nai"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Việc thông xe cao tốc Bến Lức - Long Thành và 17km qua TP Thủ Đức cũ khiến chiều dài Vành đai 3 TPHCM tăng thêm đáng kể. Tuy nhiên, một nút giao xây dở tại TP Đồng Nai đang cản trở sự thông suốt.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-e646c248814e0bcb5112",
+      "title": "6 ôtô tông liên hoàn trên cao tốc TP HCM - Trung Lương, ba người bị thương",
+      "url": "https://vnexpress.net/6-oto-tong-lien-hoan-tren-cao-toc-tp-hcm-trung-luong-ba-nguoi-bi-thuong-5161300.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-29T02:24:23+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Xe container và 5 xe tải va chạm liên hoàn trên cao tốc TP HCM - Trung Lương khiến ba người bị thương, tuyến đường ùn tắc nhiều km.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-a08ac38b8388e479862b",
       "title": "6 ôtô tông liên hoàn trên cao tốc TP HCM - Trung Lương",
