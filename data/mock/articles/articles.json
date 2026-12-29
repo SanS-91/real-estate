@@ -1,9 +1,143 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261229T125138Z",
-  "generated_at": "2026-12-29T12:51:38.036892+00:00",
-  "record_count": 3792,
+  "build_id": "market-news-rss-20261229T145151Z",
+  "generated_at": "2026-12-29T14:51:51.738173+00:00",
+  "record_count": 3797,
   "data": [
+    {
+      "id": "article-market-rss-c977365f9410c78f6941",
+      "title": "Thủ tướng: Mỗi dự án bị chậm tiến độ là có lỗi với sự phát triển",
+      "url": "https://dantri.com.vn/kinh-doanh/thu-tuong-moi-du-an-bi-cham-tien-do-la-co-loi-voi-su-phat-trien-20261229211017076.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-29T14:24:00+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Thủ tướng Lê Minh Hưng yêu cầu sử dụng hiệu quả từng đồng vốn, nâng chất lượng đầu tư công và không để dự án chậm tiến độ cản trở cơ hội phát triển của đất nước.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-5653415539d4a04c9b6a",
+      "title": "Metro số 1 TPHCM miễn vé ngày 1/1/2027, tăng chuyến phục vụ xem pháo hoa",
+      "url": "https://dantri.com.vn/thoi-su/metro-so-1-tphcm-mien-ve-ngay-112027-tang-chuyen-phuc-vu-xem-phao-hoa-20261229201206128.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-29T13:22:33+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Tuyến Metro số 1 sẽ vận hành 271 lượt tàu trong ngày 1/1/2027, có khung 0h30-2h phục vụ người dân đón pháo hoa giao thừa. Hành khách quét căn cước, mã QR hoặc vé giấy để đi tàu miễn phí.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-0b43bef6d127806ce115",
+      "title": "Giá căn hộ vượt 100 triệu đồng/m2, gen Z dần trở thành thế hệ thuê nhà",
+      "url": "https://dantri.com.vn/bat-dong-san/gia-can-ho-vuot-100-trieu-dongm2-gen-z-dan-tro-thanh-the-he-thue-nha-20261229133159988.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-29T13:10:01+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "pricing"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Giá nhà vượt khả năng tích lũy, trong khi nhu cầu sống và làm việc ngày càng linh hoạt khiến gen Z xem thuê nhà là lựa chọn phù hợp trước khi nghĩ đến sở hữu lâu dài.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-b96383561c82ff077bf9",
+      "title": "Hạ tầng hơn 340 tỷ đồng thúc đẩy mở rộng không gian đô thị Vinh",
+      "url": "https://vnexpress.net/ha-tang-hon-340-ty-dong-thuc-day-mo-rong-khong-gian-do-thi-vinh-5161569.html",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-29T13:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Dự án đường Lê Mao kéo dài và tuyến nối đê bao sông Vinh với đường tránh Quốc lộ 1 có tổng vốn đầu tư gần 344 tỷ đồng, mở thêm hướng kết nối và phát triển không gian đô thị Vinh về phía nam.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-348fea077c6e6c064c06",
+      "title": "Tổng Bí thư, Chủ tịch nước: Kiên quyết chấm dứt các dự án kém hiệu quả",
+      "url": "https://dantri.com.vn/thoi-su/tong-bi-thu-chu-tich-nuoc-kien-quyet-cham-dut-cac-du-an-kem-hieu-qua-20261229191219999.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-29T12:19:09+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Lưu ý phân bổ nguồn lực quốc gia phải dựa trên hiệu quả kinh tế - xã hội, Tổng Bí thư, Chủ tịch nước nhấn mạnh kiên quyết cơ cấu lại hoặc chấm dứt các dự án, chương trình kém hiệu quả.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-9ffc997dd63b3df31b03",
       "title": "Xác minh clip xe đầu kéo chèn ép ô tô con trên cao tốc TPHCM - Trung Lương",
