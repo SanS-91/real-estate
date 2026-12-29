@@ -1,9 +1,122 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261229T085133Z",
-  "generated_at": "2026-12-29T08:51:33.587900+00:00",
-  "record_count": 3784,
+  "build_id": "market-news-rss-20261229T105139Z",
+  "generated_at": "2026-12-29T10:51:39.347639+00:00",
+  "record_count": 3789,
   "data": [
+    {
+      "id": "article-market-rss-15570856963c18caa8ac",
+      "title": "Hai ôtô chèn ép nhau trên cao tốc TP HCM - Trung Lương",
+      "url": "https://vnexpress.net/xe-dau-keo-chen-ep-oto-con-cao-toc-tp-hcm-trung-luong-5161550.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-29T10:14:09+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Xe tải và ôtô 5 chỗ liên tục tạt đầu, lấn làn khẩn cấp, chèn ép nhau trên cao tốc TP HCM - Trung Lương, buộc các xe phía sau giảm tốc độ tránh va chạm.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-43ccb26d46e116c9b120",
+      "title": "Đường sắt tuyển nhân lực công nghệ, trả lương từ 15 triệu đồng/tháng",
+      "url": "https://dantri.com.vn/thoi-su/duong-sat-tuyen-nhan-luc-cong-nghe-tra-luong-tu-15-trieu-dongthang-20261229154654776.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-29T09:17:18+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Từ ngày 1/1/2027, Tập đoàn Đường sắt Quốc gia Việt Nam áp dụng cơ chế tuyển dụng đặc thù đối với lao động kỹ thuật, công nghệ, với mức lương thực nhận từ 15 đến 18 triệu đồng/tháng trở lên.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-88ce04364574700ecbe9",
+      "title": "Khởi công Dự án nhà ở cho lực lượng vũ trang Công an nhân dân tại TPHCM",
+      "url": "https://dantri.com.vn/bat-dong-san/khoi-cong-du-an-nha-o-cho-luc-luong-vu-trang-cong-an-nhan-dan-tai-tphcm-20261229160018255.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-29T09:08:21+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Ngày 27/12, Bộ Công an phối hợp với Đại diện Liên danh - Công ty TNHH Kinh doanh Địa ốc Long Trường tổ chức Lễ khởi công Dự án xây dựng nhà ở cho lực lượng vũ trang Công an nhân dân tại đường Gò Nổi, phường Long Trường, TPHCM.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-fabe97f9f087da40bfd1",
+      "title": "Khang Điền dự kiến rót 38.400 tỷ đồng làm nhà ở xã hội tại TP HCM",
+      "url": "https://vnexpress.net/khang-dien-du-kien-rot-38-400-ty-dong-lam-nha-o-xa-hoi-tai-tp-hcm-5161428.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-29T08:53:31+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [
+        "khang-dien"
+      ],
+      "tags": [],
+      "importance": 2,
+      "summary": "Dự án nhà ở xã hội quy mô 93 ha tại xã Bình Lợi được Khang Điền đề xuất đầu tư với tổng số vốn hơn 38.400 tỷ đồng, dự kiến cung cấp khoảng 30.000 căn hộ.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-729c34ecb09bc57a48cd",
       "title": "TP HCM cho phép kiểm đếm đất trước khi ra thông báo thu hồi",
@@ -1772,6 +1885,31 @@
       "id": "article-market-rss-32635747c05890f85bb1",
       "title": "Căn hộ 80 m2 được 'làm mềm' bằng những đường cong",
       "url": "https://vnexpress.net/can-ho-80-m2-duoc-lam-mem-bang-nhung-duong-cong-5160770.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-27T22:51:36+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Mong muốn không gian sống thông thoáng nhưng vẫn đủ hai phòng ngủ, gia chủ chọn thiết kế mở, kết hợp bo cong các vách ngăn và đồ nội thất.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-0a3cd3e9af45326ef789",
+      "title": "Căn hộ 91 m2 được 'làm mềm' bằng những đường cong",
+      "url": "https://vnexpress.net/can-ho-91-m2-duoc-lam-mem-bang-nhung-duong-cong-5160770.html",
       "category": "market",
       "module_ids": [
         "market"
