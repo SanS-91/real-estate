@@ -1,9 +1,144 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261229T005138Z",
-  "generated_at": "2026-12-29T00:51:38.925958+00:00",
-  "record_count": 3765,
+  "build_id": "market-news-rss-20261229T025146Z",
+  "generated_at": "2026-12-29T02:51:46.340610+00:00",
+  "record_count": 3771,
   "data": [
+    {
+      "id": "article-market-rss-a08ac38b8388e479862b",
+      "title": "6 ôtô tông liên hoàn trên cao tốc TP HCM - Trung Lương",
+      "url": "https://vnexpress.net/6-oto-va-cham-lien-hoan-cao-toc-tp-hcm-trung-luong-5161300.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-29T02:24:23+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Xe container và 5 xe tải va chạm liên hoàn trên cao tốc TP HCM - Trung Lương khiến ba người bị thương, tuyến đường ùn tắc nhiều km đến rạng sáng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-84de2beb848456dcb25f",
+      "title": "11 bất động sản của bà Trương Mỹ Lan hạ giá còn gần 155 tỷ đồng",
+      "url": "https://dantri.com.vn/kinh-doanh/11-bat-dong-san-cua-ba-truong-my-lan-ha-gia-con-gan-155-ty-dong-20261228213229594.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-29T02:07:56+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Sau phiên đấu giá không thành, 11 bất động sản của bà Trương Mỹ Lan được Thi hành án dân sự TPHCM giảm giá lần đầu 9%, với mức giảm tổng cộng hơn 15,3 tỷ đồng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-4366d42bb8dd88dbcc1f",
+      "title": "Giá vàng nhích lên trên 3.600 USD/ounce, thị trường chờ biên bản Fed",
+      "url": "https://dantri.com.vn/kinh-doanh/gia-vang-nhich-len-tren-3600-usdounce-thi-truong-cho-bien-ban-fed-20261229083157561.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-29T01:42:36+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Sau phiên giảm hơn 1%, giá vàng thế giới sáng 29/12 tăng nhẹ 0,4% lên trên 3.600 USD/ounce khi đồng USD suy yếu, song nhà đầu tư vẫn thận trọng chờ biên bản họp của Fed.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-c9e6c0a7d4961c66d37b",
+      "title": "Đại công trường nút giao Olympic 4 tầng gần sân vận động lớn nhất thế giới",
+      "url": "https://dantri.com.vn/thoi-su/dai-cong-truong-nut-giao-olympic-4-tang-gan-san-van-dong-lon-nhat-the-gioi-20261228142305655.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-29T01:00:00+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Hàng loạt máy móc, công nhân đang tất bật thi công nút giao Olympic 4 tầng trên quốc lộ 1A (Hà Nội), hướng tới mục tiêu hoàn thành vào tháng 7/2027.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-54f0f9de6fc0b5420a92",
+      "title": "Đầm Vạc - Dấu ấn xanh trong diện mạo đô thị Vĩnh Yên",
+      "url": "https://dantri.com.vn/bat-dong-san/dam-vac-dau-an-xanh-trong-dien-mao-do-thi-vinh-yen-20261228205621559.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-29T01:00:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Đầm Vạc được xem là dấu ấn cảnh quan đặc trưng của Vĩnh Yên. Quá trình đô thị hóa, lợi thế mặt nước và khoảng xanh cũng mở ra dư địa phát triển những không gian an cư ven hồ - nơi tiện nghi hiện đại hài hòa với thiên nhiên.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-88d7a10a7227754577c3",
       "title": "Sau nhịp giảm hơn 30%, giá vàng nhiều cơ hội tăng trưởng trong năm 2027",
@@ -157,6 +292,37 @@
         "method": "official-rss",
         "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
         "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-f9ccd216446bf120faec",
+      "title": "18 tuyến metro TP HCM sẽ đi qua những đâu?",
+      "url": "https://vnexpress.net/18-tuyen-metro-tp-hcm-se-di-qua-nhung-dau-5159655.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-28T22:00:00+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [
+        "hcmc",
+        "binh-duong"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal",
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Từ tuyến metro số 1 Bến Thành - Suối Tiên, quy hoạch tổng thể tầm nhìn 100 năm đặt mục tiêu 18 tuyến dài khoảng 960 km vào năm 2050 - gấp gần 50 lần hiện nay, mở rộng dần từ trung tâm ra Bình Dương cũ, Cần Giờ, Vũng Tàu.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
         "publication_date_from_feed": true
       }
     },
