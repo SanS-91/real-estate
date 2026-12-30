@@ -1,9 +1,90 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261230T105222Z",
-  "generated_at": "2026-12-30T10:52:22.436885+00:00",
-  "record_count": 3830,
+  "build_id": "market-news-rss-20261230T125131Z",
+  "generated_at": "2026-12-30T12:51:31.439543+00:00",
+  "record_count": 3837,
   "data": [
+    {
+      "id": "article-market-rss-85fb34477f647d5aee6d",
+      "title": "Goldman Sachs dự báo bất ngờ về lãi suất năm 2027 của Fed",
+      "url": "https://dantri.com.vn/kinh-doanh/goldman-sachs-du-bao-bat-ngo-ve-lai-suat-nam-2027-cua-fed-20261230181644099.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-30T11:42:09+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Đi ngược kỳ vọng thắt chặt của Fed, Goldman Sachs dự báo lãi suất Mỹ chỉ tăng thêm một lần vào tháng 1 rồi hạ vào tháng 11/2027, tác động trực tiếp tới vàng, trái phiếu và người vay.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-8ffb1cbb8a523dbfa12b",
+      "title": "Kiến nghị kích cầu tiêu dùng bất động sản",
+      "url": "https://thanhnien.vn/kien-nghi-kich-cau-tieu-dung-bat-dong-san-185261230162534497.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-30T10:55:00+00:00",
+      "source_id": "thanhnien-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Hiệp hội Bất động sản TP.HCM (HoREA) vừa có văn bản gửi Thủ tướng Chính phủ và các bộ, ngành liên quan kiến nghị các giải pháp hỗ trợ thị trường, doanh nghiệp và cho người mua nhà. Trong đó đáng chú ý là cho phép doanh nghiệp bảo hiểm sử dụng một phần nguồn vốn kết dư từ bảo hiểm nhân thọ để đầu tư ",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-7e6fbde6d30fb0fa3936",
+      "title": "Nhiều gia đình miền Tây đón lễ hội đáng nhớ tại Nam Long II Central Lake",
+      "url": "https://dantri.com.vn/bat-dong-san/nhieu-gia-dinh-mien-tay-don-le-hoi-dang-nho-tai-nam-long-ii-central-lake-20261230172213261.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-30T10:43:28+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [
+        "nam-long-ii-central-lake"
+      ],
+      "developer_ids": [
+        "nam-long"
+      ],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Chuỗi lễ hội “Nam Long Holiday Glow” tổ chức tại quảng trường hồ trung tâm khu đô thị Nam Long II Central Lake (phường Cái Răng, TP Cần Thơ) đã thu hút nhiều gia đình tại địa phương và du khách các tỉnh miền Tây.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-2dc3d16927b05e0398b0",
       "title": "5 ô tô tông liên hoàn trên quốc lộ ở Đồng Nai",
@@ -61,6 +142,56 @@
       }
     },
     {
+      "id": "article-market-rss-d2e8a652d767ebac0a8d",
+      "title": "Tăng trưởng du lịch tạo cơ hội khai thác lưu trú tại Quy Nhơn",
+      "url": "https://vnexpress.net/tang-truong-du-lich-tao-co-hoi-khai-thac-luu-tru-tai-quy-nhon-5161940.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-30T10:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Sự đa dạng về nguồn khách cùng các hoạt động văn hóa, thể thao, hội nghị diễn ra ở nhiều thời điểm trong năm mở thêm cơ hội khai thác bất động sản nghỉ dưỡng tại Quy Nhơn.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-037786482bb5420cf839",
+      "title": "Lê Phong vào top 200 Sao Vàng Đất Việt",
+      "url": "https://vnexpress.net/le-phong-vao-top-200-sao-vang-dat-viet-5161899.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-30T10:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Lê Phong được vinh danh Top 200 Sao Vàng Đất Việt 2026, ghi nhận dấu ấn phát triển hơn 38 dự án với khoảng 26.000 sản phẩm bất động sản.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
       "id": "article-market-rss-a750fc643033f2be4666",
       "title": "TP HCM được giao vốn đầu tư công kỷ lục",
       "url": "https://vnexpress.net/tp-hcm-duoc-giao-von-dau-tu-cong-ky-luc-5161932.html",
@@ -85,6 +216,35 @@
       "source_verification": {
         "method": "official-rss",
         "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-98580348fb61331aa85c",
+      "title": "Nhà xã hội của Vinhomes tại Hưng Yên đủ điều kiện mở bán",
+      "url": "https://vnexpress.net/nha-xa-hoi-cua-vinhomes-tai-hung-yen-du-dieu-kien-mo-ban-5161718.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-30T09:30:55+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [
+        "vinhomes"
+      ],
+      "tags": [
+        "supply"
+      ],
+      "importance": 2,
+      "summary": "Sở Xây dựng Hưng Yên cho phép Vinhomes kinh doanh loạt nhà ở hình thành trong tương lai tại dự án nhà xã hội Phố Hiến.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
         "publisher_host": "vnexpress.net",
         "publication_date_from_feed": true
       }
@@ -137,6 +297,33 @@
         "method": "official-rss",
         "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
         "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-cb3afd93e3b86dc17ebe",
+      "title": "Văn Phú mở rộng danh mục phát triển bất động sản tại TP HCM",
+      "url": "https://vnexpress.net/van-phu-mo-rong-danh-muc-phat-trien-bat-dong-san-tai-tp-hcm-5161851.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-30T08:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Hai khu đất rộng gần 1,16 ha trên đường Đào Duy Từ và Kỳ Đồng đã có quyết định giao đất, cùng dự án Tân Kiên rộng 9,25 ha nằm trong kế hoạch phát triển của Văn Phú tại TP HCM.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
         "publication_date_from_feed": true
       }
     },
