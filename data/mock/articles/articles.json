@@ -1,9 +1,86 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261230T045141Z",
-  "generated_at": "2026-12-30T04:51:41.021776+00:00",
-  "record_count": 3816,
+  "build_id": "market-news-rss-20261230T065125Z",
+  "generated_at": "2026-12-30T06:51:25.831575+00:00",
+  "record_count": 3819,
   "data": [
+    {
+      "id": "article-market-rss-cfa0be017f67f8974692",
+      "title": "Giá vàng miếng SJC thấp nhất từ đầu năm, người mua đỉnh tạm lỗ gần 64 triệu đồng/lượng",
+      "url": "https://dantri.com.vn/kinh-doanh/gia-vang-mieng-sjc-thap-nhat-tu-dau-nam-nguoi-mua-dinh-tam-lo-gan-64-trieu-dongluong-20261230131202282.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-30T06:24:38+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Sáng 30/12, thị trường vàng trong nước giảm mạnh trên diện rộng, thiết lập vùng giá thấp nhất kể từ đầu năm 2026. Hiện, giá vàng miếng SJC ở mức 128,4-132,4 triệu đồng/lượng (mua vào - bán ra).",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-6d832c9b4f04ced0cd2a",
+      "title": "Hai lần hạ dự báo giá vàng, Goldman Sachs nói gì về kịch bản 2027?",
+      "url": "https://dantri.com.vn/kinh-doanh/hai-lan-ha-du-bao-gia-vang-goldman-sachs-noi-gi-ve-kich-ban-2027-20261230093529838.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-30T05:44:57+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Sau đợt giảm mạnh trong năm 2026, giá vàng được dự báo còn chịu sức ép trong nửa đầu năm 2027. Goldman Sachs cho rằng nhà đầu tư có thể phải chờ đến tháng 11 mới đón được động lực tăng giá từ Fed.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-b210a5bbf7d856e5d4c6",
+      "title": "Kỳ lạ đoạn quốc lộ bị khuyết gần nửa làn: Ngôi mộ đã án ngữ suốt 20 năm",
+      "url": "https://dantri.com.vn/thoi-su/ky-la-doan-quoc-lo-bi-khuyet-gan-nua-lan-ngoi-mo-da-an-ngu-suot-20-nam-20261230112004407.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-30T04:53:34+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Quốc lộ 24C khá hẹp nhưng bị một ngôi mộ án ngữ khiến mặt đường bị khuyết gần nửa làn suốt 20 năm qua. Vị trí này đã gây ra nhiều vụ tai nạn cho người đi đường.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-92635a9d9b820953bb4a",
       "title": "6 ngân hàng niêm yết lãi suất tiết kiệm 8,5%/năm trở lên, đi kèm điều kiện",
