@@ -1,9 +1,67 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261230T125131Z",
-  "generated_at": "2026-12-30T12:51:31.439543+00:00",
-  "record_count": 3837,
+  "build_id": "market-news-rss-20261230T145137Z",
+  "generated_at": "2026-12-30T14:51:37.769316+00:00",
+  "record_count": 3839,
   "data": [
+    {
+      "id": "article-market-rss-c0c65e6c776994bfb9a9",
+      "title": "Nhà xã hội Vinhomes ở Hưng Yên đủ điều kiện bán, có căn chưa đến 600 triệu",
+      "url": "https://dantri.com.vn/bat-dong-san/nha-xa-hoi-vinhomes-o-hung-yen-du-dieu-kien-ban-co-can-chua-den-600-trieu-20261230185603834.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-30T12:46:18+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [
+        "vinhomes"
+      ],
+      "tags": [
+        "pricing"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - 7 tòa chung cư thuộc dự án nhà ở xã hội Phố Hiến của Vinhomes tại Hưng Yên đủ điều kiện kinh doanh nhà ở hình thành trong tương lai. Dự án dự kiến giá bán tạm tính từ hơn 598 triệu đồng/căn.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-7779864c91b595f7acab",
+      "title": "TPHCM ước thu 188.000 tỷ đồng từ đất năm 2026: Những doanh nghiệp nào nộp lớn?",
+      "url": "https://dantri.com.vn/bat-dong-san/tphcm-uoc-thu-188000-ty-dong-tu-dat-nam-2026-nhung-doanh-nghiep-nao-nop-lon-20261230191959377.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-30T12:45:08+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Nguồn thu từ đất của TPHCM năm 2026 ước đạt 188.000 tỷ đồng, gấp gần 2,4 lần năm trước, nhờ nhiều dự án được gỡ vướng pháp lý. Riêng chủ đầu tư hai dự án Lotte và Berjaya đã nộp hơn 33.000 tỷ đồng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-85fb34477f647d5aee6d",
       "title": "Goldman Sachs dự báo bất ngờ về lãi suất năm 2027 của Fed",
