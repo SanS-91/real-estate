@@ -1,9 +1,250 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261230T005145Z",
-  "generated_at": "2026-12-30T00:51:45.937526+00:00",
-  "record_count": 3804,
+  "build_id": "market-news-rss-20261230T025140Z",
+  "generated_at": "2026-12-30T02:51:40.756251+00:00",
+  "record_count": 3813,
   "data": [
+    {
+      "id": "article-market-rss-a8a32ab9be3e5197aab5",
+      "title": "Tra cứu: Nhà bạn gần tuyến metro nào trong quy hoạch TP HCM?",
+      "url": "https://vnexpress.net/tra-cuu-nha-ban-gan-tuyen-metro-nao-trong-quy-hoach-tp-hcm-5161325.html",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-30T02:27:47+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [
+        "hcmc",
+        "binh-duong"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal",
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "TP HCM quy hoạch 18 tuyến metro dài khoảng 960 km vào năm 2050, kết nối trung tâm TP HCM với Bình Dương, Cần Giờ và Vũng Tàu cũ. Độc giả có thể tra cứu tuyến metro gần nơi mình sống trong bản đồ quy hoạch này.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-801290b580c163991ca6",
+      "title": "Cách làm sạch nắp nồi bám dầu mỡ sáng bóng như mới",
+      "url": "https://dantri.com.vn/bat-dong-san/cach-lam-sach-nap-noi-bam-dau-mo-sang-bong-nhu-moi-20261230083811477.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-30T01:59:03+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Chỉ với vài nguyên liệu quen thuộc trong gian bếp, bạn dễ dàng làm sạch nắp nồi bám đầy dầu mỡ và vết ố mờ, giúp không gian nấu nướng thêm gọn gàng, sáng đẹp.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-cdca9e3740209e65e72f",
+      "title": "Giá vàng hôm nay 30.12.2026: Giảm mạnh, xuống mức thấp nhất trong năm",
+      "url": "https://thanhnien.vn/gia-vang-hom-nay-30122026-giam-manh-xuong-muc-thap-nhat-trong-nam-185261230085021955.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-30T01:59:00+00:00",
+      "source_id": "thanhnien-banking",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Giá vàng trong nước giảm mạnh theo đà đi xuống của kim loại quý thế giới. Chỉ qua một đêm, vàng miếng SJC đã giảm hơn 1,4%.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-ac487e8d375d27c53a2e",
+      "title": "Phó Thủ tướng chỉ đạo xử lý đề xuất gia hạn dự án sân bay Long Thành",
+      "url": "https://dantri.com.vn/thoi-su/pho-thu-tuong-chi-dao-xu-ly-de-xuat-gia-han-du-an-san-bay-long-thanh-20261230082049866.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-30T01:52:40+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Bộ Xây dựng được giao chủ trì xử lý đề xuất của ACV về gia hạn thời gian thực hiện dự án sân bay Long Thành, bảo đảm không làm gián đoạn, ảnh hưởng tới tiến độ triển khai.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-58c3d028b3e86a9523ff",
+      "title": "Metro ở TP HCM miễn vé dịp Tết Dương lịch",
+      "url": "https://vnexpress.net/metro-o-tp-hcm-mien-ve-dip-tet-duong-lich-5161673.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-30T01:50:10+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Metro Bến Thành - Suối Tiên chạy xuyên đêm giao thừa và miễn vé cả ngày 1/1, phục vụ nhu cầu đi lại, vui chơi của người dân dịp đón năm mới 2027.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-875dc105d4d69c95ca54",
+      "title": "Dự án bệnh viện nghìn tỷ vượt mức đầu tư hơn 27 tỷ đồng nhưng không báo cáo",
+      "url": "https://dantri.com.vn/thoi-su/du-an-benh-vien-nghin-ty-vuot-muc-dau-tu-hon-27-ty-dong-nhung-khong-bao-cao-20261229210943077.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-30T01:26:20+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Bệnh viện đa khoa vùng Tây Nguyên có tổng mức đầu tư gần 1.100 tỷ đồng, tuy nhiên, chủ đầu tư đã triển khai vượt hơn 27 tỷ đồng nhưng không báo cáo với cấp có thẩm quyền xem xét, điều chỉnh.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-0f2df8c497b5e4b00403",
+      "title": "Ocean City sôi động sự kiện, thêm lợi thế kinh doanh cho shop Đại lộ Bốn Mùa",
+      "url": "https://dantri.com.vn/bat-dong-san/ocean-city-soi-dong-su-kien-them-loi-the-kinh-doanh-cho-shop-dai-lo-bon-mua-20261229202701749.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-30T01:23:31+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Liên tiếp đón các lễ hội và sự kiện quy mô lớn, Ocean City phía Đông Thủ đô thu hút hàng trăm nghìn lượt khách cùng cộng đồng cư dân tạo nền tảng nhu cầu đa dạng, gia tăng cơ hội khai thác thương mại cho shop Đại lộ Bốn Mùa.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-0275e5913cfa8a62a382",
+      "title": "Giá vàng thế giới xuống thấp nhất hơn 1 tháng",
+      "url": "https://vnexpress.net/gia-vang-the-gioi-xuong-thap-nhat-hon-1-thang-5161636.html",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-30T01:06:56+00:00",
+      "source_id": "vnexpress-economy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Mỗi ounce vàng hiện về dưới mốc 3.600 USD một ounce, giảm gần 40% so với đỉnh tháng 1.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/kinh-doanh.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-0e9c1086e1e907bf34e5",
+      "title": "Giảm giá 9% đối với 7 thửa đất của bà Trương Mỹ Lan tại TPHCM",
+      "url": "https://dantri.com.vn/bat-dong-san/giam-gia-9-doi-voi-7-thua-dat-cua-ba-truong-my-lan-tai-tphcm-20261229134336114.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-30T01:06:54+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Sau quyết định mới, 18 bất động sản của bà Trương Mỹ Lan tại xã Bình Hưng (TPHCM) được giảm giá lần đầu 9%, đưa tổng giá khởi điểm sau điều chỉnh về khoảng 302,6 tỷ đồng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-80ea1a42edd61a4f61ef",
       "title": "Có nhà chưa có sổ, có được đăng ký mua nhà ở xã hội?",
