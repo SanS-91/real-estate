@@ -1,9 +1,145 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261230T085208Z",
-  "generated_at": "2026-12-30T08:52:08.429043+00:00",
-  "record_count": 3825,
+  "build_id": "market-news-rss-20261230T105222Z",
+  "generated_at": "2026-12-30T10:52:22.436885+00:00",
+  "record_count": 3830,
   "data": [
+    {
+      "id": "article-market-rss-2dc3d16927b05e0398b0",
+      "title": "5 ô tô tông liên hoàn trên quốc lộ ở Đồng Nai",
+      "url": "https://dantri.com.vn/thoi-su/5-o-to-tong-lien-hoan-tren-quoc-lo-o-dong-nai-20261230170742392.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-30T10:13:39+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "dong-nai"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - 5 ô tô va chạm liên hoàn trên quốc lộ 1 đoạn qua phường Hố Nai (TP Đồng Nai), trong đó có 1 xe chở hàng chục hành khách.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-c398f32bb1d1c5ed6d64",
+      "title": "Lâm Đồng chấm dứt dự án du lịch xây dựng trái phép trong rừng đặc dụng",
+      "url": "https://dantri.com.vn/thoi-su/lam-dong-cham-dut-du-an-du-lich-xay-dung-trai-phep-trong-rung-dac-dung-20261230170140946.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-30T10:07:33+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Dự án Khu du lịch sinh thái Thác Bà chậm tiến độ nhiều năm, chưa hoàn tất thủ tục pháp lý nhưng đã xây dựng nhiều công trình trong rừng đặc dụng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-a750fc643033f2be4666",
+      "title": "TP HCM được giao vốn đầu tư công kỷ lục",
+      "url": "https://vnexpress.net/tp-hcm-duoc-giao-von-dau-tu-cong-ky-luc-5161932.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-30T09:46:36+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "TP HCM được giao hơn 244.200 tỷ đồng vốn đầu tư công năm 2027, cao nhất từ trước đến nay, tập trung tạo nguồn lực cho hạ tầng chiến lược và mục tiêu tăng trưởng hai con số.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-c02ebc2ab0138289727e",
+      "title": "Nguyên Thủ tướng Nguyễn Tấn Dũng dự khởi công dự án của CT Group",
+      "url": "https://thanhnien.vn/nguyen-thu-tuong-nguyen-tan-dung-du-khoi-cong-du-an-cua-ct-group-185261230151706198.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-30T09:15:00+00:00",
+      "source_id": "thanhnien-policy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Dự án Tổ hợp công nghiệp công nghệ số CT Group Hi-Tech vùng ĐBSCL được khởi công tại Khu công nghệ số Hậu Giang, khi hoàn thành sẽ cung ứng cho thị trường nhiều sản phẩm chất lượng cao.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/chinh-sach-phat-trien.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-2f094df746854420d79c",
+      "title": "\"Ông lớn\" địa ốc làm nhà ở xã hội, người dân chờ giá hợp lý",
+      "url": "https://dantri.com.vn/bat-dong-san/ong-lon-dia-oc-lam-nha-o-xa-hoi-nguoi-dan-cho-gia-hop-ly-20261230150543119.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-30T08:34:04+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Loạt doanh nghiệp lớn đăng ký, đề xuất hàng chục nghìn căn nhà ở xã hội và nhà cho thuê. Người dân có thêm hy vọng an cư, nhưng giá hợp lý vẫn là điều phải chờ.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-bb0791cd25f5037f42b9",
       "title": "Cập nhật tiến độ tại sân vận động lớn nhất thế giới của Vingroup",
