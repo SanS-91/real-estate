@@ -1,32 +1,32 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-31T14:51:41.759937+00:00",
+  "checked_at": "2026-12-31T16:32:07.676001+00:00",
   "feeds_configured": 16,
   "feeds_fetched": 16,
-  "accepted_new": 5,
+  "accepted_new": 3,
   "production_written": true,
-  "article_total": 3887,
+  "article_total": 3890,
   "published_by_module": {
     "market": 2,
-    "legal": 0,
-    "infrastructure": 2,
-    "macro": 1
+    "legal": 2,
+    "infrastructure": 1,
+    "macro": 0
   },
   "recent_by_module_7d": {
-    "market": 180,
-    "legal": 37,
-    "infrastructure": 103,
-    "macro": 50
+    "market": 182,
+    "legal": 39,
+    "infrastructure": 104,
+    "macro": 48
   },
   "recent_by_module_30d": {
-    "market": 778,
-    "legal": 141,
-    "infrastructure": 409,
+    "market": 780,
+    "legal": 143,
+    "infrastructure": 410,
     "macro": 224
   },
   "latest_published_by_module": {
-    "market": "2026-12-31T13:36:04+00:00",
-    "legal": "2026-12-31T12:16:00+00:00",
+    "market": "2026-12-31T15:45:37+00:00",
+    "legal": "2026-12-31T15:45:37+00:00",
     "infrastructure": "2026-12-31T13:51:02+00:00",
     "macro": "2026-12-31T13:06:12+00:00"
   },
@@ -116,18 +116,18 @@
       "source_id": "dantri-business",
       "status": "parsed",
       "feed_items": 50,
-      "new": 1,
-      "skipped": 49,
-      "duplicates": 5,
+      "new": 0,
+      "skipped": 50,
+      "duplicates": 6,
       "filtered": 44
     },
     {
       "source_id": "dantri-current-affairs",
       "status": "parsed",
       "feed_items": 50,
-      "new": 2,
-      "skipped": 48,
-      "duplicates": 11,
+      "new": 1,
+      "skipped": 49,
+      "duplicates": 12,
       "filtered": 37
     },
     {
