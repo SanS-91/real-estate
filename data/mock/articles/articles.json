@@ -1,9 +1,142 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261231T125146Z",
-  "generated_at": "2026-12-31T12:51:46.661120+00:00",
-  "record_count": 3882,
+  "build_id": "market-news-rss-20261231T145141Z",
+  "generated_at": "2026-12-31T14:51:41.759937+00:00",
+  "record_count": 3887,
   "data": [
+    {
+      "id": "article-market-rss-01b9a97b19d530e6834f",
+      "title": "Sân bay Tân Sơn Nhất vắng vẻ chiều cuối năm, khách làm thủ tục nhanh gọn",
+      "url": "https://dantri.com.vn/thoi-su/san-bay-tan-son-nhat-vang-ve-chieu-cuoi-nam-khach-lam-thu-tuc-nhanh-gon-20261231204238157.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T13:51:02+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Chiều 31/12, nhà ga T1 sân bay Tân Sơn Nhất không ghi nhận cảnh đông đúc như thường lệ dịp lễ. Hành khách làm thủ tục nhanh chóng, giá vé ổn định nhưng vẫn xuất hiện tình trạng trễ chuyến.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-176ae038d0b05e4d205b",
+      "title": "Đất bỏ hoang: Chỉ tính thuế 0,2% trên diện tích thực tế",
+      "url": "https://dantri.com.vn/bat-dong-san/dat-bo-hoang-chi-tinh-thue-02-tren-dien-tich-thuc-te-20261231201826898.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T13:36:04+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Theo Bộ Tài chính, nếu bỏ hoang chỉ một phần thửa đất hoặc dự án, thuế suất 0,2% chỉ áp dụng trên diện tích thực tế đất bỏ hoang do cơ quan có thẩm quyền xác định.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-fe5d1e547d3f7709b625",
+      "title": "Đêm cuối năm 2026, giá vàng trong nước và thế giới cùng tăng trở lại",
+      "url": "https://dantri.com.vn/kinh-doanh/dem-cuoi-nam-2026-gia-vang-trong-nuoc-va-the-gioi-cung-tang-tro-lai-20261231195524178.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T13:06:12+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Giá vàng miếng SJC chiều 31/12 tăng 1,1 triệu đồng/lượng lên 133,1 triệu đồng/lượng, trong khi vàng thế giới phục hồi trở lại mức 3.556 USD/ounce.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-815a233a438532928784",
+      "title": "Va chạm với tàu hàng tại lối mở đường sắt ở Lâm Đồng, một người tử vong",
+      "url": "https://dantri.com.vn/thoi-su/va-cham-voi-tau-hang-tai-loi-mo-duong-sat-o-lam-dong-mot-nguoi-tu-vong-20261231193707092.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T12:39:17+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Một người đàn ông ở xã Hồng Sơn (Lâm Đồng) tử vong sau khi điều khiển xe máy băng qua lối mở dân sinh và va chạm với tàu hàng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-c049aa24459d106e9ad2",
+      "title": "Hệ số điều chỉnh giá đất ở TPHCM từ ngày 1/1/2027 có thay đổi?",
+      "url": "https://dantri.com.vn/bat-dong-san/he-so-dieu-chinh-gia-dat-o-tphcm-tu-ngay-112027-co-thay-doi-20261231180434867.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T12:32:34+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "pricing"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Sở Nông nghiệp và Môi trường TPHCM đề xuất giữ nguyên hệ số điều chỉnh giá đất (K) năm 2026 để áp dụng trong năm 2027, làm căn cứ xác định nghĩa vụ tài chính về đất đai.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-e047ee6cb745553d404b",
       "title": "Thêm một dự án 'treo' sổ hồng gần 10 năm nay được cấp sổ",
