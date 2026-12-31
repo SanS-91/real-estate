@@ -1,9 +1,144 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261231T045140Z",
-  "generated_at": "2026-12-31T04:51:40.290687+00:00",
-  "record_count": 3858,
+  "build_id": "market-news-rss-20261231T065134Z",
+  "generated_at": "2026-12-31T06:51:34.459648+00:00",
+  "record_count": 3863,
   "data": [
+    {
+      "id": "article-market-rss-c9164df67199ff39010d",
+      "title": "Hà Nội đẩy nhanh giải phóng mặt bằng tuyến đường dang dở gần 10 năm",
+      "url": "https://dantri.com.vn/thoi-su/ha-noi-day-nhanh-giai-phong-mat-bang-tuyen-duong-dang-do-gan-10-nam-20261231081152973.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T06:07:26+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Sau gần 10 năm kể từ ngày khởi công, nhiều nhà dân nằm trong chỉ giới dự án đường nối Đỗ Đức Dục - Mễ Trì (Hà Nội) đang được tháo dỡ để bàn giao mặt bằng phục vụ thi công.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-1e336d59a7a9c7bd47f6",
+      "title": "Sở NN - MT TP.HCM bổ nhiệm, điều động loạt cán bộ",
+      "url": "https://thanhnien.vn/so-nn-mt-tphcm-bo-nhiem-dieu-dong-loat-can-bo-185261231115425011.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T05:53:00+00:00",
+      "source_id": "thanhnien-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Ngày 31.12, Sở Nông nghiệp và Môi trường TP.HCM tổ chức công bố các quyết định về công tác cán bộ, thực hiện điều động, bổ nhiệm lãnh đạo tại các Chi nhánh Văn phòng đăng ký đất đai và một số phòng, đơn vị trực thuộc Sở. Các quyết định có hiệu lực kể từ ngày 1.1.2027.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-93ce15676d54f36741c0",
+      "title": "Ngân hàng ồ ạt phát mại nhà đất cuối năm, khách mua dè dặt",
+      "url": "https://dantri.com.vn/bat-dong-san/ngan-hang-o-at-phat-mai-nha-dat-cuoi-nam-khach-mua-de-dat-20261231122459435.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T05:37:52+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Hàng loạt bất động sản mặt tiền và quỹ đất lớn được nhóm ngân hàng lớn giảm giá khởi điểm cuối năm 2026, nhưng chuyên gia cảnh báo giá phát mại không mặc nhiên rẻ hơn thị trường.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-bc79ca78990063218a11",
+      "title": "TPHCM chi hơn 72.500 tỷ đồng bồi thường, vì sao mặt bằng vẫn chậm?",
+      "url": "https://dantri.com.vn/bat-dong-san/tphcm-chi-hon-72500-ty-dong-boi-thuong-vi-sao-mat-bang-van-cham-20261231105517515.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T05:01:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Dù giải ngân bồi thường đạt hơn 99,6% kế hoạch tại 137 dự án, TPHCM vẫn đối mặt độ vênh lớn về tiến độ giao đất do thiếu quỹ tái định cư và vướng hạ tầng kỹ thuật.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-ff7379490a5ec2e640d0",
+      "title": "Thương hiệu quốc tế góp phần tăng sức hút thị trường lưu trú Quy Nhơn",
+      "url": "https://vnexpress.net/thuong-hieu-quoc-te-gop-phan-tang-suc-hut-thi-truong-luu-tru-quy-nhon-5162236.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T05:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "supply"
+      ],
+      "importance": 2,
+      "summary": "Sự hiện diện của các thương hiệu khách sạn quốc tế từ khu nghỉ dưỡng ven biển đến trung tâm đô thị góp phần đa dạng nguồn cung, dịch vụ lưu trú tại Quy Nhơn.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-b8543911c9e1fac043f1",
       "title": "Lãi suất tiền đồng liên ngân hàng lên hơn 11%/năm",
