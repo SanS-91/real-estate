@@ -1,9 +1,95 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261231T105226Z",
-  "generated_at": "2026-12-31T10:52:26.462349+00:00",
-  "record_count": 3877,
+  "build_id": "market-news-rss-20261231T125146Z",
+  "generated_at": "2026-12-31T12:51:46.661120+00:00",
+  "record_count": 3882,
   "data": [
+    {
+      "id": "article-market-rss-e047ee6cb745553d404b",
+      "title": "Thêm một dự án 'treo' sổ hồng gần 10 năm nay được cấp sổ",
+      "url": "https://thanhnien.vn/them-mot-du-an-treo-so-hong-gan-10-nam-nay-duoc-cap-so-185261231172229919.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "legal"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T12:16:00+00:00",
+      "source_id": "thanhnien-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "Ngày 31.12, Tổ Công tác 1645 do Giám đốc Sở Nông nghiệp và Môi trường TP.HCM Nguyễn Toàn Thắng làm tổ trưởng đã có buổi làm việc với các chủ đầu tư nhằm tháo gỡ vướng mắc trong việc cấp sổ hồng tại 3 dự án nhà ở thương mại.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-609a2e07289d7eee4a0a",
+      "title": "Chuyên gia: Năng lực nhà phát triển định hình lựa chọn bất động sản",
+      "url": "https://vnexpress.net/chuyen-gia-nang-luc-nha-phat-trien-dinh-hinh-lua-chon-bat-dong-san-5162420.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T12:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "Người mua thận trọng khi xuống tiền, đặt niềm tin ở năng lực quy hoạch, triển khai, pháp lý và vận hành của nhà phát triển, theo các chuyên gia.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-93409e0da527ff8164f7",
+      "title": "Cách tránh kẹt xe trên cao tốc TP HCM - Long Thành, Trung Lương",
+      "url": "https://vnexpress.net/cach-tranh-ket-xe-tren-cao-toc-tp-hcm-long-thanh-trung-luong-5162423.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T10:39:11+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "CSGT hướng dẫn lộ trình thay thế để người dân từ trung tâm thành phố đến cao tốc TP HCM - Long Thành và TP HCM - Trung Lương, tránh ùn tắc dịp nghỉ Tết Dương lịch dài ba ngày.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-f39f9bb581159df68fcc",
       "title": "Metro số 1 TP.HCM chạy tới 2 giờ sáng, miễn phí vé ngày đầu năm mới",
@@ -88,6 +174,34 @@
         "method": "official-rss",
         "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
         "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-816ad728e2ad33a19161",
+      "title": "Hà Nội mất 20 ngày giải phóng mặt bằng dự án đình trệ 20 năm",
+      "url": "https://vnexpress.net/ha-noi-mat-20-ngay-giai-phong-mat-bang-du-an-dinh-tre-20-nam-5162344.html",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T09:17:41+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Phó bí thư Thành ủy Hà Nội Nguyễn Văn Phong cho biết công tác tuyên truyền, dân vận góp phần giúp thành phố hoàn thành giải phóng mặt bằng Vành đai 1 đoạn Hoàng Cầu - Voi Phục trong chưa đầy 20 ngày.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
         "publication_date_from_feed": true
       }
     },
@@ -195,6 +309,31 @@
         "method": "official-rss",
         "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
         "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-c9cb126438f2be116e7f",
+      "title": "Con trai ông Phạm Nhật Vượng làm Tổng giám đốc doanh nghiệp bất động sản",
+      "url": "https://vnexpress.net/con-trai-ong-pham-nhat-vuong-lam-tong-giam-doc-doanh-nghiep-bat-dong-san-5162331.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T08:40:12+00:00",
+      "source_id": "vnexpress-economy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Ông Phạm Nhật Quân Anh, con trai cả của tỷ phú Phạm Nhật Vượng, đảm nhận chức vụ Tổng giám đốc Công ty cổ phần Đầu tư Phát triển Tinh Hà, một doanh nghiệp bất động sản.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/kinh-doanh.rss",
+        "publisher_host": "vnexpress.net",
         "publication_date_from_feed": true
       }
     },
