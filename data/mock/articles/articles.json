@@ -1,9 +1,193 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261231T005147Z",
-  "generated_at": "2026-12-31T00:51:47.860333+00:00",
-  "record_count": 3846,
+  "build_id": "market-news-rss-20261231T025134Z",
+  "generated_at": "2026-12-31T02:51:34.475485+00:00",
+  "record_count": 3853,
   "data": [
+    {
+      "id": "article-market-rss-c1512dce30c536a4af95",
+      "title": "TPHCM lập Tổ Công tác xây dựng kế hoạch về quy hoạch tầm nhìn 100 năm",
+      "url": "https://dantri.com.vn/thoi-su/tphcm-lap-to-cong-tac-xay-dung-ke-hoach-ve-quy-hoach-tam-nhin-100-nam-20261231085326656.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T02:38:43+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Tổ Công tác xây dựng Kế hoạch thực hiện Quy hoạch tổng thể TPHCM tầm nhìn 100 năm sẽ giúp lãnh đạo thành phố nghiên cứu, chỉ đạo, xây dựng, hoàn thiện cũng như theo dõi quá trình triển khai kế hoạch.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-a67e10ee4481d7f9e3ea",
+      "title": "TPHCM mở lối rẽ riêng cho xe máy trên tuyến đường tấp nập container",
+      "url": "https://dantri.com.vn/thoi-su/tphcm-mo-loi-re-rieng-cho-xe-may-tren-tuyen-duong-tap-nap-container-20261231002421217.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T02:03:49+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Xe máy đi trên đường Võ Chí Công hướng về cầu Phú Mỹ (TPHCM) có thêm làn dừng chờ đèn đỏ để rẽ trái vào đường A, phường Cát Lái, thay vì chỉ được chạy thẳng như trước.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-e960d70123fef8ffc115",
+      "title": "TPHCM hoàn thành bàn giao mặt bằng toàn bộ lô số tại chung cư Thanh Đa",
+      "url": "https://dantri.com.vn/thoi-su/tphcm-hoan-thanh-ban-giao-mat-bang-toan-bo-lo-so-tai-chung-cu-thanh-da-20261231084058404.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T01:56:20+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Phường Bình Quới, TPHCM, đã hoàn thành công tác bàn giao mặt bằng toàn bộ chung cư lô số thuộc khu cư xá Thanh Đa. Địa phương tiếp tục theo dõi, tiếp nhận và giải quyết kịp thời các kiến nghị.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-82777b66471b37faf7d4",
+      "title": "Giá USD hôm nay 31.12.2026: Tỷ giá trung tâm tăng ngày thứ 4 liên tiếp",
+      "url": "https://thanhnien.vn/gia-usd-hom-nay-31122026-ty-gia-trung-tam-tang-ngay-thu-4-lien-tiep-185261231083812623.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T01:54:00+00:00",
+      "source_id": "thanhnien-banking",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Ngân hàng Nhà nước đã tăng tỷ giá trung tâm ngày thứ 4 liên tiếp. Đồng bạc xanh thế giới cũng tăng lên mức cao sau khi Mỹ công bố sẽ tăng lãi suất USD trong năm mới.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-025fb251135bd96cb240",
+      "title": "Giá vàng hôm nay 31.12.2026: 'Bốc hơi' 1,2 triệu đồng trong ngày cuối năm",
+      "url": "https://thanhnien.vn/gia-vang-hom-nay-31122026-boc-hoi-12-trieu-dong-trong-ngay-cuoi-nam-185261231073435296.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T01:53:00+00:00",
+      "source_id": "thanhnien-banking",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Giá vàng trong nước tiếp tục giảm mạnh ngày cuối cùng của năm 2026 theo đà đi xuống của thế giới.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-c60f584b3cb2c36311d6",
+      "title": "Bất động sản quanh Vành đai 3 hình thành mặt bằng giá mới",
+      "url": "https://vnexpress.net/bat-dong-san-quanh-vanh-dai-3-hinh-thanh-mat-bang-gia-moi-5154062.html",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T01:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Giá trung bình của bất động sản dọc Vành đai 3 sau 15 năm đã tăng 3,5-5,4 lần, từ 7-17 triệu, lên 25-95 triệu đồng một m2, tùy khu vực.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-e573d5d95186d13d257f",
+      "title": "Giá vàng thế giới tiếp tục giảm, về sát 3.500 USD",
+      "url": "https://vnexpress.net/gia-vang-the-gioi-tiep-tuc-giam-ve-sat-3-500-usd-5162075.html",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T00:27:29+00:00",
+      "source_id": "vnexpress-economy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Sau nhiều phiên liên tiếp đi xuống, giá vàng thế giới đang hướng đến năm giảm mạnh nhất kể từ 2013.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/kinh-doanh.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-8b4374f58104d506b582",
       "title": "TP.HCM: Giữ nguyên hệ số K",
