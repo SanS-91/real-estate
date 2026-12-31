@@ -1,9 +1,203 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261231T085149Z",
-  "generated_at": "2026-12-31T08:51:49.587096+00:00",
-  "record_count": 3870,
+  "build_id": "market-news-rss-20261231T105226Z",
+  "generated_at": "2026-12-31T10:52:26.462349+00:00",
+  "record_count": 3877,
   "data": [
+    {
+      "id": "article-market-rss-f39f9bb581159df68fcc",
+      "title": "Metro số 1 TP.HCM chạy tới 2 giờ sáng, miễn phí vé ngày đầu năm mới",
+      "url": "https://thanhnien.vn/metro-so-1-tphcm-chay-toi-2-gio-sang-mien-phi-ve-ngay-dau-nam-moi-1852612311648206.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T10:07:00+00:00",
+      "source_id": "thanhnien-policy",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Nhằm đáp ứng nhu cầu đi lại của người dân trong dịp Tết Dương lịch năm 2027, Trung tâm Quản lý Giao thông công cộng (Trung tâm) triển khai kế hoạch phục vụ vận tải hành khách công cộng trong 4 ngày, từ 31.12 đến hết 3.1.2027, bảo đảm hoạt động an toàn, thông suốt và hiệu quả.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/chinh-sach-phat-trien.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-661aa3514ca9b443280b",
+      "title": "Dùng 29 quỹ đất công xây 40.000 căn nhà ở xã hội, ưu tiên quanh ga metro",
+      "url": "https://dantri.com.vn/bat-dong-san/dung-29-quy-dat-cong-xay-40000-can-nha-o-xa-hoi-uu-tien-quanh-ga-metro-20261231161638803.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T09:35:46+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal",
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Năm 2027, TPHCM đưa 29 quỹ đất công quy mô khoảng 40.000 căn vào triển khai nhà ở xã hội, đặt mục tiêu hoàn thành hơn 12.000 căn và ưu tiên quy hoạch quanh ga metro.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-ef87732d72edf294f694",
+      "title": "Hà Nội tạm cấm, hạn chế phương tiện nhiều tuyến đường trong đêm giao thừa",
+      "url": "https://dantri.com.vn/thoi-su/ha-noi-tam-cam-han-che-phuong-tien-nhieu-tuyen-duong-trong-dem-giao-thua-20261231155348849.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T09:19:57+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Từ 18h ngày 31/12 đến 0h30 ngày 1/1/2027, cảnh sát cấm toàn bộ phương tiện lưu thông trên các tuyến đường, phố: Đinh Tiên Hoàng, Lê Lai (đoạn từ Lý Thái Tổ đến Đinh Tiên Hoàng), Lê Thạch, Đinh Lễ...",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-b10d04434cecc87dfae0",
+      "title": "Tạm giữ Facebooker Tần Nguyễn: Hé lộ hồ sơ doanh nghiệp đứng sau",
+      "url": "https://dantri.com.vn/kinh-doanh/tam-giu-facebooker-tan-nguyen-he-lo-ho-so-doanh-nghiep-dung-sau-20261231155248792.htm",
+      "category": "legal",
+      "module_ids": [
+        "legal"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T09:13:35+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Doanh nghiệp do Facebooker Tần Nguyễn làm Chủ tịch, góp 98% vốn điều lệ, hoạt động trong lĩnh vực đào tạo. Người này còn đứng tên đại diện pháp luật tại 2 doanh nghiệp khác.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-a065f35180f7cccdcca2",
+      "title": "Hà Nội đề xuất thêm 4 dự án nhà ở cho thuê",
+      "url": "https://vnexpress.net/ha-noi-de-xuat-them-4-du-an-nha-o-cho-thue-5162332.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T09:12:12+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Các dự án có tổng diện tích gần 20 ha, tập trung tại xã, phường Tây Tựu, Phù Đổng, Thư Lâm và Kiến Hưng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-e8489699f64189d7851c",
+      "title": "Dự án 20 năm không giải phóng được mặt bằng, Hà Nội gỡ chỉ trong 20 ngày",
+      "url": "https://dantri.com.vn/thoi-su/du-an-20-nam-khong-giai-phong-duoc-mat-bang-ha-noi-go-chi-trong-20-ngay-20261231154954186.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T08:58:41+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Phó Bí thư Thành ủy Hà Nội cho biết mặt bằng dự án Hoàng Cầu - Voi Phục vướng mắc khoảng 20 năm nhưng Hà Nội đã giải quyết chỉ trong vòng chưa đầy 20 ngày.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-4eaaa95eef97b9f073b9",
+      "title": "Cần Thơ quy hoạch 2 khu thương mại tự do, mở rộng không gian hướng biển",
+      "url": "https://dantri.com.vn/thoi-su/can-tho-quy-hoach-2-khu-thuong-mai-tu-do-mo-rong-khong-gian-huong-bien-20261231150659192.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T08:42:20+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal",
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Quy hoạch chung TP Cần Thơ đến năm 2050, tầm nhìn 2075 định hướng hình thành 2 khu thương mại tự do, khoảng 40 khu công nghiệp cùng hàng loạt dự án hạ tầng giao thông quy mô lớn.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-b20f9b06c91221d12c9c",
       "title": "Người mua chung cư ngày càng chú trọng năng lực nhà phát triển",
