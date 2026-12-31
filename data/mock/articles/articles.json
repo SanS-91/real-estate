@@ -1,9 +1,194 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261230T145137Z",
-  "generated_at": "2026-12-30T14:51:37.769316+00:00",
-  "record_count": 3839,
+  "build_id": "market-news-rss-20261231T005147Z",
+  "generated_at": "2026-12-31T00:51:47.860333+00:00",
+  "record_count": 3846,
   "data": [
+    {
+      "id": "article-market-rss-8b4374f58104d506b582",
+      "title": "TP.HCM: Giữ nguyên hệ số K",
+      "url": "https://thanhnien.vn/tphcm-giu-nguyen-he-so-k-185261231063925031.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T00:24:00+00:00",
+      "source_id": "thanhnien-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "pricing"
+      ],
+      "importance": 2,
+      "summary": "Sở Nông nghiệp và Môi trường TP.HCM đã có báo cáo khẩn gửi UBND TP.HCM tiếp thu giải trình các nội dung tại cuộc họp Hội đồng thẩm định hệ số điều chỉnh giá đất TP, với đề xuất giữ nguyên hệ số K theo Quyết định số 45/2026 ngày 30.6.2026 để áp dụng cho năm 2027.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-cfcf49c89388d8985280",
+      "title": "Giá vàng giảm sát đáy 5 tuần, phố Wall chịu áp lực sau biên bản của Fed",
+      "url": "https://dantri.com.vn/kinh-doanh/gia-vang-giam-sat-day-5-tuan-pho-wall-chiu-ap-luc-sau-bien-ban-cua-fed-20261231065315059.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T00:21:07+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Giá vàng và bạc đồng loạt đi xuống sau khi Fed công bố biên bản cuộc họp tháng 12 với thông điệp cứng rắn hơn kỳ vọng, củng cố khả năng tiếp tục nâng lãi suất trong năm 2027.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-024c17d0cfa9aaa90ef2",
+      "title": "Nền gạch chung cư bất ngờ bong tróc ngày cuối năm: Sửa sao cho đúng?",
+      "url": "https://dantri.com.vn/bat-dong-san/nen-gach-chung-cu-bat-ngo-bong-troc-ngay-cuoi-nam-sua-sao-cho-dung-20261230085300114.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-30T23:52:41+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Cận Tết, nhu cầu sửa sang nhà cửa tăng lên, trong đó không ít gia đình phải xử lý tình trạng nền gạch chung cư bị phồng rộp, nứt vỡ, thậm chí bật tung sau nhiều năm sử dụng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-1adf511ab2d63c91ce30",
+      "title": "Lạm phát neo cao, Fed để ngỏ khả năng tăng mạnh lãi suất năm 2027",
+      "url": "https://dantri.com.vn/kinh-doanh/lam-phat-neo-cao-fed-de-ngo-kha-nang-tang-manh-lai-suat-nam-2027-20261231063817915.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-30T23:44:13+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Biên bản họp tháng 12 cho thấy gần như toàn bộ quan chức Fed nghiêng về tăng lãi suất từ từ năm 2027, song để ngỏ mức tăng lớn hơn khi lạm phát vẫn neo cao.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-ef9d6892f6057b8e3ade",
+      "title": "Chủ đầu tư sân bay Long Thành lo tình thế \"không có ngày hoàn thành cụ thể\"",
+      "url": "https://dantri.com.vn/thoi-su/chu-dau-tu-san-bay-long-thanh-lo-tinh-the-khong-co-ngay-hoan-thanh-cu-the-20261230171452002.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-30T23:30:00+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Theo ACV, nếu đến 31/12 chưa có quyết định gia hạn dự án sân bay Long Thành, nhà thầu Thổ Nhĩ Kỳ có thể dựa vào tình thế \"không có ngày hoàn thành cụ thể\" để loại bỏ trách nhiệm đối với việc trễ hạn.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-aad8d282a03d3a7e42c3",
+      "title": "Vì sao giá bán nhà ở xã hội mới ngày càng cao?",
+      "url": "https://vnexpress.net/vi-sao-gia-ban-nha-o-xa-hoi-moi-ngay-cang-cao-5160130.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-30T22:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "supply",
+        "pricing"
+      ],
+      "importance": 2,
+      "summary": "Giá căn hộ thương mại mới mở bán đang giảm, nhưng nhà ở xã hội lại thiết lập mặt bằng cao hơn, tăng 40-50% so với trước 2022.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-e3033da760051772b247",
+      "title": "Nhà 40 m2 cuối hẻm thoát cảnh tối và bí nhờ khoảng thông tầng",
+      "url": "https://vnexpress.net/nha-40-m2-cuoi-hem-thoat-canh-toi-va-bi-nho-khoang-thong-tang-5161941.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-30T17:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Ngôi nhà nằm cuối con hẻm nhỏ được cải tạo theo hướng mở, chú trọng ánh sáng tự nhiên và thói quen sinh hoạt của gia chủ.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-c0c65e6c776994bfb9a9",
       "title": "Nhà xã hội Vinhomes ở Hưng Yên đủ điều kiện bán, có căn chưa đến 600 triệu",
