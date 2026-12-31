@@ -1,9 +1,140 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261231T025134Z",
-  "generated_at": "2026-12-31T02:51:34.475485+00:00",
-  "record_count": 3853,
+  "build_id": "market-news-rss-20261231T045140Z",
+  "generated_at": "2026-12-31T04:51:40.290687+00:00",
+  "record_count": 3858,
   "data": [
+    {
+      "id": "article-market-rss-b8543911c9e1fac043f1",
+      "title": "Lãi suất tiền đồng liên ngân hàng lên hơn 11%/năm",
+      "url": "https://thanhnien.vn/lai-suat-tien-dong-lien-ngan-hang-len-hon-11-nam-185261231092111839.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T04:19:00+00:00",
+      "source_id": "thanhnien-banking",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Ngân hàng Nhà nước vừa công bố lãi suất bình quân liên ngân hàng ngày 29.12 với mức cao nhất lên 11,07%/năm.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-c5fec0169e1981abcb86",
+      "title": "Thông qua hồ sơ đề án lập 36 phường ở Hưng Yên, 13 phường ở Cà Mau",
+      "url": "https://dantri.com.vn/bat-dong-san/thong-qua-ho-so-de-an-lap-36-phuong-o-hung-yen-13-phuong-o-ca-mau-20261231102945203.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T03:39:29+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Nếu đề án được thông qua, Hưng Yên sẽ tăng từ 11 lên 47 phường trên tổng số 104 đơn vị hành chính cấp xã. Cùng đợt này, tỉnh Cà Mau cũng trình phương án lập 13 phường mới.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-fa42f80bfb482b999161",
+      "title": "Năm 2027, TPHCM đặt mục tiêu hoàn thành quy hoạch không gian dưới lòng đất",
+      "url": "https://dantri.com.vn/thoi-su/nam-2027-tphcm-dat-muc-tieu-hoan-thanh-quy-hoach-khong-gian-duoi-long-dat-20261231101136113.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T03:36:26+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Trong năm 2027, TPHCM sẽ hoàn thành quy hoạch không gian ngầm, quy hoạch chuyên ngành giao thông, cấp nước và cao độ để cụ thể hóa Quy hoạch tổng thể TPHCM tầm nhìn 100 năm.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-29ac6ea2d50138e7bbc5",
+      "title": "Ngày cuối năm 2026, giá vàng thế giới, trong nước đồng loạt giảm",
+      "url": "https://dantri.com.vn/kinh-doanh/ngay-cuoi-nam-2026-gia-vang-the-gioi-trong-nuoc-dong-loat-giam-20261231092628172.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T02:53:36+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Sau biên bản họp tháng 12 của Fed, làn sóng bán tháo đẩy giá vàng thế giới lùi sát đáy 5 tuần. Trong nước, cả vàng miếng SJC và vàng nhẫn đều đồng loạt đi xuống trong phiên cuối năm.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-9f8c8d832b7f5440c347",
+      "title": "Ế khách sau 2 lần đấu giá, 2 nhà đất của bà Trương Mỹ Lan giảm thêm 8%",
+      "url": "https://dantri.com.vn/bat-dong-san/e-khach-sau-2-lan-dau-gia-2-nha-dat-cua-ba-truong-my-lan-giam-them-8-20261231071322482.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T02:47:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Hai bất động sản tại số 7 Hàm Nghi, TPHCM, của bà Trương Mỹ Lan vừa được giảm giá 8%, còn tổng cộng 140,9 tỷ đồng sau 2 lần đấu giá không thành.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-c1512dce30c536a4af95",
       "title": "TPHCM lập Tổ Công tác xây dựng kế hoạch về quy hoạch tầm nhìn 100 năm",
