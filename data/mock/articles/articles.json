@@ -1,9 +1,196 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261231T065134Z",
-  "generated_at": "2026-12-31T06:51:34.459648+00:00",
-  "record_count": 3863,
+  "build_id": "market-news-rss-20261231T085149Z",
+  "generated_at": "2026-12-31T08:51:49.587096+00:00",
+  "record_count": 3870,
   "data": [
+    {
+      "id": "article-market-rss-b20f9b06c91221d12c9c",
+      "title": "Người mua chung cư ngày càng chú trọng năng lực nhà phát triển",
+      "url": "https://dantri.com.vn/bat-dong-san/nguoi-mua-chung-cu-ngay-cang-chu-trong-nang-luc-nha-phat-trien-20261231145329245.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T08:30:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "pricing",
+        "legal"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Theo chuyên gia, người mua ngày càng quan tâm đến nhiều yếu tố bên cạnh giá bán. Trong đó, năng lực của nhà phát triển, từ quy hoạch, triển khai, pháp lý đến bàn giao và vận hành là yếu tố quyết định giá trị bất động sản dài hạn.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-28ca75c49de4f2cf2900",
+      "title": "PNJ bất ngờ tăng mạnh giá vàng nhẫn",
+      "url": "https://thanhnien.vn/pnj-bat-ngo-tang-manh-gia-vang-nhan-185261231141510543.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T08:01:00+00:00",
+      "source_id": "thanhnien-banking",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Công ty CP vàng bạc đá quý Phú Nhuận (PNJ) tăng mạnh giá vàng nhẫn 3,6 triệu đồng mỗi lượng, trong khi các công ty khác có mức tăng từ 700.000 đến 1,1 triệu đồng/lượng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-43956b047848e09b4209",
+      "title": "Bất động sản nghỉ dưỡng chuyển hướng khai thác dòng tiền thực",
+      "url": "https://thanhnien.vn/bat-dong-san-nghi-duong-chuyen-huong-khai-thac-dong-tien-thuc-185261231144028567.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T07:28:00+00:00",
+      "source_id": "thanhnien-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Sự thay đổi trong hành vi chi tiêu và nhu cầu trải nghiệm của du khách toàn cầu đang tạo ra những tiêu chuẩn mới cho thị trường bất động sản nghỉ dưỡng. Thay vì đặt cược vào kỳ vọng tăng giá ngắn hạn, nhà đầu tư ngày càng ưu tiên những tài sản có khả năng khai thác thực chất và tạo dòng tiền ổn định",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-1ecf01ef72675976b897",
+      "title": "Nhà phố Vịnh Tiên: Lợi thế 6 tháng chuẩn bị kinh doanh trước mùa hè 2027",
+      "url": "https://dantri.com.vn/bat-dong-san/nha-pho-vinh-tien-loi-the-6-thang-chuan-bi-kinh-doanh-truoc-mua-he-2027-20261231102057847.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T07:00:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [
+        "vinhomes"
+      ],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Một gia đình đưa con đến VinWonders, nhóm doanh nhân vừa kết thúc vòng golf hay hàng nghìn khán giả rời nhà hát sau đêm diễn, có thể trở thành nguồn khách cho hoạt động kinh doanh nhà phố Vịnh Tiên tại Vinhomes Green Paradise từ năm 2027.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-056260756122fa13c370",
+      "title": "TPHCM cấp thêm hàng triệu m3 đất, đá xây dựng cho 2 siêu dự án ở Cần Giờ",
+      "url": "https://dantri.com.vn/thoi-su/tphcm-cap-them-hang-trieu-m3-dat-da-xay-dung-cho-2-sieu-du-an-o-can-gio-20261231104009015.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T06:51:55+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - TPHCM cấp phép khai thác gần 8 triệu m3 đá xây dựng, hơn 563.000m3 đất tại mỏ đá Núi Trọc 109. Khối lượng được phân bổ phần lớn cho Khu đô thị lấn biển Cần Giờ, đường vượt biển Cần Giờ - Vũng Tàu.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-2e070b01cce3e0619e63",
+      "title": "Chiều tối nay phương tiện được phép đi vào làn khẩn cấp Vành đai 3 trên cao",
+      "url": "https://dantri.com.vn/thoi-su/chieu-toi-nay-phuong-tien-duoc-phep-di-vao-lan-khan-cap-vanh-dai-3-tren-cao-20261231133508822.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T06:51:07+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Để phục vụ nhu cầu đi lại của người dân trong dịp nghỉ Tết Dương lịch 2027, CSGT Hà Nội tổ chức hướng dẫn phương tiện lưu thông vào làn dừng xe khẩn cấp trên tuyến Vành đai 3 trên cao.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-cf9dd2a3d4bc697b8019",
+      "title": "TPHCM cấm nhiều tuyến đường phục vụ bắn pháo hoa đón năm mới 2027",
+      "url": "https://dantri.com.vn/thoi-su/tphcm-cam-nhieu-tuyen-duong-phuc-vu-ban-phao-hoa-don-nam-moi-2027-20261231133218537.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T06:49:14+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc",
+        "binh-duong"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Từ 14h ngày 31/12 đến hết ngày 1/1/2027, nhiều tuyến đường tại trung tâm thành phố, phường Bình Dương và khu vực Bà Rịa - Vũng Tàu sẽ cấm xe phục vụ các chương trình nghệ thuật và bắn pháo hoa.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-c9164df67199ff39010d",
       "title": "Hà Nội đẩy nhanh giải phóng mặt bằng tuyến đường dang dở gần 10 năm",
