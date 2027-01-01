@@ -1,9 +1,35 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20270101T071755Z",
-  "generated_at": "2027-01-01T07:17:55.764601+00:00",
-  "record_count": 3913,
+  "build_id": "market-news-rss-20270101T085323Z",
+  "generated_at": "2027-01-01T08:53:23.127987+00:00",
+  "record_count": 3914,
   "data": [
+    {
+      "id": "article-market-rss-7ca618d6c4574a299a22",
+      "title": "Nghệ An khởi công dự án 1.325 tỷ đồng ngày đầu năm",
+      "url": "https://dantri.com.vn/thoi-su/nghe-an-khoi-cong-du-an-1325-ty-dong-ngay-dau-nam-20270101140342294.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2027-01-01T08:03:02+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Khu công nghiệp VSIP Nghệ An 3 có quy mô hơn 181ha, tổng vốn đầu tư 1.325 tỷ đồng, được định hướng phát triển thành khu công nghiệp hỗ trợ hiện đại. Dự án giải quyết việc làm cho hơn 20.000 lao động.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-7f72a85f0dad50c7fd8f",
       "title": "Hơn 14 vạn dân TP.HCM 'chen chân' đi đón giao thừa, metro số 1 lập kỷ lục",
