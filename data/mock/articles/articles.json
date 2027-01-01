@@ -1,9 +1,34 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20270101T025144Z",
-  "generated_at": "2027-01-01T02:51:44.391274+00:00",
-  "record_count": 3905,
+  "build_id": "market-news-rss-20270101T045220Z",
+  "generated_at": "2027-01-01T04:52:20.601123+00:00",
+  "record_count": 3907,
   "data": [
+    {
+      "id": "article-market-rss-ea5019a7fae1eb7050ad",
+      "title": "Văn Phú dự kiến thu 735 tỷ đồng từ chuyển nhượng cổ phần",
+      "url": "https://vnexpress.net/van-phu-du-kien-thu-735-ty-dong-tu-chuyen-nhuong-co-phan-5162572.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2027-01-01T03:10:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Văn Phú dự kiến thu về 735 tỷ đồng khi chuyển nhượng toàn bộ 54,5 triệu cổ phần tại Công ty Cổ phần Dịch vụ Thương mại Bất động sản Tân Phú.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-f1538791f958b024acb6",
       "title": "Giá vàng hôm nay 1.1.2027: Đứng yên trong ngày đầu năm mới",
@@ -51,6 +76,33 @@
         "method": "official-rss",
         "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
         "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-ed3ea89acf0aa1a45ec3",
+      "title": "Triển vọng khai thác căn hộ du lịch quanh năm tại Quy Nhơn",
+      "url": "https://vnexpress.net/trien-vong-khai-thac-can-ho-du-lich-quanh-nam-tai-quy-nhon-5162243.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2027-01-01T02:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Vai trò trung tâm hành chính Gia Lai, đầu mối giao thương cùng sự phát triển du lịch và hạ tầng liên vùng tạo cơ sở để Quy Nhơn đa dạng hóa nguồn khách lưu trú.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
         "publication_date_from_feed": true
       }
     },
