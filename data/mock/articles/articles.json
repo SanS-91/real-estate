@@ -1,9 +1,179 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20261231T163207Z",
-  "generated_at": "2026-12-31T16:32:07.676001+00:00",
-  "record_count": 3890,
+  "build_id": "market-news-rss-20270101T005202Z",
+  "generated_at": "2027-01-01T00:52:02.066177+00:00",
+  "record_count": 3896,
   "data": [
+    {
+      "id": "article-market-rss-98fbe968ccff818c9a2b",
+      "title": "TPHCM khởi công 13 dự án, khánh thành 7 công trình chào năm mới 2027",
+      "url": "https://dantri.com.vn/thoi-su/tphcm-khoi-cong-13-du-an-khanh-thanh-7-cong-trinh-chao-nam-moi-2027-20261231231924679.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T23:53:00+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc",
+        "binh-duong"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Hai tuyến Metro nối khu vực Bình Dương cũ, bãi xe ngầm Công viên Lê Văn Tám, Cung thiếu nhi và loạt dự án giao thông cửa ngõ nằm trong danh mục khởi công ngày 4/1.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-c078cd61922246ee6a6f",
+      "title": "Kịch bản giá bất động sản 2027 và những tín hiệu xuống tiền",
+      "url": "https://dantri.com.vn/bat-dong-san/kich-ban-gia-bat-dong-san-2027-va-nhung-tin-hieu-xuong-tien-20261231190549029.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T23:00:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Năm 2027, bất động sản được dự báo đi ngang, phân hóa và tiếp tục sàng lọc mạnh. Cơ hội thuộc về sản phẩm đáp ứng nhu cầu thực và dòng tiền bền vững.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-6921935da751ab4fab2f",
+      "title": "TP HCM dự kiến đồng loạt khởi công 12 dự án đầu năm",
+      "url": "https://vnexpress.net/tp-hcm-du-kien-dong-loat-khoi-cong-12-du-an-dau-nam-5161896.html",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T23:00:00+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [
+        "hcmc",
+        "binh-duong"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Đường liên cảng Cát Lái - Phú Hữu, mở rộng quốc lộ 22, bãi đỗ xe ngầm 5 tầng, hai tuyến metro kết nối Bình Dương cũ nằm trong 12 dự án TP HCM sẽ khởi công ngày 4/1.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-5e45e65895ad7c6bc94a",
+      "title": "Giá vàng qua một năm biến động mạnh, năm 2027 được dự báo ra sao?",
+      "url": "https://dantri.com.vn/kinh-doanh/gia-vang-qua-mot-nam-bien-dong-manh-nam-2027-duoc-du-bao-ra-sao-20261231213618043.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T23:00:00+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Giá vàng năm 2026 trải qua nhiều biến động. Bước sang năm 2027, nhiều tổ chức quốc tế dự báo kim loại quý có thể phục hồi, hướng tới mốc 5.000 USD/ounce.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-e60be776f4614c68e326",
+      "title": "Người dân chen chân xếp hàng đi Metro sau màn pháo hoa đón năm mới",
+      "url": "https://dantri.com.vn/dt360/nguoi-dan-chen-chan-xep-hang-di-metro-sau-man-phao-hoa-don-nam-moi-20270101032907864.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T22:37:00+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Sau màn pháo hoa, hàng trăm người dân ở TPHCM xếp hàng chờ lên Metro số 1 trở về nhà. Tuyến tàu được kéo dài thời gian hoạt động và miễn phí vé trong ngày đầu năm mới.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-6f4376699d45fd54e42b",
+      "title": "Dòng người chen nhau lên metro sau giao thừa",
+      "url": "https://vnexpress.net/dong-nguoi-chen-nhau-len-metro-sau-giao-thua-5162510.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T20:01:18+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Sau màn pháo hoa, metro TP HCM đông nghịt khách, tàu đến mọi người chen nhau lên, nhân viên phải chăng dây phân luồng từ xa để không hỗn loạn.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-91fff26145075ddb22f6",
       "title": "Kế hoạch cụ thể triển khai thi hành Luật Nhà ở",
