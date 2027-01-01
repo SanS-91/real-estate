@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T15:46:18.865787+00:00",
+  "generated_at": "2027-01-01T09:55:43.494682+00:00",
   "targets_checked": 3,
   "exact_publisher_months_parsed": 2,
   "new_verified_months": 0,
@@ -9,8 +9,9 @@
   "checks": [
     {
       "id": "masteri-thao-dien",
-      "status": "published-period-conflict",
-      "source_period": "2026-12"
+      "status": "awaiting-independent-hosted-check",
+      "source_period": "2027-01",
+      "check_count": 1
     },
     {
       "id": "estella-heights",
@@ -20,8 +21,9 @@
     },
     {
       "id": "the-panorama",
-      "status": "published-period-unchanged",
-      "source_period": "2026-12"
+      "status": "awaiting-independent-hosted-check",
+      "source_period": "2027-01",
+      "check_count": 1
     }
   ],
   "candidate_only_unless_two_hosted_checks": true,
