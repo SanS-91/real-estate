@@ -1,9 +1,134 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20270101T005202Z",
-  "generated_at": "2027-01-01T00:52:02.066177+00:00",
-  "record_count": 3896,
+  "build_id": "market-news-rss-20270101T025144Z",
+  "generated_at": "2027-01-01T02:51:44.391274+00:00",
+  "record_count": 3905,
   "data": [
+    {
+      "id": "article-market-rss-f1538791f958b024acb6",
+      "title": "Giá vàng hôm nay 1.1.2027: Đứng yên trong ngày đầu năm mới",
+      "url": "https://thanhnien.vn/gia-vang-hom-nay-112027-dung-yen-trong-ngay-dau-nam-moi-185270101085748147.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2027-01-01T02:05:00+00:00",
+      "source_id": "thanhnien-banking",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Giá vàng trong nước đứng yên khi thị trường nghỉ lễ năm mới 2027 nhưng người mua lỗ nặng khi so với đỉnh trong năm qua.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-2b71bc3ea251520ae5c7",
+      "title": "Hạ giá gần 2.000 tỷ đồng, sân Chi Lăng vẫn không có người mua",
+      "url": "https://dantri.com.vn/bat-dong-san/ha-gia-gan-2000-ty-dong-san-chi-lang-van-khong-co-nguoi-mua-20270101072740920.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2027-01-01T02:04:12+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Giá khởi điểm sân vận động Chi Lăng được giảm gần 2.000 tỷ đồng so với lần đầu, nhưng phiên đấu giá thứ 9 vẫn không có khách nộp tiền đặt trước.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-457d4e8d4ae51993b300",
+      "title": "9 món đồ trong nhà dễ hỏng nếu giặt bằng nước nóng",
+      "url": "https://dantri.com.vn/bat-dong-san/9-mon-do-trong-nha-de-hong-neu-giat-bang-nuoc-nong-20261230163725862.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2027-01-01T01:55:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Nước nóng giúp làm sạch nhưng có thể khiến nhiều món đồ quen thuộc bị co rút, phai màu hoặc biến dạng. Biết cách chọn nhiệt độ phù hợp sẽ giúp đồ dùng bền đẹp lâu hơn.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-3900f31aeda5d097e039",
+      "title": "Ban Bí thư yêu cầu xử lý 9.662 cơ sở nhà đất dôi dư",
+      "url": "https://dantri.com.vn/thoi-su/ban-bi-thu-yeu-cau-xu-ly-9662-co-so-nha-dat-doi-du-20261231231758597.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2027-01-01T01:18:00+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Theo yêu cầu của Ban Bí thư, các địa phương phải hoàn thành xử lý 9.662 cơ sở nhà đất dôi dư chưa có phương án xử lý hoặc chưa đưa vào khai thác sử dụng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-b974f4bd69d3446a4e2d",
+      "title": "CNT Group giới thiệu dự án căn hộ ven sông Cyra Estero Quy Nhon",
+      "url": "https://vnexpress.net/cnt-group-gioi-thieu-du-an-can-ho-ven-song-cyra-estero-quy-nhon-5162422.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Dự án Cyra Estero Quy Nhon cao 18 tầng, quy mô 1.556 m2 bên sông Hà Thanh do CNT Group phát triển tại phường Quy Nhơn.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-98fbe968ccff818c9a2b",
       "title": "TPHCM khởi công 13 dự án, khánh thành 7 công trình chào năm mới 2027",
@@ -32,6 +157,37 @@
         "method": "official-rss",
         "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
         "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-e341cf01dd2bb472c863",
+      "title": "TP HCM dự kiến khởi công đồng loạt 12 dự án đầu năm",
+      "url": "https://vnexpress.net/tp-hcm-du-kien-khoi-cong-dong-loat-12-du-an-dau-nam-5161896.html",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T23:00:00+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [
+        "hcmc",
+        "binh-duong"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Đường liên cảng Cát Lái - Phú Hữu, mở rộng quốc lộ 22, bãi đỗ xe ngầm 5 tầng, hai tuyến metro kết nối Bình Dương cũ nằm trong 12 dự án TP HCM sẽ khởi công ngày 4/1.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
         "publication_date_from_feed": true
       }
     },
@@ -146,6 +302,60 @@
       }
     },
     {
+      "id": "article-market-rss-987cb4f6f281fce95824",
+      "title": "Chính sách liên quan bất động sản có hiệu lực từ 1/1/2027",
+      "url": "https://vnexpress.net/chinh-sach-lien-quan-bat-dong-san-co-hieu-luc-tu-1-1-2027-5162163.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T22:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Từ 1/1, nhà nước mở rộng diện miễn thuế đất phi nông nghiệp, cho phép hệ số sử dụng đất tối đa 18 lần và đơn giản hóa thủ tục công chứng nhà đất.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-a94fadf079ec4d027728",
+      "title": "Dòng người ken đặc ở metro TP HCM đầu năm mới",
+      "url": "https://vnexpress.net/dong-nguoi-ken-dac-o-metro-tp-hcm-dau-nam-moi-5162510.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T20:01:18+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Sau màn pháo hoa, metro TP HCM đông nghịt khách, tàu đến mọi người chen nhau lên, nhân viên phải chăng dây phân luồng từ xa để không hỗn loạn.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
       "id": "article-market-rss-6f4376699d45fd54e42b",
       "title": "Dòng người chen nhau lên metro sau giao thừa",
       "url": "https://vnexpress.net/dong-nguoi-chen-nhau-len-metro-sau-giao-thua-5162510.html",
@@ -170,6 +380,31 @@
       "source_verification": {
         "method": "official-rss",
         "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-94963b23ce5a87f88e8f",
+      "title": "Nhìn lại xu hướng nội thất nổi bật năm 2026",
+      "url": "https://vnexpress.net/nhin-lai-xu-huong-noi-that-noi-bat-nam-2026-5160208.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2026-12-31T17:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Từ màu sắc, vật liệu đến cách tổ chức không gian, thiết kế nội thất ngày càng đề cao trải nghiệm sống và dấu ấn cá nhân.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
         "publisher_host": "vnexpress.net",
         "publication_date_from_feed": true
       }
