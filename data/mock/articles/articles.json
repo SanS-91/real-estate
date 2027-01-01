@@ -1,9 +1,90 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20270101T105145Z",
-  "generated_at": "2027-01-01T10:51:45.806565+00:00",
-  "record_count": 3922,
+  "build_id": "market-news-rss-20270101T145233Z",
+  "generated_at": "2027-01-01T14:52:33.972575+00:00",
+  "record_count": 3925,
   "data": [
+    {
+      "id": "article-market-rss-820d973daecca74c7641",
+      "title": "Đi nhầm vào cao tốc, tài xế xe máy tử vong sau va chạm với ô tô",
+      "url": "https://dantri.com.vn/thoi-su/di-nham-vao-cao-toc-tai-xe-xe-may-tu-vong-sau-va-cham-voi-o-to-20270101203259822.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2027-01-01T14:06:02+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Một người điều khiển xe máy được cho là đi nhầm vào cao tốc Vân Phong - Nha Trang (tỉnh Khánh Hòa). Sau khi va chạm với ô tô, tài xế xe máy tử vong tại chỗ.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-672d76d0ec69764be0b6",
+      "title": "Metro số 1 TPHCM chở hơn 108.000 lượt khách dịp Tết Dương lịch",
+      "url": "https://dantri.com.vn/thoi-su/metro-so-1-tphcm-cho-hon-108000-luot-khach-dip-tet-duong-lich-20270101195940237.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2027-01-01T13:06:13+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Lượng khách đi Metro số 1 trong ngày 31/12/2026 và rạng sáng 1/1 tăng 15% so với cùng kỳ năm trước. Riêng 21 chuyến tàu chạy sau giao thừa phục vụ hơn 14.500 lượt khách.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-28f2da2bf276dd68c624",
+      "title": "Xác suất 70% giá vàng tăng trong tháng 1, dự báo mới nhất thế nào?",
+      "url": "https://dantri.com.vn/kinh-doanh/xac-suat-70-gia-vang-tang-trong-thang-1-du-bao-moi-nhat-the-nao-20270101180250269.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2027-01-01T12:50:36+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Khép lại năm 2026 với 4 tháng giảm liên tiếp, giá vàng đang quanh dừng mốc 3.500 USD/ounce. Lịch sử 20 năm ghi nhận xác suất 70% giá vàng tăng trong tháng 1, liệu kịch bản này có lặp lại đầu năm nay?",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-74b19af7d9d59fd12776",
       "title": "Cầu vượt đầu tiên trên vành đai 1 Hà Nội thông xe",
