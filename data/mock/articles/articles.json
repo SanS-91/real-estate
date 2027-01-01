@@ -1,9 +1,35 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20270101T145233Z",
-  "generated_at": "2027-01-01T14:52:33.972575+00:00",
-  "record_count": 3925,
+  "build_id": "market-news-rss-20270101T164958Z",
+  "generated_at": "2027-01-01T16:49:58.016943+00:00",
+  "record_count": 3926,
   "data": [
+    {
+      "id": "article-market-rss-bb2b7b55a21ce9416b2d",
+      "title": "Cầm 4 tỷ đồng, băn khoăn nên mua căn hộ cho thuê hay gửi tiết kiệm?",
+      "url": "https://dantri.com.vn/bat-dong-san/cam-4-ty-dong-ban-khoan-nen-mua-can-ho-cho-thue-hay-gui-tiet-kiem-20270101171348310.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2027-01-01T15:29:41+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Với 4 tỷ đồng, gửi ngân hàng lãi suất khoảng 8%/năm thu khoảng 26,7 triệu đồng/tháng, cao hơn thu nhập ròng từ cho thuê căn hộ, song việc \"xuống tiền\" còn tùy mục tiêu của từng người.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-820d973daecca74c7641",
       "title": "Đi nhầm vào cao tốc, tài xế xe máy tử vong sau va chạm với ô tô",
