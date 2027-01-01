@@ -1,9 +1,38 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20270101T065137Z",
-  "generated_at": "2027-01-01T06:51:37.128510+00:00",
-  "record_count": 3912,
+  "build_id": "market-news-rss-20270101T071755Z",
+  "generated_at": "2027-01-01T07:17:55.764601+00:00",
+  "record_count": 3913,
   "data": [
+    {
+      "id": "article-market-rss-7f72a85f0dad50c7fd8f",
+      "title": "Hơn 14 vạn dân TP.HCM 'chen chân' đi đón giao thừa, metro số 1 lập kỷ lục",
+      "url": "https://thanhnien.vn/hon-14-van-dan-tphcm-chen-chan-di-don-giao-thua-metro-so-1-lap-ky-luc-185270101135752099.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2027-01-01T07:05:00+00:00",
+      "source_id": "thanhnien-policy",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Trong khung giờ tăng cường từ 00 giờ 30 - 2 giờ ngày 1.1.2027, tuyến metro số 1 (Bến Thành - Suối Tiên) đã đón 14.522 lượt hành khách du xuân, đón giao thừa, tăng 13,5% so với cùng kỳ năm trước.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/chinh-sach-phat-trien.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-26f70ebfd692bd0c364a",
       "title": "Bị thu hồi đất, người dân được bồi thường bằng đất, nhà hay tiền?",
