@@ -5,13 +5,6 @@
   "latest_status": "missing-or-ambiguous-apartment",
   "checks": [
     {
-      "run_id": "51748768071",
-      "checked_at": "2026-12-25T07:38:03.445359+00:00",
-      "status": "missing-or-ambiguous-apartment",
-      "period": null,
-      "signature": null
-    },
-    {
       "run_id": "51801573698",
       "checked_at": "2026-12-25T14:43:39.649345+00:00",
       "status": "missing-or-ambiguous-apartment",
@@ -98,6 +91,13 @@
     {
       "run_id": "52988605948",
       "checked_at": "2026-12-31T15:14:33.797902+00:00",
+      "status": "missing-or-ambiguous-apartment",
+      "period": null,
+      "signature": null
+    },
+    {
+      "run_id": "53111129103",
+      "checked_at": "2027-01-01T08:09:19.612183+00:00",
       "status": "missing-or-ambiguous-apartment",
       "period": null,
       "signature": null
