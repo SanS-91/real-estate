@@ -1,9 +1,188 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20270102T005138Z",
-  "generated_at": "2027-01-02T00:51:38.604268+00:00",
-  "record_count": 3933,
+  "build_id": "market-news-rss-20270102T025142Z",
+  "generated_at": "2027-01-02T02:51:42.229449+00:00",
+  "record_count": 3940,
   "data": [
+    {
+      "id": "article-market-rss-1133450bd160347681d9",
+      "title": "Giá vàng hôm nay 2.1.2027: Bật tăng gần nửa triệu đồng",
+      "url": "https://thanhnien.vn/gia-vang-hom-nay-212027-bat-tang-gan-nua-trieu-dong-18527010209142833.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2027-01-02T02:21:00+00:00",
+      "source_id": "thanhnien-banking",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Giá vàng trong nước bật tăng dù thế giới đứng yên khi vẫn trong kỳ nghỉ lễ năm mới 2027.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-0e2633f725c9aafdd5f2",
+      "title": "Cận cảnh dự án hơn 6.100 tỷ đồng bị chuyển hồ sơ sang Bộ Công an điều tra",
+      "url": "https://dantri.com.vn/bat-dong-san/can-canh-du-an-hon-6100-ty-dong-bi-chuyen-ho-so-sang-bo-cong-an-dieu-tra-20270101114726188.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2027-01-02T02:02:28+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Thanh tra Chính phủ xác định dự án Khu du lịch và giải trí Sông Lô tại Khánh Hòa, với tổng mức đầu tư hơn 6.100 tỷ đồng, có nhiều sai phạm nên đã chuyển hồ sơ sang Bộ Công an điều tra theo quy định.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-53163932dd964c3c5581",
+      "title": "Lộ diện dàn \"ông lớn\" nội, ngoại ở 21 dự án LNG và điện gió ngoài khơi",
+      "url": "https://dantri.com.vn/kinh-doanh/lo-dien-dan-ong-lon-noi-ngoai-o-21-du-an-lng-va-dien-gio-ngoai-khoi-20270101155644762.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2027-01-02T01:58:55+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Báo cáo của GIZ ghi nhận sự góp mặt của các tập đoàn nhà nước như EVN, PVN cùng loạt tên tuổi Nhật Bản, Hàn Quốc, Pháp, Mỹ và tư nhân trong nước ở mảng điện gió ngoài khơi và 21 dự án LNG.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-aef1c49d25a88c357b74",
+      "title": "Không cần mua nội thất mới, 5 thay đổi giúp phòng khách “lột xác” đón Tết",
+      "url": "https://dantri.com.vn/bat-dong-san/khong-can-mua-noi-that-moi-5-thay-doi-giup-phong-khach-lot-xac-don-tet-20261231173505450.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2027-01-02T01:50:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Không cần thay sofa, bàn trà hay sắm thêm đồ nội thất đắt tiền, gia chủ vẫn có thể làm mới phòng khách đón Tết bằng những thay đổi nhỏ.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-44e20b2a5ac07e526897",
+      "title": "Hai tuyến đường sắt trên cao của Hà Nội hoạt động thế nào năm 2027?",
+      "url": "https://dantri.com.vn/thoi-su/hai-tuyen-duong-sat-tren-cao-cua-ha-noi-hoat-dong-the-nao-nam-2027-20270102083518763.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2027-01-02T01:39:50+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Công ty Trách nhiệm hữu hạn Một thành viên Đường sắt Hà Nội đã thông tin về kế hoạch và biểu đồ chạy tàu năm 2027, Tết Nguyên đán trên tuyến metro số 2A Cát Linh - Hà Đông và 3.1 Nhổn - ga Hà Nội.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-218de9b3b32b294715bb",
+      "title": "Giá vàng 2027: Các ngân hàng lớn dự báo gì sau cú giảm 36% từ đỉnh?",
+      "url": "https://dantri.com.vn/kinh-doanh/gia-vang-2027-cac-ngan-hang-lon-du-bao-gi-sau-cu-giam-36-tu-dinh-20270102072711603.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2027-01-02T01:00:48+00:00",
+      "source_id": "dantri-business",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Hàng loạt ngân hàng lớn vừa hạ mạnh mục tiêu giá vàng năm 2027, nhưng mức dự báo mới vẫn cao hơn cuối năm 2026 tới 23-38%. Dù vậy, đà phục hồi khó đến ngay đầu năm.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-5b802353b0446777f80b",
+      "title": "Không gian sống: Nền tảng của sức khỏe và thịnh vượng",
+      "url": "https://dantri.com.vn/bat-dong-san/khong-gian-song-nen-tang-cua-suc-khoe-va-thinh-vuong-20261231162014745.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2027-01-02T01:00:00+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Khi chọn nhà, bên cạnh diện tích, vị trí và tiện ích, giấc ngủ, ánh nắng tự nhiên cũng được quan tâm khi góp phần quan trọng vào gìn giữ sức khỏe, chất lượng sống của gia đình.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-148ecab12c51c43322d9",
       "title": "Nhiều cổ phiếu bất động sản mất một nửa thị giá năm 2026",
