@@ -1,9 +1,145 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20270102T085154Z",
-  "generated_at": "2027-01-02T08:51:54.121232+00:00",
-  "record_count": 3947,
+  "build_id": "market-news-rss-20270102T105143Z",
+  "generated_at": "2027-01-02T10:51:43.565388+00:00",
+  "record_count": 3952,
   "data": [
+    {
+      "id": "article-market-rss-8d1a566adb298f6a587a",
+      "title": "Đề xuất mở rộng hơn 1.144 km cao tốc Bắc - Nam lên 6 làn xe",
+      "url": "https://thanhnien.vn/de-xuat-mo-rong-hon-1144-km-cao-toc-bac-nam-len-6-lan-xe-185270102170255913.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2027-01-02T10:07:00+00:00",
+      "source_id": "thanhnien-policy",
+      "region_ids": [
+        "hcmc",
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Bộ Xây dựng vừa báo cáo Thủ tướng Chính phủ phương án mở rộng các đoạn tuyến cao tốc Bắc - Nam phía Đông (đoạn Hà Nội - TP.HCM) theo phương thức đối tác công - tư (PPP).",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/chinh-sach-phat-trien.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-1d63e54d8e15f3c8d7de",
+      "title": "Hải Phòng giảm giá đất ở đô thị bình quân 20% từ 2027",
+      "url": "https://vnexpress.net/hai-phong-giam-gia-dat-o-do-thi-binh-quan-20-tu-2027-5162846.html",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "legal"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2027-01-02T09:40:09+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "pricing"
+      ],
+      "importance": 2,
+      "summary": "Từ 2027, giá đất ở đô thị trên bảng giá đất tại Hải Phòng giảm bình quân khoảng 20%, trong đó mức giá cao nhất chỉ 128 triệu mỗi m2.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-83787ed83fa267dc4a04",
+      "title": "Gửi tiết kiệm đầu năm mới sẽ nhận lãi suất bao nhiêu?",
+      "url": "https://thanhnien.vn/gui-tiet-kiem-dau-nam-moi-se-nhan-lai-suat-bao-nhieu-185270102154638346.htm",
+      "category": "macro",
+      "module_ids": [
+        "macro"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2027-01-02T09:39:00+00:00",
+      "source_id": "thanhnien-banking",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Bước sang đầu năm mới 2027, nhiều ngân hàng tiếp tục duy trì mức lãi suất đối với tiền gửi tiết kiệm khá cao.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/ngan-hang.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-1cac8073378d89bb4178",
+      "title": "Chỉ đạo mới về điều chỉnh thời gian thực hiện dự án sân bay Long Thành",
+      "url": "https://dantri.com.vn/thoi-su/chi-dao-moi-ve-dieu-chinh-thoi-gian-thuc-hien-du-an-san-bay-long-thanh-20270102154832823.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2027-01-02T09:30:25+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Phó Thủ tướng Thường trực yêu cầu ACV, chủ đầu tư và các cơ quan liên quan quyết định điều chỉnh thời gian thực hiện dự án sân bay Long Thành theo thẩm quyền, bảo đảm tiến độ và chất lượng.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-1b5075b213b6896ddf14",
+      "title": "Công ty bất động sản chủ lực của Evergrande bị tuyên bố phá sản",
+      "url": "https://vnexpress.net/cong-ty-bat-dong-san-chu-luc-cua-evergrande-bi-tuyen-bo-pha-san-5162824.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2027-01-02T08:03:04+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Hengda Real Estate Group bị tuyên phá sản sau khi tòa án xác định công ty mất khả năng thanh toán khoản nợ gần 180 tỷ USD.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-56d04935b446981fb4a6",
       "title": "Vụ xe máy gặp nạn trên cao tốc: Lỡ đi nhầm tuyệt đối không quay đầu xe",
