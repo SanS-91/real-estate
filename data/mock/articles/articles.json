@@ -1,9 +1,174 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20270101T164958Z",
-  "generated_at": "2027-01-01T16:49:58.016943+00:00",
-  "record_count": 3926,
+  "build_id": "market-news-rss-20270102T005138Z",
+  "generated_at": "2027-01-02T00:51:38.604268+00:00",
+  "record_count": 3933,
   "data": [
+    {
+      "id": "article-market-rss-148ecab12c51c43322d9",
+      "title": "Nhiều cổ phiếu bất động sản mất một nửa thị giá năm 2026",
+      "url": "https://vnexpress.net/nhieu-co-phieu-bat-dong-san-mat-mot-nua-thi-gia-nam-2026-5162005.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2027-01-02T00:00:00+00:00",
+      "source_id": "vnexpress-economy",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Trung vị cổ phiếu bất động sản nhà ở đã giảm khoảng 40% trong năm qua, do thanh khoản thị trường bất động sản đi xuống và lãi suất cao.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/kinh-doanh.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-e2d39d430d9a3d1e4e54",
+      "title": "Tập trung phát triển đường sắt tốc độ cao, đẩy nhanh metro ở Hà Nội, TPHCM",
+      "url": "https://dantri.com.vn/thoi-su/tap-trung-phat-trien-duong-sat-toc-do-cao-day-nhanh-metro-o-ha-noi-tphcm-20270102061130611.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2027-01-01T23:58:30+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "hcmc",
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Chiến lược phát triển dịch vụ vận tải đến năm 2035 vừa được ban hành nêu rõ nhiệm vụ tập trung phát triển đường sắt tốc độ cao Bắc - Nam và đẩy nhanh phát triển đường sắt đô thị tại Hà Nội, TPHCM.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-832ed5dec05570d15830",
+      "title": "Những tuyến cao tốc mới mở lối kết nối phía Nam",
+      "url": "https://vnexpress.net/nhung-tuyen-cao-toc-moi-mo-loi-ket-noi-phia-nam-5161297.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2027-01-01T23:00:00+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Cao tốc TP HCM - Long Thành mở rộng, Bến Lức - Long Thành, Biên Hoà - Vũng Tàu, Vành đai 3 trên cao giúp kết nối vùng và sân bay Long Thành.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-08bc150a1c9dd3cc52d7",
+      "title": "Hà Nội muốn phát triển 18.000 căn nhà xã hội năm 2027",
+      "url": "https://vnexpress.net/ha-noi-muon-phat-trien-18-000-can-nha-xa-hoi-nam-2027-5162664.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2027-01-01T17:10:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "TP Hà Nội đặt mục tiêu phát triển 18.000 căn nhà ở xã hội trong năm 2027, tức cao hơn 4 lần số lượng hoàn thành của 2026.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-98f4a80b32eef5e82149",
+      "title": "Biệt thự hơn 1.000 m2 biến mặt tiền thành 'màn chiếu' ngoài trời",
+      "url": "https://vnexpress.net/biet-thu-hon-1-000-m2-bien-mat-tien-thanh-man-chieu-ngoai-troi-5162662.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2027-01-01T17:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Để phục vụ sở thích tổ chức tiệc tại gia của chủ nhà là một DJ, kiến trúc sư thiết kế hệ cửa có thể xoay đóng mở, tạo thành màn chiếu khi đêm xuống.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-15196b3257b5063d1d3b",
+      "title": "Tiến độ hai cầu vượt trên vành đai 1 Hà Nội",
+      "url": "https://vnexpress.net/tien-do-hai-cau-vuot-tren-vanh-dai-1-ha-noi-5162696.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2027-01-01T17:00:00+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Cầu vượt nút giao Giảng Võ - Láng Hạ đã thông xe kỹ thuật ngày 1/1, trong khi cầu vượt Nguyễn Chí Thanh cũng đã thành hình, dự kiến đưa vào khai thác trước Tết Nguyên đán 2027.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-bb2b7b55a21ce9416b2d",
       "title": "Cầm 4 tỷ đồng, băn khoăn nên mua căn hộ cho thuê hay gửi tiết kiệm?",
@@ -54,6 +219,33 @@
         "method": "official-rss",
         "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
         "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-9c5707febdd215cc3a26",
+      "title": "Người đàn ông bị ôtô tông tử vong khi đi nhầm vào cao tốc",
+      "url": "https://vnexpress.net/nguoi-dan-ong-bi-oto-tong-tu-vong-khi-di-nham-vao-cao-toc-5162692.html",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2027-01-01T13:24:47+00:00",
+      "source_id": "vnexpress-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "Người đàn ông 58 tuổi chạy xe máy vào cao tốc Vân Phong - Nha Trang, khi quay đầu do đi nhầm đường thì va chạm với ôtô, tử vong tại chỗ, chiều 1/1.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/thoi-su.rss",
+        "publisher_host": "vnexpress.net",
         "publication_date_from_feed": true
       }
     },
