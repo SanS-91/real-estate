@@ -1,9 +1,147 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20270102T025142Z",
-  "generated_at": "2027-01-02T02:51:42.229449+00:00",
-  "record_count": 3940,
+  "build_id": "market-news-rss-20270102T045146Z",
+  "generated_at": "2027-01-02T04:51:46.509213+00:00",
+  "record_count": 3946,
   "data": [
+    {
+      "id": "article-market-rss-9267c95a4a6278538075",
+      "title": "Bộ Xây dựng rà soát toàn diện các dự án tồn đọng",
+      "url": "https://thanhnien.vn/bo-xay-dung-ra-soat-toan-dien-cac-du-an-ton-dong-185270102105141823.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2027-01-02T04:08:00+00:00",
+      "source_id": "thanhnien-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Bộ Xây dựng yêu cầu rà soát toàn diện các công trình, dự án tồn đọng thuộc phạm vi quản lý, làm rõ giá trị vốn đã đầu tư, khối lượng còn lại, chi phí phát sinh do chậm tiến độ, nguyên nhân và trách nhiệm của từng đơn vị. Với dự án không còn khả năng tiếp tục thực hiện, phải trình cấp có thẩm quyền x",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://thanhnien.vn/rss/kinh-te/dia-oc.rss",
+        "publisher_host": "thanhnien.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-7471eaf84ab865f4b193",
+      "title": "Đồng Nai phấn đấu khởi công 8 dự án giao thông trọng điểm năm 2027",
+      "url": "https://dantri.com.vn/thoi-su/dong-nai-phan-dau-khoi-cong-8-du-an-giao-thong-trong-diem-nam-2027-20270102100503823.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2027-01-02T03:12:46+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [
+        "dong-nai"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Ngoài việc đẩy nhanh tiến độ các công trình trọng điểm, tăng cường liên kết vùng, trong năm nay, ngành xây dựng TP Đồng Nai phấn đấu khởi công 8 dự án hạ tầng giao thông.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-4812f6a923fcaa2d0c77",
+      "title": "Giá căn hộ \"chạy trước\" Vành đai 3 TPHCM, 2027 liệu còn sóng?",
+      "url": "https://dantri.com.vn/bat-dong-san/gia-can-ho-chay-truoc-vanh-dai-3-tphcm-2027-lieu-con-song-20270102093638276.htm",
+      "category": "market",
+      "module_ids": [
+        "market",
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2027-01-02T03:11:03+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [
+        "hcmc"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "pricing",
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Giá bất động sản dọc Vành đai 3 TPHCM đã tăng 15-35% từ lúc khởi công, trước khi 17km cầu cạn phía Đông thông xe cuối năm 2026. Nhưng khi đường đã chạy, người mua căn hộ vẫn dè dặt, đặt ra phép thử cho kỳ vọng \"ăn theo\" hạ tầng trong năm 2027.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-e63ca11e29dc7c6b0060",
+      "title": "Bộ Xây dựng rà soát dự án tồn đọng, làm rõ trách nhiệm xử lý",
+      "url": "https://dantri.com.vn/bat-dong-san/bo-xay-dung-ra-soat-du-an-ton-dong-lam-ro-trach-nhiem-xu-ly-20270102084617009.htm",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2027-01-02T03:02:22+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "(Dân trí) - Bộ Xây dựng yêu cầu rà soát toàn diện các dự án tồn đọng, xác định nguyên nhân chậm tiến độ, trách nhiệm của từng đơn vị và thời hạn xử lý cụ thể.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-d1806ccb71c4ceca4ede",
+      "title": "Bộ Xây dựng: Ưu tiên đầu tư trục giao thông Bắc - Nam",
+      "url": "https://dantri.com.vn/bat-dong-san/bo-xay-dung-uu-tien-dau-tu-truc-giao-thong-bac-nam-20270102090738939.htm",
+      "category": "market",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2027-01-02T02:54:11+00:00",
+      "source_id": "dantri-real-estate",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Bộ Xây dựng nêu định hướng ưu tiên phát triển trục giao thông Bắc - Nam, các hành lang Đông - Tây, đồng thời tăng kết nối đường sắt, cảng biển và hàng không quốc tế.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-1133450bd160347681d9",
       "title": "Giá vàng hôm nay 2.1.2027: Bật tăng gần nửa triệu đồng",
@@ -51,6 +189,33 @@
         "method": "official-rss",
         "feed_url": "https://dantri.com.vn/rss/bat-dong-san.rss",
         "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
+    {
+      "id": "article-market-rss-9f5e9ab0e5fc3fa783cd",
+      "title": "Mailand Hanoi City rực sáng pháo hoa đón năm mới",
+      "url": "https://vnexpress.net/mailand-hanoi-city-ruc-sang-phao-hoa-don-nam-moi-5162700.html",
+      "category": "market",
+      "module_ids": [
+        "market"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2027-01-02T02:00:00+00:00",
+      "source_id": "vnexpress-real-estate",
+      "region_ids": [
+        "ha-noi"
+      ],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [],
+      "importance": 2,
+      "summary": "Hàng nghìn người dân và du khách tham dự đêm hội âm nhạc, thưởng thức ẩm thực và chiêm ngưỡng màn pháo hoa kéo dài 15 phút chào năm mới 2027 tại Mailand Hanoi City, Hà Nội.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://vnexpress.net/rss/bat-dong-san.rss",
+        "publisher_host": "vnexpress.net",
         "publication_date_from_feed": true
       }
     },
