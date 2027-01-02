@@ -1,9 +1,36 @@
 {
   "schema_version": 1,
-  "build_id": "market-news-rss-20270102T045146Z",
-  "generated_at": "2027-01-02T04:51:46.509213+00:00",
-  "record_count": 3946,
+  "build_id": "market-news-rss-20270102T085154Z",
+  "generated_at": "2027-01-02T08:51:54.121232+00:00",
+  "record_count": 3947,
   "data": [
+    {
+      "id": "article-market-rss-56d04935b446981fb4a6",
+      "title": "Vụ xe máy gặp nạn trên cao tốc: Lỡ đi nhầm tuyệt đối không quay đầu xe",
+      "url": "https://dantri.com.vn/thoi-su/vu-xe-may-gap-nan-tren-cao-toc-lo-di-nham-tuyet-doi-khong-quay-dau-xe-20270102123141918.htm",
+      "category": "infrastructure",
+      "module_ids": [
+        "infrastructure"
+      ],
+      "subcategory": "news",
+      "content_type": "publisher-rss",
+      "published_at": "2027-01-02T06:55:14+00:00",
+      "source_id": "dantri-current-affairs",
+      "region_ids": [],
+      "project_ids": [],
+      "developer_ids": [],
+      "tags": [
+        "infrastructure"
+      ],
+      "importance": 2,
+      "summary": "(Dân trí) - Theo cảnh sát giao thông, xe máy bị cấm lưu thông trên cao tốc. Nếu đi nhầm đường, người điều khiển tuyệt đối không quay đầu, chạy ngược chiều mà cần di chuyển tiếp đến vị trí an toàn, nhờ hỗ trợ.",
+      "source_verification": {
+        "method": "official-rss",
+        "feed_url": "https://dantri.com.vn/rss/thoi-su.rss",
+        "publisher_host": "dantri.com.vn",
+        "publication_date_from_feed": true
+      }
+    },
     {
       "id": "article-market-rss-9267c95a4a6278538075",
       "title": "Bộ Xây dựng rà soát toàn diện các dự án tồn đọng",
